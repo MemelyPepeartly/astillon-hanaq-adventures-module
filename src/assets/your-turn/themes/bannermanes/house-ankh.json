@@ -1,14 +1,14 @@
 {
   "id": "bannermanes-house-ankh",
-  "title": "House 3 · Ankh",
-  "description": "Light Through Ruby",
+  "title": "House Amenta",
+  "description": "Light Through Sapphire",
   "layers": [
     {
       "file": "house-ankh-scene.png",
       "role": "back",
       "motion": "scene",
       "origin": [52, 42],
-      "bounds": [17.091, 7, 69.817, 70],
+      "bounds": [17.193, 7, 69.613, 70],
       "cues": [
         [0, 0, "translate(-7%,-15.66%) rotate(-10deg) scale(0.42)"],
         [120, 0, "translate(-7%,-15.66%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
@@ -33,11 +33,26 @@
       ]
     },
     {
-      "file": "ruby.png",
+      "file": "amenta-chalice.png",
+      "role": "front",
+      "motion": "chalice",
+      "origin": [80, 59],
+      "bounds": [65, 45.748, 30, 26.505],
+      "cues": [
+        [0, 0, "translateY(18%)"],
+        [343, 0, "translateY(18%)", "ease-out"],
+        [753, 1, "translateY(-1%)"],
+        [890, 1, "none"],
+        [2460, 1, "none", "ease-in"],
+        [2840, 0, "translateY(12%)"]
+      ]
+    },
+    {
+      "file": "amenta-sapphire.png",
       "role": "front",
       "motion": "gem",
-      "origin": [80, 44],
-      "bounds": [68.878, 26, 22.244, 36],
+      "origin": [80, 34],
+      "bounds": [73.336, 19, 13.327, 30],
       "cues": [
         [0, 0, "translate(0%,23%) rotate(0deg) scale(0.1)"],
         [360, 0, "translate(0%,23%) rotate(0deg) scale(0.1)", "cubic-bezier(.14,.76,.25,1)"],
@@ -48,11 +63,11 @@
       ]
     },
     {
-      "file": "sparks.png",
+      "file": "amenta-stars.png",
       "role": "front",
       "motion": "refraction",
       "origin": [80, 39],
-      "bounds": [63.889, 16.5, 32.222, 45],
+      "bounds": [67.622, 14, 22.757, 36],
       "cues": [
         [0, 0, "scale(0.2)"],
         [1158, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
@@ -66,7 +81,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [20, 48],
-      "bounds": [5.589, 27.5, 28.823, 41],
+      "bounds": [4.266, 27, 31.468, 42],
       "cues": [
         [0, 0, "translate(30%,-36%) rotate(-12deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
         [285, 1, "translate(30%,-7%) rotate(2deg) scale(1.486)", "ease-out"],
@@ -84,8 +99,8 @@
       "file": "enamel-glint.png",
       "role": "front",
       "motion": "polish",
-      "origin": [20, 48],
-      "bounds": [16.232, 44, 7.537, 8],
+      "origin": [15, 42],
+      "bounds": [12.362, 39.2, 5.276, 5.6],
       "cues": [
         [0, 0, "scale(0.1)"],
         [1350, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -95,11 +110,11 @@
       ]
     },
     {
-      "file": "plate-wine.png",
+      "file": "plate-blue.png",
       "role": "front",
       "motion": "nameplate",
-      "origin": [50, 77.5],
-      "bounds": [18.5, 70.147, 63, 14.705],
+      "origin": [50, 78.5],
+      "bounds": [18.5, 67.793, 63, 21.414],
       "cues": [
         [0, 0, "translate(0%,11%) rotate(0deg)"],
         [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -110,11 +125,11 @@
       ]
     },
     {
-      "file": "tab-bakersville-8.png",
+      "file": "tab-aerilon-8.png",
       "role": "front",
       "motion": "turn-tab",
-      "origin": [50, 90],
-      "bounds": [35.5, 85.53, 29, 8.94],
+      "origin": [50, 89.5],
+      "bounds": [35.5, 85.24, 29, 8.52],
       "cues": [
         [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
         [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
@@ -128,26 +143,26 @@
   "portrait": [26, 17, 52, 57],
   "name": {
     "x": 50,
-    "y": 77.5,
-    "width": 43,
+    "y": 78.5,
+    "width": 40,
     "height": 6.2,
-    "color": "#fff0ce",
+    "color": "#ffefb6",
     "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
     "weight": 700,
     "style": "normal",
     "tracking": 0.098,
-    "motionLayer": "plate-wine.png"
+    "motionLayer": "plate-blue.png"
   },
   "label": {
     "x": 50,
-    "y": 90,
+    "y": 89.5,
     "width": 17.4,
     "height": 2.48,
-    "color": "#441920",
+    "color": "#362014",
     "font": "Arial, sans-serif",
     "weight": 800,
     "tracking": 0.09,
-    "motionLayer": "tab-bakersville-8.png"
+    "motionLayer": "tab-aerilon-8.png"
   },
   "portraitCues": [
     [0, 0, "translate(6%,9%) rotate(6deg)"],

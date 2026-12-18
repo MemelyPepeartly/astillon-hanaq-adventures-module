@@ -421,25 +421,25 @@
   },
   {
     "id": "bannermanes-house-raven",
-    "title": "House 1 · Raven",
+    "title": "House Nevermore",
     "manifest": "bannermanes/house-raven.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-clef",
-    "title": "House 2 · Clef",
+    "title": "House Semitone",
     "manifest": "bannermanes/house-clef.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-ankh",
-    "title": "House 3 · Ankh",
+    "title": "House Amenta",
     "manifest": "bannermanes/house-ankh.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-dragonfly",
-    "title": "House 4 · Dragonfly",
+    "title": "House Wildfire",
     "manifest": "bannermanes/house-dragonfly.json",
     "durationMs": 3100
   },

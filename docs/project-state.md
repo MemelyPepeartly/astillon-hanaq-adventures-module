@@ -4,6 +4,8 @@ Read this after [AGENTS.md](../AGENTS.md). Do not load the entire release histor
 
 ## Product and state
 
+- **Packaged locally** · 0.14.1 revises the 46 badge illustrations, including the Aerilon Senior crest, four named Clawstone houses and Bleakburn’s flying goose. Publication pending.
+
 - **Astillon Hanaq Adventures** (`astillon-hanaq-adventures-module`): PF2e campaign content plus six feature factories. See the [baseline contract](../specs/001-module-baseline/spec.md) and [ownership map](architecture.md).
 - **Published** · [0.14.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.0) (`b1b7ddc`) adds [46 Bannermanes Badges](../specs/007-bannermanes-badges/spec.md) to Your Turn alongside the [elements and alignments](../specs/006-elemental-alignments/spec.md) and [class designs](../specs/005-class-introductions/spec.md). All 102 choices are manual. Electric Impact remains the default.
 - **Packaging** · Both GitHub workflows passed. The public manifest reports 0.14.0 and the ZIP is uploaded. Reload clients after updating. No actor migration or compendium changes.

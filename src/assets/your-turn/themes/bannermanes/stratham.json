@@ -88,7 +88,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [80, 53],
-      "bounds": [61.5, 34.653, 37, 36.693],
+      "bounds": [62.329, 34.499, 35.342, 37],
       "cues": [
         [0, 0, "translate(-30%,-44%) rotate(-8deg) scale(2.6)", "ease-in"],
         [216, 1, "translate(-30%,-11%) rotate(0deg) scale(1.424)", "ease-out"],

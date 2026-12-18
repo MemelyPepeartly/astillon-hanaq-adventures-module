@@ -1,6 +1,6 @@
 {
   "id": "bannermanes-house-raven",
-  "title": "House 1 · Raven",
+  "title": "House Nevermore",
   "description": "Ink on the Wing",
   "layers": [
     {
@@ -8,7 +8,7 @@
       "role": "back",
       "motion": "scene",
       "origin": [52, 43],
-      "bounds": [19.258, 10, 65.483, 66],
+      "bounds": [19.058, 10, 65.882, 66],
       "cues": [
         [0, 0, "translate(-7%,14.04%) rotate(-10deg) scale(0.42)"],
         [120, 0, "translate(-7%,14.04%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
@@ -23,7 +23,7 @@
       "role": "front",
       "motion": "ink",
       "origin": [79, 58],
-      "bounds": [68.21, 44, 21.58, 28],
+      "bounds": [65, 44.12, 28, 27.761],
       "cues": [
         [0, 0, "translate(0%,-15%) rotate(-11deg) scale(0.84)"],
         [411, 0, "translate(0%,-15%) rotate(-11deg) scale(0.84)", "ease-in"],
@@ -39,7 +39,7 @@
       "role": "back",
       "motion": "nib",
       "origin": [68, 48],
-      "bounds": [64.733, 15, 30.534, 34],
+      "bounds": [64.492, 15, 31.017, 34],
       "cues": [
         [0, 0, "translate(15%,-8%) rotate(22deg) scale(0.8)"],
         [530, 0, "translate(15%,-8%) rotate(22deg) scale(0.8)", "cubic-bezier(.14,.76,.25,1)"],
@@ -55,7 +55,7 @@
       "role": "front",
       "motion": "flight",
       "origin": [24, 21],
-      "bounds": [12.989, 9.5, 22.021, 23],
+      "bounds": [13.033, 9.5, 21.933, 23],
       "cues": [
         [0, 0, "translate(18%,-27%) rotate(101deg) scale(0.6)"],
         [509, 0, "translate(18%,-27%) rotate(101deg) scale(0.6)", "ease-out"],
@@ -69,8 +69,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [23, 46],
-      "bounds": [3.5, 26.942, 39, 38.116],
-      "angle": -8,
+      "bounds": [7.266, 25, 31.468, 42],
       "cues": [
         [0, 0, "translate(80%,18%) rotate(34deg) scale(0.6)", "ease-out"],
         [262, 1, "translate(34%,-6%) rotate(5deg) scale(1.436)"],
@@ -90,8 +89,8 @@
       "file": "enamel-glint.png",
       "role": "front",
       "motion": "polish",
-      "origin": [31, 47],
-      "bounds": [27.232, 43, 7.537, 8],
+      "origin": [18, 40],
+      "bounds": [15.362, 37.2, 5.276, 5.6],
       "cues": [
         [0, 0, "scale(0.1)"],
         [1622, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -101,11 +100,11 @@
       ]
     },
     {
-      "file": "plate-sea.png",
+      "file": "plate-wine.png",
       "role": "front",
       "motion": "nameplate",
       "origin": [50, 77.5],
-      "bounds": [18.5, 67.583, 63, 19.833],
+      "bounds": [18.5, 70.147, 63, 14.705],
       "cues": [
         [0, 0, "translate(0%,11%) rotate(0deg)"],
         [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -116,11 +115,11 @@
       ]
     },
     {
-      "file": "tab-plates-7.png",
+      "file": "tab-bakersville-8.png",
       "role": "front",
       "motion": "turn-tab",
       "origin": [50, 90],
-      "bounds": [35.5, 85.085, 29, 9.831],
+      "bounds": [35.5, 85.53, 29, 8.94],
       "cues": [
         [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
         [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
@@ -137,23 +136,23 @@
     "y": 77.5,
     "width": 43,
     "height": 6.2,
-    "color": "#f6fdff",
+    "color": "#fff0ce",
     "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
     "weight": 700,
     "style": "normal",
     "tracking": 0.038,
-    "motionLayer": "plate-sea.png"
+    "motionLayer": "plate-wine.png"
   },
   "label": {
     "x": 50,
     "y": 90,
     "width": 17.4,
     "height": 2.48,
-    "color": "#19304d",
+    "color": "#441920",
     "font": "Arial, sans-serif",
     "weight": 800,
     "tracking": 0.09,
-    "motionLayer": "tab-plates-7.png"
+    "motionLayer": "tab-bakersville-8.png"
   },
   "portraitCues": [
     [0, 0, "translate(6%,9%) rotate(6deg)"],

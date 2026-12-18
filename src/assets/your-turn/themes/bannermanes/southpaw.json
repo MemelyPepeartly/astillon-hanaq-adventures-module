@@ -87,7 +87,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [80, 51],
-      "bounds": [63.276, 32.5, 33.448, 37],
+      "bounds": [62.066, 32.5, 35.868, 37],
       "cues": [
         [0, 0, "translate(-30%,-42%) rotate(-8deg) scale(2.6)", "ease-in"],
         [216, 1, "translate(-30%,-9%) rotate(0deg) scale(1.424)", "ease-out"],
@@ -110,12 +110,12 @@
       "role": "front",
       "motion": "polish",
       "origin": [72, 41],
-      "bounds": [68.232, 37, 7.537, 8],
+      "bounds": [69.974, 38.85, 4.051, 4.3],
       "cues": [
         [0, 0, "scale(0.1)"],
         [1410, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
-        [1553, 1, "scale(1.2)"],
-        [1722, 1, "none"],
+        [1553, 0.72, "scale(1.2)"],
+        [1722, 0.72, "none"],
         [1980, 0, "rotate(45deg) scale(1.4)"]
       ]
     },

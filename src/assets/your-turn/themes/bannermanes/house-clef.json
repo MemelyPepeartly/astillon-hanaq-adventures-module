@@ -1,6 +1,6 @@
 {
   "id": "bannermanes-house-clef",
-  "title": "House 2 · Clef",
+  "title": "House Semitone",
   "description": "A Winged Refrain",
   "layers": [
     {
@@ -68,7 +68,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [79, 51],
-      "bounds": [61.846, 31.5, 34.307, 39],
+      "bounds": [63.266, 30, 31.468, 42],
       "cues": [
         [0, 0, "translate(20%,-25%) rotate(201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
         [280, 1, "translate(-29%,-10%) rotate(-6deg) scale(1.586)"],
@@ -88,8 +88,8 @@
       "file": "enamel-glint.png",
       "role": "front",
       "motion": "polish",
-      "origin": [90, 53],
-      "bounds": [86.232, 49, 7.537, 8],
+      "origin": [74, 45],
+      "bounds": [71.362, 42.2, 5.276, 5.6],
       "cues": [
         [0, 0, "scale(0.1)"],
         [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],

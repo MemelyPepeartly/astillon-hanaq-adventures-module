@@ -1,6 +1,6 @@
 {
   "id": "bannermanes-house-dragonfly",
-  "title": "House 4 · Dragonfly",
+  "title": "House Wildfire",
   "description": "Across the Lilies",
   "layers": [
     {
@@ -71,8 +71,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [80, 52],
-      "bounds": [63.834, 32, 32.332, 40],
-      "angle": 5,
+      "bounds": [64.266, 31, 31.468, 42],
       "cues": [
         [0, 0, "translate(-83%,12%) rotate(-34deg) scale(0.6)", "ease-out"],
         [262, 1, "translate(-37%,-12%) rotate(-5deg) scale(1.4)"],
@@ -91,8 +90,8 @@
       "file": "enamel-glint.png",
       "role": "front",
       "motion": "polish",
-      "origin": [72, 42],
-      "bounds": [68.232, 38, 7.537, 8],
+      "origin": [75, 46],
+      "bounds": [72.362, 43.2, 5.276, 5.6],
       "cues": [
         [0, 0, "scale(0.1)"],
         [1810, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],

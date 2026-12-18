@@ -38,7 +38,7 @@
       "role": "front",
       "motion": "pick",
       "origin": [69, 46],
-      "bounds": [60.586, 17.5, 32.828, 33],
+      "bounds": [60.5, 18.697, 33, 30.607],
       "angle": 49,
       "cues": [
         [0, 0, "translate(0%,-7%) rotate(-78deg) scale(0.61)"],
@@ -87,7 +87,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [20, 50],
-      "bounds": [1.099, 31, 37.802, 38],
+      "bounds": [1, 32.378, 38, 35.244],
       "angle": -9,
       "cues": [
         [0, 0, "translate(30%,-41%) rotate(-8deg) scale(2.6)", "ease-in"],

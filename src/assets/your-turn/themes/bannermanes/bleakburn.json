@@ -36,20 +36,19 @@
       ]
     },
     {
-      "file": "bleakburn-eagle.png",
-      "role": "front",
-      "motion": "eagle",
-      "origin": [73, 20],
-      "bounds": [57, 8.144, 32, 23.712],
+      "file": "bleakburn-goose.png",
+      "role": "back",
+      "motion": "goose",
+      "origin": [32, 17],
+      "bounds": [12, 7.034, 40, 19.931],
       "cues": [
-        [0, 0, "translate(-38%,19%) rotate(19deg) scale(0.42)"],
-        [480, 0, "translate(-38%,19%) rotate(19deg) scale(0.42)", "ease-out"],
-        [865, 1, "translate(-19.38%,-6%) rotate(10.26deg) scale(1.025)", "ease-in-out"],
-        [1186, 1, "none", "ease-in-out"],
-        [1515, 1, "translate(2%,3%) rotate(-5.32deg) scale(1)"],
-        [1785, 1, "none"],
-        [2440, 1, "none", "ease-in"],
-        [2890, 0, "translate(34.2%,19%) rotate(-19deg) scale(0.46)"]
+        [0, 0, "translate(-49%,15%) rotate(-18deg) scale(.42)"],
+        [400, 0, "translate(-49%,15%) rotate(-18deg) scale(.42)", "ease-out"],
+        [1000, 1, "translate(-8%,1%) rotate(-8deg) scale(.96)"],
+        [1470, 1, "translate(3%,-3%) rotate(-3deg) scale(1)"],
+        [1990, 1, "translate(16%,-5%) rotate(3deg) scale(.92)"],
+        [2400, 1, "translate(35%,-3%) rotate(6deg) scale(.86)", "ease-in"],
+        [2880, 0, "translate(75%,6%) rotate(15deg) scale(.58)"]
       ]
     },
     {
@@ -74,7 +73,7 @@
       "role": "front",
       "motion": "badge",
       "origin": [22, 50],
-      "bounds": [2.5, 30.737, 39, 38.526],
+      "bounds": [2.5, 30.784, 39, 38.432],
       "cues": [
         [0, 0, "translate(81%,14%) rotate(34deg) scale(0.6)", "ease-out"],
         [262, 1, "translate(35%,-10%) rotate(5deg) scale(1.436)"],
