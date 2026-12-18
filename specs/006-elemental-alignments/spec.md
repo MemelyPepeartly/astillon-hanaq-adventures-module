@@ -42,3 +42,7 @@ Owners and GMs can pick eight elements and all nine classic alignments in the ac
 Check saved and inherited Fire choices, compare old and new choices in held previews, play all 17 designs in combat, then verify long names, portrait placement, interruptions, reduced motion and playback on a second client.
 
 **NOT RUN — no real Foundry instance.** Art previews are supplied separately.
+
+## Delivery
+
+Published in [0.13.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.13.0). Reload all clients after updating. No actor migration or reimport is needed. See [delivery and pending live acceptance](tasks.md).
