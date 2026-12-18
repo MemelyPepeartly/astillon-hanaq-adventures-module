@@ -1,0 +1,184 @@
+{
+  "id": "magus",
+  "title": "Magus — Spellstrike",
+  "description": "A spell courses down the sword. One diagonal cut cleaves an arcane seal into two glowing halves.",
+  "layers": [
+    {
+      "file": "01-spell-circle.png",
+      "role": "back",
+      "motion": "spell-circle",
+      "origin": [50, 42],
+      "bounds": [16.5, 8.5, 67, 67],
+      "cues": [
+        [0, 0, "rotate(-85deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(13deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(52.7deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-left-glyphs.png",
+      "role": "back",
+      "motion": "left-glyphs",
+      "origin": [30, 38],
+      "bounds": [12, 5, 36, 66],
+      "cues": [
+        [0, 0, "scale(0.35)"],
+        [110, 0, "translate(3%,4%) scale(0.39)", "cubic-bezier(.14,.76,.25,1)"],
+        [440, 1, "translate(3%,4%)"],
+        [724, 1, "translate(3%,4%)"],
+        [895, 1, "translate(-3%,-2%) rotate(-13deg)"],
+        [1175, 1, "none"],
+        [1980, 1, "rotate(-7deg)"],
+        [2490, 1, "none"],
+        [2930, 0, "translate(-30%,-24%) rotate(-54deg)"]
+      ]
+    },
+    {
+      "file": "03-right-glyphs.png",
+      "role": "back",
+      "motion": "right-glyphs",
+      "origin": [70, 46],
+      "bounds": [52, 13, 36, 66],
+      "cues": [
+        [0, 0, "scale(0.35)"],
+        [110, 0, "translate(-3%,-4%) scale(0.39)", "cubic-bezier(.14,.76,.25,1)"],
+        [440, 1, "translate(-3%,-4%)"],
+        [724, 1, "translate(-3%,-4%)"],
+        [895, 1, "translate(3%,2%) rotate(13deg)"],
+        [1175, 1, "none"],
+        [1980, 1, "rotate(7deg)"],
+        [2490, 1, "none"],
+        [2930, 0, "translate(30%,24%) rotate(54deg)"]
+      ]
+    },
+    {
+      "file": "04-spellblade.png",
+      "role": "back",
+      "motion": "spellblade",
+      "origin": [50, 42],
+      "bounds": [40, 0.5, 20, 83],
+      "cues": [
+        [0, 0, "translate(0%,50%)"],
+        [97, 0, "translate(0%,46%)", "cubic-bezier(.14,.76,.25,1)"],
+        [413, 1, "none"],
+        [624, 1, "none", "ease-in"],
+        [804, 1, "rotate(56deg)"],
+        [954, 1, "rotate(36deg)"],
+        [1140, 1, "rotate(43deg)"],
+        [2490, 1, "rotate(43deg)"],
+        [2850, 0, "translate(16%,-13%) rotate(62deg)"]
+      ]
+    },
+    {
+      "file": "05-infusion.png",
+      "role": "back",
+      "motion": "infusion",
+      "origin": [50, 10],
+      "bounds": [42, 7.5, 16, 63],
+      "cues": [
+        [0, 0, "scale(1,0.03)"],
+        [298, 0, "scale(1,0.02)"],
+        [638, 1, "none"],
+        [808, 0.62, "rotate(58deg)"],
+        [998, 0, "rotate(44deg)"]
+      ]
+    },
+    {
+      "file": "06-spellstrike.png",
+      "role": "front",
+      "motion": "spellstrike",
+      "origin": [50, 44],
+      "bounds": [8, 9.5, 84, 69],
+      "cues": [
+        [0, 0, "translate(-47%,39%)"],
+        [637, 0, "translate(-43%,37%)"],
+        [788, 1, "none"],
+        [902, 1, "scale(1.1)"],
+        [1080, 0.21, "none"],
+        [1390, 0, "translate(41%,-37%)"]
+      ]
+    },
+    {
+      "file": "07-mana-sparks.png",
+      "role": "front",
+      "motion": "mana-sparks",
+      "origin": [24, 65],
+      "bounds": [12, 56.447, 24, 17.106],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [765, 0, "scale(0.2) rotate(-72deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [890, 1, "scale(1.2)"],
+        [1050, 0.95, "none"],
+        [1465, 0.3, "scale(0.87)"],
+        [1765, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(-27%,6%) rotate(-8deg)"],
+        [620, 0, "translate(-27%,6%) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [930, 1, "translate(1.026%,-0.22799999999999998%) rotate(0.52deg)", "ease-out"],
+        [1075, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-22.68%,5.04%) rotate(5.12deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(17%,-6%) rotate(9deg)"],
+        [783, 0, "translate(17%,-6%) rotate(9deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1093, 1, "translate(-0.646%,0.22799999999999998%) rotate(-0.585deg)", "ease-out"],
+        [1238, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(14.28%,-5.04%) rotate(-5.76deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#e4f9ff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.065,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(12%,-19%) scale(0.54)"],
+    [739, 0, "translate(12%,-19%) scale(0.54)", "cubic-bezier(.14,.76,.25,1)"],
+    [1049, 1, "translate(-1%,1%)", "ease-out"],
+    [1194, 1, "none"],
+    [2570, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2960, 0, "translate(-15%,15%)"]
+  ]
+}

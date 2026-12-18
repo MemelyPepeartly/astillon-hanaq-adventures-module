@@ -1,0 +1,181 @@
+{
+  "id": "wizard",
+  "title": "Wizard — Master of the Written Word",
+  "description": "Volumes stack around a celestial globe. A quill sweeps across the page, trailing a line of gold.",
+  "layers": [
+    {
+      "file": "01-celestial-globe.png",
+      "role": "back",
+      "motion": "celestial-globe",
+      "origin": [50, 41],
+      "bounds": [18, 6, 64, 70],
+      "cues": [
+        [0, 0, "translate(0%,-29%) rotate(11deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "translate(0%,1.1019999999999999%) rotate(-0.7150000000000001deg)", "ease-out"],
+        [455, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-24.36%) rotate(-7.04deg)"]
+      ]
+    },
+    {
+      "file": "02-library.png",
+      "role": "back",
+      "motion": "library",
+      "origin": [23, 56],
+      "bounds": [5, 39, 36, 34],
+      "cues": [
+        [0, 0, "translate(-21%,6%) rotate(-5deg)"],
+        [135, 0, "translate(-21%,6%) rotate(-5deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [445, 1, "translate(0.7979999999999999%,-0.22799999999999998%) rotate(0.325deg)", "ease-out"],
+        [590, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-17.64%,5.04%) rotate(3.2deg)"]
+      ]
+    },
+    {
+      "file": "03-blue-tome.png",
+      "role": "back",
+      "motion": "blue-tome",
+      "origin": [23, 35],
+      "bounds": [7, 27.5, 32, 15],
+      "angle": -3,
+      "cues": [
+        [0, 0, "translate(-9%,-27%) rotate(-23deg)"],
+        [219, 0, "translate(-9%,-27%) rotate(-23deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [499, 1, "translate(0%,1%) rotate(3deg)", "ease-out"],
+        [644, 1, "none"],
+        [2552, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2942, 0, "translate(-7%,-31%) rotate(-14deg)"]
+      ]
+    },
+    {
+      "file": "04-red-tome.png",
+      "role": "back",
+      "motion": "red-tome",
+      "origin": [23, 25],
+      "bounds": [7, 17.5, 32, 15],
+      "angle": 5,
+      "cues": [
+        [0, 0, "translate(-9%,-27%) rotate(-23deg)"],
+        [405, 0, "translate(-9%,-27%) rotate(-23deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [685, 1, "translate(0%,1%) rotate(3deg)", "ease-out"],
+        [830, 1, "none"],
+        [2368, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2758, 0, "translate(-7%,-31%) rotate(-14deg)"]
+      ]
+    },
+    {
+      "file": "05-inkwell.png",
+      "role": "front",
+      "motion": "inkwell",
+      "origin": [77, 60],
+      "bounds": [65, 47.5, 24, 25],
+      "cues": [
+        [0, 0, "translate(18%,-19%) rotate(22deg)"],
+        [352, 0, "translate(18%,-19%) rotate(22deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [662, 1, "translate(-0.6839999999999999%,0.722%) rotate(-1.4300000000000002deg)", "ease-out"],
+        [807, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(15.12%,-15.959999999999999%) rotate(-14.08deg)"]
+      ]
+    },
+    {
+      "file": "06-flourish.png",
+      "role": "front",
+      "motion": "flourish",
+      "origin": [23, 66],
+      "bounds": [23, 61, 54, 10],
+      "cues": [
+        [0, 0, "scale(0.02,0.74)"],
+        [843, 0, "scale(0.02,0.74)", "cubic-bezier(.14,.76,.25,1)"],
+        [1321, 1, "scale(1.06,1.04)", "ease-out"],
+        [1466, 1, "none"],
+        [2370, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 0, "scale(0.03,1)"]
+      ]
+    },
+    {
+      "file": "07-writing-quill.png",
+      "role": "front",
+      "motion": "writing-quill",
+      "origin": [66, 58],
+      "bounds": [64.5, 17, 29, 42],
+      "cues": [
+        [0, 0, "translate(15%,-13%)"],
+        [297, 0, "translate(17%,-23%) rotate(13deg)"],
+        [577, 1, "rotate(-8deg)"],
+        [773, 1, "translate(-43%,5%) rotate(-27deg)"],
+        [887, 1, "translate(-43%,10%) rotate(-9deg)"],
+        [1020, 1, "translate(-25%,6%) rotate(-19deg)"],
+        [1123, 1, "translate(-26%,10%) rotate(-9deg)"],
+        [1323, 1, "translate(4%,10%) rotate(9deg)"],
+        [1530, 1, "translate(3%,0%) rotate(3deg)"],
+        [1800, 1, "none"],
+        [2310, 1, "rotate(-4deg)"],
+        [2730, 0, "translate(20%,-17%) rotate(32deg)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,15%) rotate(-3deg)"],
+        [430, 0, "translate(0%,15%) rotate(-3deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [740, 1, "translate(0%,-0.57%) rotate(0.195deg)", "ease-out"],
+        [885, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,12.6%) rotate(1.92deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.02,1)"],
+        [860, 0, "scale(0.02,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [1260, 1, "scale(1.07,1)", "ease-out"],
+        [1405, 1, "none"],
+        [2430, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2820, 0, "scale(0.04,1)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fff4cc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.056,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,14%) rotate(3deg)"],
+    [418, 0, "translate(0%,14%) rotate(3deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [728, 1, "translate(0%,-0.532%) rotate(-0.195deg)", "ease-out"],
+    [873, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,11.76%) rotate(-1.92deg)"]
+  ]
+}

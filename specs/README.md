@@ -6,6 +6,7 @@
 | [002 Spec Kit adoption](002-spec-kit-adoption/spec.md) | Constitution, context, customized workflow and package-only CI; includes the separately requested reverse cutscene spin in 0.10.22. |
 | [003 Opaque portrait outline](003-opaque-portrait-outline/spec.md) | Per-actor toggle excluding translucent effects from the outline while preserving original artwork. |
 | [004 Your Turn styles](004-your-turn-styles/spec.md) | 15 layered styles alongside the original Electric Impact, with actor and token selection. |
+| [005 Class introductions](005-class-introductions/spec.md) | 24 additional Your Turn designs, bringing the collection to 29 classes and the selector to 40 styles. |
 
 For the next substantial change, use the next unused numbered directory. Select it explicitly; do not infer it from directory order or current branch. Small repairs can update the relevant spec with a short delta.
 

@@ -4,6 +4,9 @@ type DesignLayer = {
   file: string;
   role: "back" | "front";
   motion: string;
+  /** Trimmed sprites use stage percentages. Original padded illustrations fill the stage. */
+  bounds?: [left: number, top: number, width: number, height: number];
+  angle?: number;
   origin?: [number, number] | string;
   cues?: Cue[];
 };
@@ -153,6 +156,14 @@ export function composeTurnStage(
       image.alt = "";
       image.draggable = false;
       image.className = "astillon-yt-slice";
+      if (layer.bounds) {
+        const [left, top, width, height] = layer.bounds;
+        Object.assign(image.style, {
+          position: "absolute", left: `${left}%`, top: `${top}%`,
+          width: `${width}%`, height: `${height}%`,
+          transform: `rotate(${layer.angle ?? 0}deg)`,
+        });
+      }
       add(role, layer).append(image);
     });
   }

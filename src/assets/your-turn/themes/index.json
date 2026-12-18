@@ -88,5 +88,149 @@
     "title": "Panache",
     "manifest": "panache/design.json",
     "durationMs": 3100
+  },
+  {
+    "id": "alchemist",
+    "title": "Alchemist — Volatile Reaction",
+    "manifest": "alchemist/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "animist",
+    "title": "Animist — Borrowed Voices",
+    "manifest": "animist/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "champion",
+    "title": "Champion — Oathbound",
+    "manifest": "champion/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "cleric",
+    "title": "Cleric — The Reliquary",
+    "manifest": "cleric/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "commander",
+    "title": "Commander — The War Table",
+    "manifest": "commander/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "exemplar",
+    "title": "Exemplar — Stolen Spark",
+    "manifest": "exemplar/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "fighter",
+    "title": "Fighter — Clash of Steel",
+    "manifest": "fighter/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "guardian",
+    "title": "Guardian — Hold the Line",
+    "manifest": "guardian/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "gunslinger",
+    "title": "Gunslinger — High Noon",
+    "manifest": "gunslinger/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "inventor",
+    "title": "Inventor — Overdrive",
+    "manifest": "inventor/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "investigator",
+    "title": "Investigator — The Missing Link",
+    "manifest": "investigator/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "kineticist",
+    "title": "Kineticist — Elemental Gate",
+    "manifest": "kineticist/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "magus",
+    "title": "Magus — Spellstrike",
+    "manifest": "magus/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "monk",
+    "title": "Monk — Still Waters",
+    "manifest": "monk/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "necromancer",
+    "title": "Necromancer — Grave Chorus",
+    "manifest": "necromancer/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "oracle",
+    "title": "Oracle — The Price of Sight",
+    "manifest": "oracle/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "psychic",
+    "title": "Psychic — Mindquake",
+    "manifest": "psychic/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "rogue",
+    "title": "Rogue — Skeleton Key",
+    "manifest": "rogue/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "runesmith",
+    "title": "Runesmith — Stroke of Power",
+    "manifest": "runesmith/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "sorcerer",
+    "title": "Sorcerer — Bloodline",
+    "manifest": "sorcerer/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "summoner",
+    "title": "Summoner — Twin Pulse",
+    "manifest": "summoner/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "thaumaturge",
+    "title": "Thaumaturge — Just the Thing",
+    "manifest": "thaumaturge/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "witch",
+    "title": "Witch — Patron’s Thread",
+    "manifest": "witch/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "wizard",
+    "title": "Wizard — Master of the Written Word",
+    "manifest": "wizard/design.json",
+    "durationMs": 3100
   }
 ]

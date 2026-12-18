@@ -1,0 +1,182 @@
+{
+  "id": "gunslinger",
+  "title": "Gunslinger — High Noon",
+  "description": "Saloon doors swing apart. The cylinder turns and a puff of powder reveals a bullet hole.",
+  "layers": [
+    {
+      "file": "01-sundown.png",
+      "role": "back",
+      "motion": "sundown",
+      "origin": [50, 40],
+      "bounds": [17, 6.752, 66, 66.495],
+      "cues": [
+        [0, 0, "translate(0%,24%) rotate(0deg)"],
+        [5, 0, "translate(0%,24%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [315, 1, "translate(0%,-0.9119999999999999%) rotate(0deg)", "ease-out"],
+        [460, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,20.16%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "02-west-door.png",
+      "role": "back",
+      "motion": "west-door",
+      "origin": [11, 46],
+      "bounds": [11, 19, 26, 52],
+      "cues": [
+        [0, 0, "scale(0.9)"],
+        [90, 1, "scale(1.55,1)"],
+        [243, 1, "scale(1.54,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [548, 1, "scale(0.72,1)"],
+        [718, 1, "scale(1.07,1)"],
+        [905, 1, "none"],
+        [2440, 1, "none"],
+        [2690, 1, "scale(1.52,1)"],
+        [3060, 0, "translate(-30%,1%) scale(0.6,1)"]
+      ]
+    },
+    {
+      "file": "03-east-door.png",
+      "role": "back",
+      "motion": "east-door",
+      "origin": [89, 46],
+      "bounds": [63, 19, 26, 52],
+      "cues": [
+        [0, 0, "scale(0.9)"],
+        [90, 1, "scale(1.55,1)"],
+        [243, 1, "scale(1.54,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [548, 1, "scale(0.72,1)"],
+        [718, 1, "scale(1.07,1)"],
+        [905, 1, "none"],
+        [2440, 1, "none"],
+        [2690, 1, "scale(1.52,1)"],
+        [3060, 0, "translate(30%,1%) scale(0.6,1)"]
+      ]
+    },
+    {
+      "file": "04-six-shooter.png",
+      "role": "back",
+      "motion": "six-shooter",
+      "origin": [77, 56],
+      "bounds": [62.5, 41.049, 29, 29.902],
+      "cues": [
+        [0, 0, "translate(22%,6%)"],
+        [245, 0, "translate(22%,6%) rotate(180deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [661, 1, "rotate(-60deg)"],
+        [780, 1, "rotate(-60deg)", "ease-out"],
+        [902, 1, "rotate(4deg)"],
+        [953, 1, "none"],
+        [2510, 1, "none"],
+        [2890, 0, "translate(25%,8%) rotate(125deg)"]
+      ]
+    },
+    {
+      "file": "05-tin-star.png",
+      "role": "front",
+      "motion": "tin-star",
+      "origin": [20, 63],
+      "bounds": [9, 51.081, 22, 23.838],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(102deg)"],
+        [566, 0, "scale(0.23) rotate(102deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [876, 1, "scale(1.08) rotate(-5.1000000000000005deg)", "ease-out"],
+        [1021, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-66.3deg)"]
+      ]
+    },
+    {
+      "file": "06-bullet-hole.png",
+      "role": "front",
+      "motion": "bullet-hole",
+      "origin": [81, 66],
+      "bounds": [73, 58.338, 16, 15.325],
+      "angle": 9,
+      "cues": [
+        [0, 0, "scale(0.23) rotate(11deg)"],
+        [927, 0, "scale(0.23) rotate(11deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1237, 1, "scale(1.08) rotate(-0.55deg)", "ease-out"],
+        [1382, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-7.15deg)"]
+      ]
+    },
+    {
+      "file": "07-powder-burst.png",
+      "role": "front",
+      "motion": "powder-burst",
+      "origin": [81, 65],
+      "bounds": [68, 52.168, 26, 25.663],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [880, 0, "scale(0.1)"],
+        [956, 1, "scale(1.23)"],
+        [1070, 0.72, "none"],
+        [1320, 0, "scale(1.6)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,-14%) rotate(7deg)"],
+        [398, 0, "translate(0%,-14%) rotate(7deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [708, 1, "translate(0%,0.532%) rotate(-0.455deg)", "ease-out"],
+        [853, 1, "none"],
+        [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2890, 0, "translate(0%,-11.76%) rotate(-4.48deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-10deg)"],
+        [720, 0, "scale(0.23) rotate(-10deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1030, 1, "scale(1.08) rotate(0.5deg)", "ease-out"],
+        [1175, 1, "none"],
+        [2370, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 0, "scale(0.35) rotate(6.5deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.9,
+    "color": "#fff1c7",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.065,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,4%) rotate(-4deg)"],
+    [245, 0, "translate(0%,4%) rotate(-4deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [555, 1, "translate(0%,-0.152%) rotate(0.26deg)", "ease-out"],
+    [700, 1, "none"],
+    [2400, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2790, 0, "translate(0%,3.36%) rotate(2.56deg)"]
+  ]
+}

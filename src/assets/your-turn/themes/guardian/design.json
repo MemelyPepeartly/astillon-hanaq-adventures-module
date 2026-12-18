@@ -1,0 +1,187 @@
+{
+  "id": "guardian",
+  "title": "Guardian — Hold the Line",
+  "description": "A wall of tower shields rises from the dust. A steel bar slides across the line and bolts lock it in place.",
+  "layers": [
+    {
+      "file": "01-gatehouse.png",
+      "role": "back",
+      "motion": "gatehouse",
+      "origin": [50, 41],
+      "bounds": [19, 8, 62, 66],
+      "cues": [
+        [0, 0, "translate(0%,12%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "translate(0%,-0.45599999999999996%) rotate(0deg)", "ease-out"],
+        [455, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,10.08%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "02-west-tower.png",
+      "role": "back",
+      "motion": "west-tower",
+      "origin": [23, 45],
+      "bounds": [8, 17, 30, 56],
+      "cues": [
+        [0, 0, "translate(-19%,37%) rotate(-13deg)"],
+        [132, 0, "translate(-19%,37%) rotate(-13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [471, 1, "translate(1%,-2%) rotate(3deg)", "ease-out"],
+        [616, 1, "none"],
+        [2540, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2930, 0, "translate(-18%,35%)"]
+      ]
+    },
+    {
+      "file": "03-east-tower.png",
+      "role": "back",
+      "motion": "east-tower",
+      "origin": [77, 45],
+      "bounds": [62, 17, 30, 56],
+      "cues": [
+        [0, 0, "translate(19%,37%) rotate(13deg)"],
+        [237, 0, "translate(19%,37%) rotate(13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [576, 1, "translate(-1%,-2%) rotate(-3deg)", "ease-out"],
+        [721, 1, "none"],
+        [2540, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2930, 0, "translate(18%,35%)"]
+      ]
+    },
+    {
+      "file": "04-dust.png",
+      "role": "back",
+      "motion": "dust",
+      "origin": [50, 65],
+      "bounds": [3.5, 53.5, 93, 23],
+      "cues": [
+        [0, 0, "scale(0.12)"],
+        [445, 0, "scale(0.17)"],
+        [616, 1, "scale(1.09)"],
+        [818, 1, "none"],
+        [1450, 0, "translate(0%,-7%) scale(1.17)"]
+      ]
+    },
+    {
+      "file": "05-kite-shield.png",
+      "role": "front",
+      "motion": "kite-shield",
+      "origin": [50, 61],
+      "bounds": [34.5, 45, 31, 32],
+      "cues": [
+        [0, 0, "translate(0%,31%) rotate(0deg)"],
+        [388, 0, "translate(0%,31%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [698, 1, "translate(0%,-1.178%) rotate(0deg)", "ease-out"],
+        [843, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,26.04%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "06-reinforcement.png",
+      "role": "front",
+      "motion": "reinforcement",
+      "origin": [50, 67],
+      "bounds": [10.5, 62, 79, 10],
+      "cues": [
+        [0, 0, "translate(-96%,0%)"],
+        [539, 0, "translate(-93%,0%)", "cubic-bezier(.14,.76,.25,1)"],
+        [804, 1, "translate(1.2%,0%)"],
+        [914, 1, "none"],
+        [2335, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2700, 0, "translate(95%,0%)"]
+      ]
+    },
+    {
+      "file": "07-brass-bolt.png",
+      "role": "front",
+      "motion": "brass-bolt",
+      "origin": [21, 67],
+      "bounds": [17, 63, 8, 8],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(156deg)"],
+        [691, 0, "scale(0.23) rotate(156deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1001, 1, "scale(1.08) rotate(-7.800000000000001deg)", "ease-out"],
+        [1146, 1, "none"],
+        [2280, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2670, 0, "scale(0.35) rotate(-101.4deg)"]
+      ]
+    },
+    {
+      "file": "08-iron-bolt.png",
+      "role": "front",
+      "motion": "iron-bolt",
+      "origin": [79, 67],
+      "bounds": [75, 63, 8, 8],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-156deg)"],
+        [793, 0, "scale(0.23) rotate(-156deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1103, 1, "scale(1.08) rotate(7.800000000000001deg)", "ease-out"],
+        [1248, 1, "none"],
+        [2280, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2670, 0, "scale(0.35) rotate(101.4deg)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,8%) rotate(0deg)"],
+        [790, 0, "translate(0%,8%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1100, 1, "translate(0%,-0.304%) rotate(0deg)", "ease-out"],
+        [1245, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,6.72%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(0deg)"],
+        [936, 0, "scale(0.23) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1246, 1, "scale(1.08) rotate(0deg)", "ease-out"],
+        [1391, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fff6d9",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.09,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,-11%) scale(0.82)"],
+    [280, 0, "translate(0%,-11%) scale(0.82)", "cubic-bezier(.14,.76,.25,1)"],
+    [675, 1, "translate(0%,2%)", "ease-out"],
+    [820, 1, "none"],
+    [2560, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2950, 0, "translate(0%,18%)"]
+  ]
+}

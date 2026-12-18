@@ -1,0 +1,175 @@
+{
+  "id": "monk",
+  "title": "Monk — Still Waters",
+  "description": "A jade drop strikes still water. Ripples spread, two ink strokes close the circle and lotus petals drift down.",
+  "layers": [
+    {
+      "file": "01-mountains.png",
+      "role": "back",
+      "motion": "mountains",
+      "origin": [50, 43],
+      "bounds": [18.5, 11.5, 63, 63],
+      "cues": [
+        [0, 0, "scale(0.4)"],
+        [317, 0, "scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [829, 1, "scale(1.02)", "ease-out"],
+        [974, 1, "none"],
+        [2600, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2990, 0, "scale(0.36)"]
+      ]
+    },
+    {
+      "file": "02-water-drop.png",
+      "role": "back",
+      "motion": "water-drop",
+      "origin": [50, 62],
+      "bounds": [45.5, 55.5, 9, 13],
+      "cues": [
+        [0, 0, "translate(0%,-60%)"],
+        [112, 1, "translate(0%,-51%)", "ease-in"],
+        [408, 1, "scale(1,0.9)"],
+        [451, 0.77, "scale(1.59,0.19)"],
+        [499, 0, "scale(2,0.12)"]
+      ]
+    },
+    {
+      "file": "03-ripples.png",
+      "role": "back",
+      "motion": "ripples",
+      "origin": [50, 65],
+      "bounds": [8, 54, 84, 22],
+      "cues": [
+        [0, 0, "scale(0.08,0.04)"],
+        [388, 0, "scale(0.08,0.04)", "cubic-bezier(.14,.76,.25,1)"],
+        [810, 1, "scale(1.065)", "ease-out"],
+        [955, 1, "none"],
+        [1700, 1, "scale(1.06)"],
+        [2090, 0.83, "none"],
+        [2640, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3030, 0, "scale(0.04)"]
+      ]
+    },
+    {
+      "file": "04-ink-start.png",
+      "role": "back",
+      "motion": "ink-start",
+      "origin": [50, 41],
+      "bounds": [11, 7.5, 38, 67],
+      "cues": [
+        [0, 0, "rotate(-147deg) scale(0.32)"],
+        [398, 0, "rotate(-147deg) scale(0.32)", "cubic-bezier(.14,.76,.25,1)"],
+        [858, 1, "rotate(8deg)", "ease-out"],
+        [1003, 1, "none"],
+        [2522, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2912, 0, "rotate(115deg) scale(0.3)"]
+      ]
+    },
+    {
+      "file": "05-ink-finish.png",
+      "role": "back",
+      "motion": "ink-finish",
+      "origin": [50, 41],
+      "bounds": [51, 7.5, 38, 67],
+      "cues": [
+        [0, 0, "rotate(-147deg) scale(0.32)"],
+        [594, 0, "rotate(-147deg) scale(0.32)", "cubic-bezier(.14,.76,.25,1)"],
+        [1054, 1, "rotate(8deg)", "ease-out"],
+        [1199, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "rotate(115deg) scale(0.3)"]
+      ]
+    },
+    {
+      "file": "06-lotus.png",
+      "role": "front",
+      "motion": "lotus",
+      "origin": [23, 71],
+      "bounds": [10, 52.5, 26, 19],
+      "cues": [
+        [0, 0, "scale(0.46,0.1)"],
+        [776, 0, "scale(0.46,0.1)", "cubic-bezier(.14,.76,.25,1)"],
+        [1234, 1, "scale(1.09)", "ease-out"],
+        [1379, 1, "none"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "scale(0.29,0.05)"]
+      ]
+    },
+    {
+      "file": "07-petals.png",
+      "role": "front",
+      "motion": "petals",
+      "origin": [81, 51],
+      "bounds": [70, 41.639, 22, 18.722],
+      "cues": [
+        [0, 0, "rotate(100deg)"],
+        [631, 0, "translate(-14%,-41%) rotate(94deg)"],
+        [1100, 1, "translate(3%,-27%) rotate(48deg)"],
+        [1840, 1, "translate(-4%,-6%) rotate(-13deg)"],
+        [2270, 1, "translate(0%,5%) rotate(5deg)"],
+        [2740, 0, "translate(-7%,17%) rotate(55deg)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "scale(0.03,0.65)"],
+        [625, 0, "scale(0.03,0.65)", "cubic-bezier(.14,.76,.25,1)"],
+        [1042, 1, "scale(1.04,1)", "ease-out"],
+        [1187, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2900, 0, "scale(0.02,1)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(0%,-3%) scale(0.5)"],
+        [645, 0, "translate(0%,-3%) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "translate(0%,0.35%) scale(1.04)", "ease-out"],
+        [995, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2770, 0, "translate(0%,-3%) scale(0.4)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fff0c5",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.14,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#193732",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.89)"],
+    [694, 0, "scale(0.89)", "cubic-bezier(.14,.76,.25,1)"],
+    [1187, 1, "scale(1.015)", "ease-out"],
+    [1332, 1, "none"],
+    [2440, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2830, 0, "scale(0.82)"]
+  ]
+}

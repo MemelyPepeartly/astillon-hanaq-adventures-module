@@ -1,0 +1,177 @@
+{
+  "id": "champion",
+  "title": "Champion — Oathbound",
+  "description": "A sword plants itself before the sun. Twin standards fall from the hilt and a golden light runs down the blade.",
+  "layers": [
+    {
+      "file": "01-sunburst.png",
+      "role": "back",
+      "motion": "sunburst",
+      "origin": [50, 41],
+      "bounds": [17, 8, 66, 66],
+      "cues": [
+        [0, 0, "rotate(-31deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(4deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(19.22deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-azure-standard.png",
+      "role": "back",
+      "motion": "azure-standard",
+      "origin": [46, 18],
+      "bounds": [15, 15.5, 32, 51],
+      "cues": [
+        [0, 0, "rotate(-7deg) scale(0.83,0.035)"],
+        [311, 0, "rotate(-7deg) scale(0.83,0.035)", "cubic-bezier(.14,.76,.25,1)"],
+        [698, 1, "rotate(2deg) scale(1,1.03)", "ease-out"],
+        [843, 1, "none"],
+        [1500, 1, "rotate(-2.3deg)"],
+        [2540, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2930, 0, "scale(1,0.045)"]
+      ]
+    },
+    {
+      "file": "03-ivory-standard.png",
+      "role": "back",
+      "motion": "ivory-standard",
+      "origin": [54, 18],
+      "bounds": [53, 15.5, 32, 51],
+      "cues": [
+        [0, 0, "rotate(7deg) scale(0.83,0.035)"],
+        [401, 0, "rotate(7deg) scale(0.83,0.035)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "rotate(-2deg) scale(1,1.03)", "ease-out"],
+        [933, 1, "none"],
+        [1500, 1, "rotate(2.3deg)"],
+        [2540, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2930, 0, "scale(1,0.045)"]
+      ]
+    },
+    {
+      "file": "04-sword-of-honor.png",
+      "role": "back",
+      "motion": "sword-of-honor",
+      "origin": [50, 39],
+      "bounds": [36.5, 3, 27, 72],
+      "cues": [
+        [0, 0, "translate(0%,-54%)"],
+        [55, 1, "translate(0%,-46%)", "ease-in"],
+        [312, 1, "translate(0%,2%)"],
+        [360, 1, "translate(0%,-0.8%)"],
+        [411, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3000, 0, "translate(0%,-53%)"]
+      ]
+    },
+    {
+      "file": "05-left-wing.png",
+      "role": "front",
+      "motion": "left-wing",
+      "origin": [30, 63],
+      "bounds": [7.5, 34, 27, 32],
+      "cues": [
+        [0, 0, "rotate(-58deg) scale(0.5)"],
+        [465, 0, "rotate(-58deg) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "rotate(7deg)", "ease-out"],
+        [925, 1, "none"],
+        [2460, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2850, 0, "rotate(-48deg) scale(0.45)"]
+      ]
+    },
+    {
+      "file": "06-right-wing.png",
+      "role": "front",
+      "motion": "right-wing",
+      "origin": [70, 63],
+      "bounds": [65.5, 34, 27, 32],
+      "cues": [
+        [0, 0, "rotate(58deg) scale(0.5)"],
+        [465, 0, "rotate(58deg) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "rotate(-7deg)", "ease-out"],
+        [925, 1, "none"],
+        [2460, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2850, 0, "rotate(48deg) scale(0.45)"]
+      ]
+    },
+    {
+      "file": "07-blade-glint.png",
+      "role": "front",
+      "motion": "blade-glint",
+      "origin": [50, 13],
+      "bounds": [34.5, -2.659, 31, 31.319],
+      "cues": [
+        [0, 0, "scale(0.01)"],
+        [274, 0, "scale(0.1)"],
+        [375, 1, "scale(1.2)"],
+        [465, 1, "none"],
+        [868, 0.6, "translate(0%,55%) rotate(145deg)"],
+        [970, 0, "translate(0%,59%) scale(0.13)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,16%) rotate(0deg)"],
+        [487, 0, "translate(0%,16%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [797, 1, "translate(0%,-0.608%) rotate(0deg)", "ease-out"],
+        [942, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,13.44%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(0%,-3%) scale(0.5)"],
+        [645, 0, "translate(0%,-3%) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "translate(0%,0.35%) scale(1.04)", "ease-out"],
+        [995, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2770, 0, "translate(0%,-3%) scale(0.4)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 47,
+    "height": 5.6,
+    "color": "#ffffd8",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#23315a",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,12%) rotate(0deg)"],
+    [353, 0, "translate(0%,12%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [663, 1, "translate(0%,-0.45599999999999996%) rotate(0deg)", "ease-out"],
+    [808, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,10.08%) rotate(0deg)"]
+  ]
+}

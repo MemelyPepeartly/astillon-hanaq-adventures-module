@@ -1,0 +1,200 @@
+{
+  "id": "summoner",
+  "title": "Summoner — Twin Pulse",
+  "description": "Two seals pulse out of time. A tether draws them together and their next heartbeat lands as one.",
+  "layers": [
+    {
+      "file": "01-dual-gate.png",
+      "role": "back",
+      "motion": "dual-gate",
+      "origin": [50, 43],
+      "bounds": [16, 8.5, 68, 69],
+      "cues": [
+        [0, 0, "rotate(90deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(-8deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(-55.8deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-aqua-tether.png",
+      "role": "back",
+      "motion": "aqua-tether",
+      "origin": [31, 42],
+      "bounds": [9, 9.5, 44, 65],
+      "cues": [
+        [0, 0, "translate(-16%,0%) scale(0.28,0.18)"],
+        [282, 0, "translate(-16%,0%) scale(0.28,0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [792, 1, "translate(-3%,0%)", "ease-out"],
+        [937, 1, "none"],
+        [1220, 1, "scale(1.09)"],
+        [1470, 1, "none"],
+        [1910, 1, "scale(1.09)"],
+        [2150, 1, "none"],
+        [2590, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2980, 0, "translate(-22%,0%) scale(0.12)"]
+      ]
+    },
+    {
+      "file": "03-soul.png",
+      "role": "front",
+      "motion": "soul",
+      "origin": [19, 42],
+      "bounds": [7, 30, 24, 24],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [61, 0, "translate(-5%,-20%) scale(0.1)"],
+        [299, 1, "translate(-4%,9%) scale(1.32)"],
+        [483, 1, "translate(-4%,6%) scale(0.75)"],
+        [644, 1, "translate(-4%,5%) scale(1.1)"],
+        [1000, 1, "scale(0.81)"],
+        [1220, 1, "scale(1.23)"],
+        [1470, 1, "none"],
+        [1910, 1, "scale(1.23)"],
+        [2150, 1, "none"],
+        [2510, 1, "none"],
+        [2960, 0, "translate(-12%,26%) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "04-amber-tether.png",
+      "role": "back",
+      "motion": "amber-tether",
+      "origin": [69, 42],
+      "bounds": [47, 9.5, 44, 65],
+      "cues": [
+        [0, 0, "translate(16%,0%) scale(0.28,0.18)"],
+        [418, 0, "translate(16%,0%) scale(0.28,0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [928, 1, "translate(3%,0%)", "ease-out"],
+        [1073, 1, "none"],
+        [1220, 1, "scale(1.09)"],
+        [1470, 1, "none"],
+        [1910, 1, "scale(1.09)"],
+        [2150, 1, "none"],
+        [2590, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2980, 0, "translate(22%,0%) scale(0.12)"]
+      ]
+    },
+    {
+      "file": "05-eidolon.png",
+      "role": "front",
+      "motion": "eidolon",
+      "origin": [81, 42],
+      "bounds": [69, 30, 24, 24],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [309, 0, "translate(5%,20%) scale(0.1)"],
+        [547, 1, "translate(4%,-9%) scale(1.32)"],
+        [731, 1, "translate(4%,-6%) scale(0.75)"],
+        [892, 1, "translate(4%,-5%) scale(1.1)"],
+        [1000, 1, "scale(0.81)"],
+        [1220, 1, "scale(1.23)"],
+        [1470, 1, "none"],
+        [1910, 1, "scale(1.23)"],
+        [2150, 1, "none"],
+        [2510, 1, "none"],
+        [2960, 0, "translate(12%,-26%) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "06-shared-heartbeat.png",
+      "role": "front",
+      "motion": "shared-heartbeat",
+      "origin": [50, 63],
+      "bounds": [32, 49, 36, 28],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1042, 0, "scale(0.2) rotate(50deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1167, 1, "scale(1.2)"],
+        [1327, 0.95, "none"],
+        [1742, 0.3, "scale(0.87)"],
+        [2042, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "07-bond.png",
+      "role": "front",
+      "motion": "bond",
+      "origin": [50, 65],
+      "bounds": [38.5, 58, 23, 14],
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [803, 0, "scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [1043, 1, "scale(1.13)", "ease-out"],
+        [1188, 1, "none"],
+        [1200, 1, "scale(1.1)", "ease-in-out"],
+        [1390, 1, "none", "ease-in-out"],
+        [1825, 1, "scale(1.1)", "ease-in-out"],
+        [2015, 1, "none", "ease-in-out"],
+        [2600, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2990, 0, "scale(0.45)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(0deg)"],
+        [652, 0, "scale(0.23) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [962, 1, "scale(1.08) rotate(0deg)", "ease-out"],
+        [1107, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(0deg)"],
+        [845, 0, "scale(0.23) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1155, 1, "scale(1.08) rotate(0deg)", "ease-out"],
+        [1300, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.045,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.23) rotate(0deg)"],
+    [576, 0, "scale(0.23) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [886, 1, "scale(1.08) rotate(0deg)", "ease-out"],
+    [1031, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "scale(0.35) rotate(0deg)"]
+  ]
+}

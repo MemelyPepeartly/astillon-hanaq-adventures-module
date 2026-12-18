@@ -1,0 +1,195 @@
+{
+  "id": "necromancer",
+  "title": "Necromancer — Grave Chorus",
+  "description": "A headstone breaks the soil. Skeletal fingers reach out as the grave lights kindle one after another.",
+  "layers": [
+    {
+      "file": "01-graveyard-fence.png",
+      "role": "back",
+      "motion": "graveyard-fence",
+      "origin": [50, 52],
+      "bounds": [6, 31.5, 88, 41],
+      "cues": [
+        [0, 0, "translate(0%,15%) rotate(-2deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "translate(0%,-0.57%) rotate(0.13deg)", "ease-out"],
+        [455, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,12.6%) rotate(1.28deg)"]
+      ]
+    },
+    {
+      "file": "02-headstone.png",
+      "role": "back",
+      "motion": "headstone",
+      "origin": [50, 41],
+      "bounds": [22, 6, 56, 70],
+      "cues": [
+        [0, 0, "translate(0%,18%) rotate(-8deg)"],
+        [70, 0, "translate(0%,18%) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [548, 1, "translate(0%,-1%) rotate(1.5deg)", "ease-out"],
+        [693, 1, "none"],
+        [2575, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2965, 0, "translate(0%,35%)"]
+      ]
+    },
+    {
+      "file": "03-burial-earth.png",
+      "role": "front",
+      "motion": "burial-earth",
+      "origin": [50, 69],
+      "bounds": [11.5, 62.5, 77, 13],
+      "cues": [
+        [0, 0, "scale(0.85)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "scale(1.04)", "ease-out"],
+        [455, 1, "none"],
+        [2630, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3020, 0, "scale(0.3)"]
+      ]
+    },
+    {
+      "file": "04-left-claw.png",
+      "role": "front",
+      "motion": "left-claw",
+      "origin": [20, 69],
+      "bounds": [9, 40.679, 28, 28.642],
+      "cues": [
+        [0, 0, "translate(0%,17%) rotate(-29deg) scale(0.76)"],
+        [307, 0, "translate(0%,17%) rotate(-29deg) scale(0.76)", "cubic-bezier(.14,.76,.25,1)"],
+        [713, 1, "rotate(7deg)", "ease-out"],
+        [858, 1, "none"],
+        [1640, 1, "rotate(7deg)"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,22%) rotate(-13deg)"]
+      ]
+    },
+    {
+      "file": "05-right-claw.png",
+      "role": "front",
+      "motion": "right-claw",
+      "origin": [80, 69],
+      "bounds": [63, 40.594, 28, 28.812],
+      "cues": [
+        [0, 0, "translate(0%,17%) rotate(29deg) scale(0.76)"],
+        [432, 0, "translate(0%,17%) rotate(29deg) scale(0.76)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "rotate(-7deg)", "ease-out"],
+        [983, 1, "none"],
+        [1640, 1, "rotate(-7deg)"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,22%) rotate(13deg)"]
+      ]
+    },
+    {
+      "file": "06-first-soul.png",
+      "role": "front",
+      "motion": "first-soul",
+      "origin": [19, 30],
+      "bounds": [13, 17.833, 12, 24.335],
+      "cues": [
+        [0, 0, "translate(-4%,12%) rotate(-25deg) scale(0.4)"],
+        [496, 0, "translate(-4%,12%) rotate(-25deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [836, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [981, 1, "none"],
+        [1476, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [2026, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(2.2%,12%) rotate(25deg)"]
+      ]
+    },
+    {
+      "file": "07-second-soul.png",
+      "role": "front",
+      "motion": "second-soul",
+      "origin": [82, 31],
+      "bounds": [77, 20.86, 10, 20.279],
+      "cues": [
+        [0, 0, "translate(5%,14%) rotate(38deg) scale(0.4)"],
+        [714, 0, "translate(5%,14%) rotate(38deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [1054, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [1199, 1, "none"],
+        [1694, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [2244, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-2.75%,14%) rotate(-38deg)"]
+      ]
+    },
+    {
+      "file": "08-vengeful-spirit.png",
+      "role": "back",
+      "motion": "vengeful-spirit",
+      "origin": [71, 19],
+      "bounds": [59.5, 5.848, 23, 26.304],
+      "cues": [
+        [0, 0, "translate(17%,17%) rotate(-12deg) scale(0.4)"],
+        [893, 0, "translate(17%,17%) rotate(-12deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [1233, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [1378, 1, "none"],
+        [1873, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [2423, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-9.350000000000001%,17%) rotate(12deg)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,9%) rotate(-1deg)"],
+        [593, 0, "translate(0%,9%) rotate(-1deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [903, 1, "translate(0%,-0.34199999999999997%) rotate(0.065deg)", "ease-out"],
+        [1048, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,7.56%) rotate(0.64deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(0%,6%) rotate(0deg)"],
+        [705, 0, "translate(0%,6%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1015, 1, "translate(0%,-0.22799999999999998%) rotate(0deg)", "ease-out"],
+        [1160, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,5.04%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 48,
+    "height": 5,
+    "color": "#ccffe0",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#172c20",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,12%) scale(0.91)"],
+    [512, 0, "translate(0%,12%) scale(0.91)", "cubic-bezier(.14,.76,.25,1)"],
+    [935, 1, "translate(0%,-0.7%)", "ease-out"],
+    [1080, 1, "none"],
+    [2520, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2910, 0, "translate(0%,13%)"]
+  ]
+}

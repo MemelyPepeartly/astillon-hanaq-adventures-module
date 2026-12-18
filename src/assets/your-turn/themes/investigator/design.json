@@ -1,0 +1,195 @@
+{
+  "id": "investigator",
+  "title": "Investigator — The Missing Link",
+  "description": "Photos pin themselves to the case board. Red threads snap taut and a brass lens sweeps over the fingerprint.",
+  "layers": [
+    {
+      "file": "01-evidence-board.png",
+      "role": "back",
+      "motion": "evidence-board",
+      "origin": [50, 45],
+      "bounds": [13.5, 15.5, 73, 59],
+      "cues": [
+        [0, 0, "translate(0%,-17%) rotate(-7deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "translate(0%,0.646%) rotate(0.455deg)", "ease-out"],
+        [455, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-14.28%) rotate(4.48deg)"]
+      ]
+    },
+    {
+      "file": "02-manor-photo.png",
+      "role": "back",
+      "motion": "manor-photo",
+      "origin": [24, 29],
+      "bounds": [10, 17.011, 28, 23.979],
+      "angle": -13,
+      "cues": [
+        [0, 0, "translate(-20%,-12%) rotate(-20deg)"],
+        [135, 0, "translate(-20%,-12%) rotate(-20deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [445, 1, "translate(0.76%,0.45599999999999996%) rotate(1.3deg)", "ease-out"],
+        [590, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-16.8%,-10.08%) rotate(12.8deg)"]
+      ]
+    },
+    {
+      "file": "03-crime-scene.png",
+      "role": "back",
+      "motion": "crime-scene",
+      "origin": [24, 56],
+      "bounds": [11.5, 44.202, 25, 23.597],
+      "angle": 11,
+      "cues": [
+        [0, 0, "translate(-10%,18%) rotate(22deg)"],
+        [220, 0, "translate(-10%,18%) rotate(22deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [530, 1, "translate(0.38%,-0.6839999999999999%) rotate(-1.4300000000000002deg)", "ease-out"],
+        [675, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-8.4%,15.12%) rotate(-14.08deg)"]
+      ]
+    },
+    {
+      "file": "04-fingerprint.png",
+      "role": "back",
+      "motion": "fingerprint",
+      "origin": [77, 35],
+      "bounds": [63.5, 21.387, 27, 27.227],
+      "angle": 12,
+      "cues": [
+        [0, 0, "translate(19%,-15%) rotate(15deg)"],
+        [300, 0, "translate(19%,-15%) rotate(15deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [610, 1, "translate(-0.722%,0.57%) rotate(-0.9750000000000001deg)", "ease-out"],
+        [755, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(15.959999999999999%,-12.6%) rotate(-9.6deg)"]
+      ]
+    },
+    {
+      "file": "05-first-lead.png",
+      "role": "back",
+      "motion": "first-lead",
+      "origin": [23, 23],
+      "bounds": [22.5, 18.513, 49, 10.974],
+      "angle": 3,
+      "cues": [
+        [0, 0, "scale(0.01,1)"],
+        [428, 0, "scale(0.01,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [673, 1, "scale(1.05,1)", "ease-out"],
+        [818, 1, "none"],
+        [2420, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2810, 0, "scale(0.01,1)"]
+      ]
+    },
+    {
+      "file": "06-second-lead.png",
+      "role": "back",
+      "motion": "second-lead",
+      "origin": [72, 27],
+      "bounds": [19.5, 32.841, 55, 12.318],
+      "angle": -26,
+      "cues": [
+        [0, 0, "scale(0.01,1)"],
+        [615, 0, "scale(0.01,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "scale(1.03,1)", "ease-out"],
+        [983, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2770, 0, "scale(0.01,1)"]
+      ]
+    },
+    {
+      "file": "07-magnifying-lens.png",
+      "role": "front",
+      "motion": "magnifying-lens",
+      "origin": [80, 44],
+      "bounds": [65, 29.159, 30, 29.683],
+      "cues": [
+        [0, 0, "translate(22%,15%)"],
+        [582, 0, "translate(22%,15%)", "cubic-bezier(.14,.76,.25,1)"],
+        [916, 1, "translate(-4%,6%) rotate(-12deg)"],
+        [1380, 1, "translate(-3%,-4%)"],
+        [1950, 1, "translate(2%,-4%)"],
+        [2230, 1, "none"],
+        [2420, 1, "none"],
+        [2760, 0, "translate(22%,9%) rotate(36deg)"]
+      ]
+    },
+    {
+      "file": "08-case-seal.png",
+      "role": "front",
+      "motion": "case-seal",
+      "origin": [21, 65],
+      "bounds": [13.5, 57.418, 15, 15.165],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(18deg)"],
+        [829, 0, "scale(0.23) rotate(18deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1139, 1, "scale(1.08) rotate(-0.9deg)", "ease-out"],
+        [1284, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-11.700000000000001deg)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(-24%,2%) rotate(-6deg)"],
+        [562, 0, "translate(-24%,2%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [872, 1, "translate(0.9119999999999999%,-0.076%) rotate(0.39deg)", "ease-out"],
+        [1017, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-20.16%,1.68%) rotate(3.84deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(7deg)"],
+        [805, 0, "scale(0.23) rotate(7deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1115, 1, "scale(1.08) rotate(-0.35000000000000003deg)", "ease-out"],
+        [1260, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-4.55deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fbe5aa",
+    "font": "Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": -0.01,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,15%) rotate(-4deg)"],
+    [442, 0, "translate(0%,15%) rotate(-4deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [752, 1, "translate(0%,-0.57%) rotate(0.26deg)", "ease-out"],
+    [897, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,12.6%) rotate(2.56deg)"]
+  ]
+}

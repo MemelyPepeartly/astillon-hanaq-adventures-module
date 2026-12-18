@@ -1,0 +1,199 @@
+{
+  "id": "inventor",
+  "title": "Inventor — Overdrive",
+  "description": "An exploded schematic fits itself together. Pistons pump, a gear spins up and the needle slams into the red.",
+  "layers": [
+    {
+      "file": "01-schematic.png",
+      "role": "back",
+      "motion": "schematic",
+      "origin": [50, 43],
+      "bounds": [13.5, 12, 73, 62],
+      "angle": -5,
+      "cues": [
+        [0, 0, "scale(0.02,1) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [361, 1, "scale(1.04,1)", "ease-out"],
+        [506, 1, "none"],
+        [2630, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3020, 0, "scale(0.03,1)"]
+      ]
+    },
+    {
+      "file": "02-flywheel.png",
+      "role": "back",
+      "motion": "flywheel",
+      "origin": [36, 41],
+      "bounds": [7.5, 12.5, 57, 57],
+      "cues": [
+        [0, 0, "translate(-28%,0%) rotate(-150deg)"],
+        [515, 1, "rotate(45deg)"],
+        [1240, 1, "rotate(215deg)"],
+        [1960, 1, "rotate(361deg)"],
+        [2480, 1, "rotate(409deg)"],
+        [2950, 0, "translate(-30%,0%) rotate(610deg)"]
+      ]
+    },
+    {
+      "file": "03-intake.png",
+      "role": "back",
+      "motion": "intake",
+      "origin": [22, 45],
+      "bounds": [9.5, 23.5, 25, 43],
+      "angle": -20,
+      "cues": [
+        [0, 0, "translate(-28%,-21%)"],
+        [71, 0, "translate(-28%,-21%)", "cubic-bezier(.14,.76,.25,1)"],
+        [409, 1, "translate(1%,2%)", "ease-out"],
+        [554, 1, "none"],
+        [850, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1025, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1200, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1375, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1550, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1725, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1900, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-29%,13%)"]
+      ]
+    },
+    {
+      "file": "04-exhaust.png",
+      "role": "back",
+      "motion": "exhaust",
+      "origin": [78, 45],
+      "bounds": [65.5, 23.5, 25, 43],
+      "angle": 20,
+      "cues": [
+        [0, 0, "translate(28%,-21%)"],
+        [227, 0, "translate(28%,-21%)", "cubic-bezier(.14,.76,.25,1)"],
+        [565, 1, "translate(-1%,2%)", "ease-out"],
+        [710, 1, "none"],
+        [850, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1025, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1200, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1375, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1550, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [1725, 1, "translate(0%,3.4%)", "ease-in-out"],
+        [1900, 1, "translate(0%,-3.4%)", "ease-in-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(29%,13%)"]
+      ]
+    },
+    {
+      "file": "05-pressure-gauge.png",
+      "role": "front",
+      "motion": "pressure-gauge",
+      "origin": [76, 56],
+      "bounds": [62.5, 42.5, 27, 27],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-90deg)"],
+        [419, 0, "scale(0.23) rotate(-90deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [729, 1, "scale(1.08) rotate(4.5deg)", "ease-out"],
+        [874, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(58.5deg)"]
+      ]
+    },
+    {
+      "file": "06-needle.png",
+      "role": "front",
+      "motion": "needle",
+      "origin": [76, 55.5],
+      "bounds": [74.5, 46.5, 3, 11],
+      "cues": [
+        [0, 0, "rotate(-130deg)"],
+        [696, 0, "rotate(-130deg)"],
+        [774, 1, "rotate(-113deg)"],
+        [935, 1, "rotate(10deg)"],
+        [978, 1, "rotate(-18deg)"],
+        [1120, 1, "rotate(70deg)"],
+        [1240, 1, "rotate(51deg)"],
+        [1290, 1, "rotate(73deg)"],
+        [1640, 1, "rotate(61deg)"],
+        [1770, 1, "rotate(75deg)"],
+        [2200, 1, "rotate(68deg)"],
+        [2410, 1, "rotate(77deg)"],
+        [2570, 0, "rotate(-113deg)"]
+      ]
+    },
+    {
+      "file": "07-blowout.png",
+      "role": "front",
+      "motion": "blowout",
+      "origin": [79, 37],
+      "bounds": [64.5, 25.527, 29, 22.946],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1086, 0, "scale(0.2) rotate(15deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1211, 1, "scale(1.2)"],
+        [1371, 0.95, "none"],
+        [1786, 0.3, "scale(0.87)"],
+        [2086, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(-26%,1%) rotate(0deg)"],
+        [516, 0, "translate(-26%,1%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [826, 1, "translate(0.988%,-0.038%) rotate(0deg)", "ease-out"],
+        [971, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-21.84%,0.84%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(18%,0%) rotate(0deg)"],
+        [650, 0, "translate(18%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [960, 1, "translate(-0.6839999999999999%,0%) rotate(0deg)", "ease-out"],
+        [1105, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(15.12%,0%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#ffe9b8",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#222f39",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,21%) rotate(3deg)"],
+    [451, 0, "translate(0%,21%) rotate(3deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [761, 1, "translate(0%,-0.7979999999999999%) rotate(-0.195deg)", "ease-out"],
+    [906, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,17.64%) rotate(-1.92deg)"]
+  ]
+}

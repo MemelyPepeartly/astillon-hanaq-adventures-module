@@ -1,0 +1,182 @@
+{
+  "id": "alchemist",
+  "title": "Alchemist — Volatile Reaction",
+  "description": "Twin vials tip inward. Emerald and amber clouds flare behind the flask as bubbles rise.",
+  "layers": [
+    {
+      "file": "01-transmutation-dial.png",
+      "role": "back",
+      "motion": "transmutation-dial",
+      "origin": [50, 42],
+      "bounds": [16, 8.405, 68, 67.19],
+      "cues": [
+        [0, 0, "rotate(-82deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(6deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(50.839999999999996deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-verdant-pour.png",
+      "role": "back",
+      "motion": "verdant-pour",
+      "origin": [21, 19],
+      "bounds": [12.5, 6.685, 23, 32.63],
+      "cues": [
+        [0, 0, "translate(-16%,-6%) rotate(-96deg)"],
+        [60, 0, "translate(-16%,-6%) rotate(-96deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [475, 1, "rotate(13deg)", "ease-out"],
+        [620, 1, "none"],
+        [1320, 1, "rotate(-8deg)"],
+        [2110, 1, "rotate(3deg)"],
+        [2640, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3030, 0, "translate(-24%,-5%) rotate(-75deg)"]
+      ]
+    },
+    {
+      "file": "03-amber-pour.png",
+      "role": "back",
+      "motion": "amber-pour",
+      "origin": [79, 19],
+      "bounds": [64.5, 6.741, 23, 32.517],
+      "cues": [
+        [0, 0, "translate(16%,-6%) rotate(96deg)"],
+        [115, 0, "translate(16%,-6%) rotate(96deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [520, 1, "rotate(-13deg)", "ease-out"],
+        [665, 1, "none"],
+        [1330, 1, "rotate(8deg)"],
+        [2170, 1, "rotate(-2deg)"],
+        [2610, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3000, 0, "translate(24%,-5%) rotate(75deg)"]
+      ]
+    },
+    {
+      "file": "04-emerald-plume.png",
+      "role": "back",
+      "motion": "emerald-plume",
+      "origin": [32, 67],
+      "bounds": [3.5, 25.796, 43, 44.408],
+      "cues": [
+        [0, 0, "translate(18%,20%) rotate(-46deg) scale(0.4)"],
+        [430, 0, "translate(18%,20%) rotate(-46deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [770, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [915, 1, "none"],
+        [1410, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [1960, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-9.9%,20%) rotate(46deg)"]
+      ]
+    },
+    {
+      "file": "05-topaz-plume.png",
+      "role": "back",
+      "motion": "topaz-plume",
+      "origin": [68, 67],
+      "bounds": [54.5, 26.865, 43, 42.269],
+      "cues": [
+        [0, 0, "translate(-18%,20%) rotate(46deg) scale(0.4)"],
+        [495, 0, "translate(-18%,20%) rotate(46deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [835, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [980, 1, "none"],
+        [1475, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [2025, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(9.9%,20%) rotate(-46deg)"]
+      ]
+    },
+    {
+      "file": "06-boiling-flask.png",
+      "role": "front",
+      "motion": "boiling-flask",
+      "origin": [19, 62],
+      "bounds": [8.5, 48.97, 21, 26.06],
+      "cues": [
+        [0, 0, "translate(-5%,18%) rotate(-11deg)"],
+        [115, 0, "translate(-5%,18%) rotate(-11deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [425, 1, "translate(0.19%,-0.6839999999999999%) rotate(0.7150000000000001deg)", "ease-out"],
+        [570, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-4.2%,15.12%) rotate(7.04deg)"]
+      ]
+    },
+    {
+      "file": "07-rising-bubbles.png",
+      "role": "front",
+      "motion": "rising-bubbles",
+      "origin": [83, 53],
+      "bounds": [73, 43.432, 20, 19.135],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [490, 0, "translate(-8%,17%) scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "scale(1.15)"],
+        [1150, 1, "none"],
+        [2370, 0.89, "translate(-2%,-9%) rotate(15deg)"],
+        [2650, 0, "translate(1%,-22%) scale(0.4)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,9%) scale(0.62,1)"],
+        [470, 0, "translate(0%,9%) scale(0.62,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "translate(0%,-0.7%) scale(1.03,1)", "ease-out"],
+        [925, 1, "none"],
+        [2480, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,12%) scale(0.68,1)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(0%,-3%) scale(0.5)"],
+        [645, 0, "translate(0%,-3%) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "translate(0%,0.35%) scale(1.04)", "ease-out"],
+        [995, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2770, 0, "translate(0%,-3%) scale(0.4)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.4,
+    "color": "#ffffd5",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#173726",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.65)"],
+    [460, 0, "scale(0.65)", "cubic-bezier(.14,.76,.25,1)"],
+    [770, 1, "scale(1.035)", "ease-out"],
+    [915, 1, "none"],
+    [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2860, 0, "scale(0.58)"]
+  ]
+}

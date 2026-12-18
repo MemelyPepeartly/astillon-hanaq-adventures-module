@@ -1,0 +1,189 @@
+{
+  "id": "animist",
+  "title": "Animist — Borrowed Voices",
+  "description": "Three masks circle a jade gateway. The stag turns to face you as the others recede into the mist.",
+  "layers": [
+    {
+      "file": "01-jade-gate.png",
+      "role": "back",
+      "motion": "jade-gate",
+      "origin": [50, 43],
+      "bounds": [15.5, 8.5, 69, 69],
+      "cues": [
+        [0, 0, "scale(0.16,0.43) rotate(-30deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [472, 1, "scale(1.07)", "ease-out"],
+        [617, 1, "none"],
+        [2640, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3030, 0, "scale(0.13,0.86)"]
+      ]
+    },
+    {
+      "file": "02-spring-mist.png",
+      "role": "back",
+      "motion": "spring-mist",
+      "origin": [24, 51],
+      "bounds": [3.5, 25.5, 41, 51],
+      "cues": [
+        [0, 0, "translate(15%,9%) rotate(-19deg) scale(0.4)"],
+        [116, 0, "translate(15%,9%) rotate(-19deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [456, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [601, 1, "none"],
+        [1096, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [1646, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-8.25%,9%) rotate(19deg)"]
+      ]
+    },
+    {
+      "file": "03-winter-mist.png",
+      "role": "back",
+      "motion": "winter-mist",
+      "origin": [76, 51],
+      "bounds": [55.5, 25.5, 41, 51],
+      "cues": [
+        [0, 0, "translate(-15%,9%) rotate(19deg) scale(0.4)"],
+        [116, 0, "translate(-15%,9%) rotate(19deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [456, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [601, 1, "none"],
+        [1096, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [1646, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(8.25%,9%) rotate(-19deg)"]
+      ]
+    },
+    {
+      "file": "04-owl.png",
+      "role": "back",
+      "motion": "owl",
+      "origin": [50, 42],
+      "bounds": [10.5, 28.004, 23, 23.992],
+      "angle": -12,
+      "cues": [
+        [0, 0, "rotate(-64deg)"],
+        [135, 0, "rotate(-60deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [555, 1, "rotate(22deg)"],
+        [908, 1, "rotate(-4deg)"],
+        [1128, 1, "none"],
+        [1610, 0.8, "translate(-3%,4%) scale(0.85)"],
+        [2240, 0.6, "translate(-2%,-2%) scale(0.81)"],
+        [2680, 0, "rotate(41deg) scale(0.17)"]
+      ]
+    },
+    {
+      "file": "05-fox.png",
+      "role": "back",
+      "motion": "fox",
+      "origin": [50, 42],
+      "bounds": [66.5, 28.531, 23, 22.939],
+      "angle": 12,
+      "cues": [
+        [0, 0, "rotate(64deg)"],
+        [135, 0, "rotate(60deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [555, 1, "rotate(-22deg)"],
+        [908, 1, "rotate(4deg)"],
+        [1128, 1, "none"],
+        [1610, 0.8, "translate(3%,4%) scale(0.85)"],
+        [2240, 0.6, "translate(2%,-2%) scale(0.81)"],
+        [2680, 0, "rotate(-41deg) scale(0.17)"]
+      ]
+    },
+    {
+      "file": "06-stag.png",
+      "role": "back",
+      "motion": "stag",
+      "origin": [50, 17],
+      "bounds": [38, 4, 24, 26],
+      "cues": [
+        [0, 0, "scale(0.15)"],
+        [293, 0, "translate(-17%,15%) rotate(-28deg) scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [808, 1, "rotate(12deg)"],
+        [1010, 1, "rotate(-10deg)"],
+        [1250, 1, "scale(0.12,1)"],
+        [1430, 1, "scale(1.15)"],
+        [1680, 1, "none"],
+        [2390, 1, "translate(0%,-1%)"],
+        [2800, 0, "scale(0.07,1)"]
+      ]
+    },
+    {
+      "file": "07-feather-charm.png",
+      "role": "front",
+      "motion": "feather-charm",
+      "origin": [22, 50],
+      "bounds": [16, 49.5, 14, 23],
+      "cues": [
+        [0, 0, "translate(0%,-15%) rotate(38deg)"],
+        [603, 0, "translate(0%,-15%) rotate(38deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [898, 1, "rotate(-14.44deg)", "ease-out"],
+        [1043, 1, "none"],
+        [1258, 1, "rotate(4.94deg)", "ease-in-out"],
+        [1588, 1, "rotate(-3.42deg)", "ease-in-out"],
+        [2053, 1, "rotate(1.71deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-15%) rotate(38deg)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,13%) rotate(0deg)"],
+        [564, 0, "translate(0%,13%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [874, 1, "translate(0%,-0.494%) rotate(0deg)", "ease-out"],
+        [1019, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,10.92%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(15deg)"],
+        [722, 0, "scale(0.23) rotate(15deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1032, 1, "scale(1.08) rotate(-0.75deg)", "ease-out"],
+        [1177, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-9.75deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fff0c8",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.055,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(1,0.46) translate(0%,18%)"],
+    [470, 0, "scale(1,0.46) translate(0%,18%)", "cubic-bezier(.14,.76,.25,1)"],
+    [850, 1, "translate(0%,-2%)", "ease-out"],
+    [995, 1, "none"],
+    [2420, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2810, 0, "scale(0.02,1)"]
+  ]
+}

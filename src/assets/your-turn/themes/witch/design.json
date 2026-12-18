@@ -1,0 +1,186 @@
+{
+  "id": "witch",
+  "title": "Witch — Patron’s Thread",
+  "description": "A spindle twirls and pulls a scarlet thread around thornwood. Feather charms settle with a single swing of a bell.",
+  "layers": [
+    {
+      "file": "01-thorn-moon.png",
+      "role": "back",
+      "motion": "thorn-moon",
+      "origin": [50, 42],
+      "bounds": [13, 6.659, 74, 70.682],
+      "cues": [
+        [0, 0, "rotate(-26deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(3deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(16.12deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-scarlet-loop.png",
+      "role": "back",
+      "motion": "scarlet-loop",
+      "origin": [50, 43],
+      "bounds": [17, 12.632, 66, 60.736],
+      "cues": [
+        [0, 0, "rotate(-245deg) scale(0.18)"],
+        [123, 0, "rotate(-245deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [774, 1, "rotate(9deg) scale(1.075)", "ease-out"],
+        [919, 1, "none"],
+        [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2890, 0, "rotate(170deg) scale(0.26)"]
+      ]
+    },
+    {
+      "file": "03-spindle.png",
+      "role": "back",
+      "motion": "spindle",
+      "origin": [20, 35],
+      "bounds": [12.5, 21.017, 15, 27.966],
+      "angle": -22,
+      "cues": [
+        [0, 0, "translate(-5%,-12%) rotate(-520deg)"],
+        [85, 0, "translate(-5%,-12%) rotate(-520deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [687, 1, "rotate(25deg)", "ease-out"],
+        [832, 1, "none"],
+        [2560, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2950, 0, "translate(-10%,-16%) rotate(260deg)"]
+      ]
+    },
+    {
+      "file": "04-raven-feathers.png",
+      "role": "front",
+      "motion": "raven-feathers",
+      "origin": [20, 44],
+      "bounds": [10, 42.754, 14, 22.493],
+      "cues": [
+        [0, 0, "translate(0%,-15%) rotate(-42deg)"],
+        [273, 0, "translate(0%,-15%) rotate(-42deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [568, 1, "rotate(15.96deg)", "ease-out"],
+        [713, 1, "none"],
+        [928, 1, "rotate(-5.46deg)", "ease-in-out"],
+        [1258, 1, "rotate(3.78deg)", "ease-in-out"],
+        [1723, 1, "rotate(-1.89deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-15%) rotate(-42deg)"]
+      ]
+    },
+    {
+      "file": "05-bone-charms.png",
+      "role": "back",
+      "motion": "bone-charms",
+      "origin": [78, 17],
+      "bounds": [71.5, 17.316, 13, 23.368],
+      "cues": [
+        [0, 0, "translate(0%,-15%) rotate(41deg)"],
+        [337, 0, "translate(0%,-15%) rotate(41deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [632, 1, "rotate(-15.58deg)", "ease-out"],
+        [777, 1, "none"],
+        [992, 1, "rotate(5.33deg)", "ease-in-out"],
+        [1322, 1, "rotate(-3.69deg)", "ease-in-out"],
+        [1787, 1, "rotate(1.845deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-15%) rotate(41deg)"]
+      ]
+    },
+    {
+      "file": "06-mushroom-branch.png",
+      "role": "front",
+      "motion": "mushroom-branch",
+      "origin": [80, 61],
+      "bounds": [66.5, 48.129, 27, 25.741],
+      "cues": [
+        [0, 0, "translate(15%,7%) rotate(38deg)"],
+        [365, 0, "translate(15%,7%) rotate(38deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [675, 1, "translate(-0.57%,-0.266%) rotate(-2.47deg)", "ease-out"],
+        [820, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(12.6%,5.88%) rotate(-24.32deg)"]
+      ]
+    },
+    {
+      "file": "07-brass-bell.png",
+      "role": "front",
+      "motion": "brass-bell",
+      "origin": [82, 40],
+      "bounds": [77, 39.839, 10, 16.322],
+      "cues": [
+        [0, 0, "translate(0%,-6%)"],
+        [611, 0, "translate(0%,-6%)"],
+        [821, 1, "none"],
+        [1015, 1, "rotate(33deg)", "ease-in-out"],
+        [1339, 1, "rotate(-24deg)", "ease-in-out"],
+        [1565, 1, "rotate(8deg)"],
+        [1800, 1, "none"],
+        [2450, 1, "none"],
+        [2810, 0, "translate(0%,-12%)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 76.3],
+      "bounds": [14.5, 69.05, 71, 14.5],
+      "cues": [
+        [0, 0, "translate(0%,9%) scale(0.62,1)"],
+        [470, 0, "translate(0%,9%) scale(0.62,1)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "translate(0%,-0.7%) scale(1.03,1)", "ease-out"],
+        [925, 1, "none"],
+        [2480, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,12%) scale(0.68,1)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 85],
+      "bounds": [36, 81.875, 28, 6.25],
+      "cues": [
+        [0, 0, "translate(0%,-3%) scale(0.5)"],
+        [645, 0, "translate(0%,-3%) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "translate(0%,0.35%) scale(1.04)", "ease-out"],
+        [995, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2770, 0, "translate(0%,-3%) scale(0.4)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 76.3,
+    "width": 49,
+    "height": 5.6,
+    "color": "#fae0ff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.025,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 85,
+    "width": 18.6,
+    "height": 2.12,
+    "color": "#411a4a",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,9%) rotate(-4deg) scale(0.4)"],
+    [324, 0, "translate(0%,9%) rotate(-4deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+    [664, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+    [809, 1, "none"],
+    [1304, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+    [1854, 1, "translate(0%,-0.35%)", "ease-out"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,9%) rotate(4deg)"]
+  ]
+}
