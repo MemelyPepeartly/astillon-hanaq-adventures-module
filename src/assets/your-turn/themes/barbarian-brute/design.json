@@ -1,0 +1,501 @@
+{
+  "title": "Barbarian / Brute",
+  "id": "barbarian-brute",
+  "description": "A hide shield hits first. Two horns lock into its rim and three crimson claw marks rake across the iron.",
+  "layers": [
+    {
+      "file": "01-trophy-shield.png",
+      "role": "back",
+      "motion": "trophy-shield",
+      "origin": [
+        50,
+        59
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-26%) scale(1.20) rotate(-7deg)"
+        ],
+        [
+          5,
+          0,
+          "translateY(-26%) scale(1.20) rotate(-7deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          177,
+          1,
+          "translateY(1.8%) scale(.96) rotate(1.1deg)",
+          "ease-out"
+        ],
+        [
+          390,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2695,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          3090,
+          0,
+          "translateY(24%) scale(.83)"
+        ]
+      ]
+    },
+    {
+      "file": "02-left-aurochs-horn.png",
+      "role": "back",
+      "motion": "left-aurochs-horn",
+      "origin": [
+        38,
+        24
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-24%,-4%) rotate(-39deg)"
+        ],
+        [
+          135,
+          0,
+          "translate(-24%,-4%) rotate(-39deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          368,
+          1,
+          "translate(1.2%,.3%) rotate(6deg)",
+          "ease-out"
+        ],
+        [
+          546,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2640,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2975,
+          0,
+          "translate(-25%,-8%) rotate(-31deg)"
+        ]
+      ]
+    },
+    {
+      "file": "03-right-aurochs-horn.png",
+      "role": "back",
+      "motion": "right-aurochs-horn",
+      "origin": [
+        63,
+        24
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(27%,-9%) rotate(42deg)"
+        ],
+        [
+          217,
+          0,
+          "translate(27%,-9%) rotate(42deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          430,
+          1,
+          "translate(-1%,.3%) rotate(-5deg)",
+          "ease-out"
+        ],
+        [
+          617,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2600,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2900,
+          0,
+          "translate(24%,-7%) rotate(29deg)"
+        ]
+      ]
+    },
+    {
+      "file": "04-iron-tusk-guard.png",
+      "role": "back",
+      "motion": "iron-tusk-guard",
+      "origin": [
+        30,
+        35
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-24%,9%) rotate(-17deg)"
+        ],
+        [
+          313,
+          0,
+          "translate(-24%,9%) rotate(-17deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          551,
+          1,
+          "translate(1%,.1%) rotate(2deg)",
+          "ease-out"
+        ],
+        [
+          715,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2570,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2935,
+          0,
+          "translate(-18%,8%) rotate(-20deg)"
+        ]
+      ]
+    },
+    {
+      "file": "05-red-iron-guard.png",
+      "role": "back",
+      "motion": "red-iron-guard",
+      "origin": [
+        69,
+        35
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(22%,7%) rotate(19deg)"
+        ],
+        [
+          375,
+          0,
+          "translate(22%,7%) rotate(19deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          597,
+          1,
+          "translate(-.9%,.6%) rotate(-2.1deg)",
+          "ease-out"
+        ],
+        [
+          790,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2520,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2865,
+          0,
+          "translate(22%,10%) rotate(15deg)"
+        ]
+      ]
+    },
+    {
+      "file": "06-rawhide-streamers.png",
+      "role": "back",
+      "motion": "rawhide-streamers",
+      "origin": [
+        74.3,
+        50.4
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-5%) rotate(-39deg) scale(.74)"
+        ],
+        [
+          468,
+          0,
+          "translateY(-5%) rotate(-39deg) scale(.74)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          656,
+          1,
+          "rotate(9deg)",
+          "ease-out"
+        ],
+        [
+          850,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1320,
+          1,
+          "rotate(-3.4deg)",
+          "ease-in-out"
+        ],
+        [
+          1800,
+          1,
+          "rotate(2.7deg)",
+          "ease-in-out"
+        ],
+        [
+          2225,
+          1,
+          "none"
+        ],
+        [
+          2490,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2780,
+          0,
+          "rotate(-32deg) translateY(10%)"
+        ]
+      ]
+    },
+    {
+      "file": "07-crimson-claw-streaks.png",
+      "role": "back",
+      "motion": "crimson-claw-streaks",
+      "origin": [
+        17,
+        67
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-6%,6%) scale(.48,.12)"
+        ],
+        [
+          605,
+          0,
+          "translate(-6%,6%) scale(.48,.12)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          726,
+          1,
+          "translate(.4%,-.5%) scale(1.04,1.08)",
+          "ease-out"
+        ],
+        [
+          917,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2450,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2700,
+          0,
+          "translate(8%,-10%) scale(.72,1.15)"
+        ]
+      ]
+    },
+    {
+      "file": "08-notched-iron.png",
+      "role": "front",
+      "motion": "notched-iron",
+      "origin": [
+        50,
+        75.9
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-21%,7%) rotate(-7deg)"
+        ],
+        [
+          520,
+          0,
+          "translate(-21%,7%) rotate(-7deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          754,
+          1,
+          "translate(.9%,-.45%) rotate(.7deg)",
+          "ease-out"
+        ],
+        [
+          935,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2465,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2810,
+          0,
+          "translate(21%,9%) rotate(6deg)"
+        ]
+      ]
+    },
+    {
+      "file": "09-red-iron-tag.png",
+      "role": "front",
+      "motion": "red-iron-tag",
+      "origin": [
+        50,
+        82.59
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-8%) scaleY(.32)"
+        ],
+        [
+          684,
+          0,
+          "translateY(-8%) scaleY(.32)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          870,
+          1,
+          "translateY(.5%) scaleY(1.08)",
+          "ease-out"
+        ],
+        [
+          1000,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2400,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2700,
+          0,
+          "translateY(9%) scale(.72)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    25.5,
+    16.2,
+    49,
+    58.7
+  ],
+  "name": {
+    "x": 50,
+    "y": 75.9,
+    "width": 61,
+    "height": 6.9,
+    "rotate": 0,
+    "color": "#fff1d9",
+    "font": "Impact, \"Arial Black\", \"Liberation Sans Narrow\", sans-serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": 0.02,
+    "motionLayer": "08-notched-iron.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 82.59,
+    "width": 20.5,
+    "height": 2.75,
+    "rotate": 0,
+    "color": "#ffe8cb",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Arial, sans-serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": 0.1,
+    "motionLayer": "09-red-iron-tag.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(-10%) scale(1.075)"
+    ],
+    [
+      255,
+      0,
+      "translateY(-10%) scale(1.075)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      505,
+      1,
+      "translateY(1.05%) scale(.99)",
+      "ease-out"
+    ],
+    [
+      685,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(12%) rotate(2deg)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(12%) rotate(2deg)"
+    ]
+  ]
+}

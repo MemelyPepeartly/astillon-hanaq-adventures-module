@@ -164,6 +164,33 @@
   transform: translate(-50%, -50%) rotate(-11deg);
 }
 
+/* The illustrated stages anchor the portrait's feet to the authored composition.
+   Its full-stage parent owns motion while the actor's placement stays local. */
+.astillon-yt-illustrated .astillon-yt-character {
+  transform-origin: center bottom;
+  transform: translate(calc(-50% + var(--yt-portrait-x, 0px)), calc(-100% + var(--yt-portrait-y, 0px))) scale(var(--yt-portrait-scale, 1));
+}
+
+.astillon-yt-illustrated .astillon-yt-slice {
+  border: 0;
+  border-radius: 0;
+}
+
+.astillon-yt-illustrated .astillon-yt-type {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.astillon-yt-illustrated .astillon-yt-type > span {
+  display: block;
+  flex: none;
+  white-space: pre;
+  line-height: 1;
+}
+
 /* Scroll our content, not the native footer: Save/Apply/Cancel stay outside it. */
 .application.astillon-your-turn-dialog {
   max-height: calc(100vh - 2rem);

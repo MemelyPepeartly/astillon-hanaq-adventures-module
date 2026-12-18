@@ -1,0 +1,70 @@
+{
+  "title": "Fortune’s Wheel",
+  "id": "fortunes-wheel",
+  "layers": [
+    {
+      "file": "01-fanned-cards.png",
+      "role": "back",
+      "motion": "fan"
+    },
+    {
+      "file": "02-celestial-arch.png",
+      "role": "back",
+      "motion": "base"
+    },
+    {
+      "file": "03-astrolabe.png",
+      "role": "back",
+      "motion": "spin",
+      "origin": [
+        54,
+        39.7
+      ]
+    },
+    {
+      "file": "04-cloud-engravings.png",
+      "role": "back",
+      "motion": "accent"
+    },
+    {
+      "file": "05-name-cartouche.png",
+      "role": "front",
+      "motion": "plate"
+    },
+    {
+      "file": "06-gilt-ribbon.png",
+      "role": "front",
+      "motion": "accent"
+    }
+  ],
+  "portrait": [
+    28,
+    18,
+    52,
+    57.0
+  ],
+  "name": {
+    "x": 54,
+    "y": 74.9,
+    "width": 55.5,
+    "height": 6.05,
+    "rotate": 0,
+    "color": "#fff0cc",
+    "font": "\"Baskerville\", \"Palatino Linotype\", Georgia, serif",
+    "weight": 600,
+    "style": "normal",
+    "tracking": 0.025
+  },
+  "label": {
+    "x": 54,
+    "y": 82.15,
+    "width": 21,
+    "height": 2.85,
+    "rotate": 0,
+    "color": "#3c2830",
+    "font": "Georgia, \"Times New Roman\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.12
+  }
+}

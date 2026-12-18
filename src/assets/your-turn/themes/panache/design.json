@@ -1,0 +1,468 @@
+{
+  "title": "Panache",
+  "id": "panache",
+  "description": "A rapier sweeps across silk as a peacock plume unfurls behind you.",
+  "layers": [
+    {
+      "file": "01-duelist-backdrop.png",
+      "role": "back",
+      "motion": "duelist-backdrop",
+      "origin": [
+        55,
+        52
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(8%,7%) rotate(12deg) scale(.72)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          345,
+          1,
+          "rotate(-1.5deg) scale(1.02)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          620,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2775,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3100,
+          0,
+          "translate(10%,3%) rotate(11deg) scale(.74)"
+        ]
+      ]
+    },
+    {
+      "file": "02-peacock-plume.png",
+      "role": "back",
+      "motion": "peacock-plume",
+      "origin": [
+        78,
+        70
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(55deg) translateX(14%) scaleY(.69)"
+        ],
+        [
+          50,
+          0,
+          "rotate(55deg) translateX(14%) scaleY(.69)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          565,
+          1,
+          "rotate(-7deg) scaleY(1.035)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          1020,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2670,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3090,
+          0,
+          "rotate(60deg) translateX(12%) scaleY(.75)"
+        ]
+      ]
+    },
+    {
+      "file": "03-ivory-silk-sash.png",
+      "role": "front",
+      "motion": "ivory-silk-sash",
+      "origin": [
+        74,
+        75
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(38%,7%) rotate(20deg) scaleX(.3)"
+        ],
+        [
+          105,
+          0,
+          "translate(38%,7%) rotate(20deg) scaleX(.3)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          480,
+          1,
+          "translate(-1.1%,-1%) rotate(-4deg) scaleX(1.04)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          800,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2675,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3040,
+          0,
+          "translate(40%,6%) rotate(28deg) scaleX(.47)"
+        ]
+      ]
+    },
+    {
+      "file": "04-swept-hilt-rapier.png",
+      "role": "front",
+      "motion": "swept-hilt-rapier",
+      "origin": [
+        14.8,
+        65
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-12%,8%) rotate(-119deg)"
+        ],
+        [
+          150,
+          0,
+          "translate(-12%,8%) rotate(-119deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          510,
+          1,
+          "rotate(16deg) translate(1%,-.6%)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          906,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2545,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2950,
+          0,
+          "translate(-13%,8%) rotate(-112deg)"
+        ]
+      ]
+    },
+    {
+      "file": "05-steel-gleam.png",
+      "role": "front",
+      "motion": "steel-gleam",
+      "origin": [
+        29,
+        31
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-13%,23%) scale(.3)"
+        ],
+        [
+          490,
+          0,
+          "translate(-13%,23%) scale(.3)"
+        ],
+        [
+          570,
+          1,
+          "translate(-3%,5%) scale(1.2)"
+        ],
+        [
+          766,
+          0,
+          "translate(13%,-21%) scale(.4)"
+        ],
+        [
+          2400,
+          0,
+          "none"
+        ],
+        [
+          2610,
+          0,
+          "translate(10%,-17%)"
+        ],
+        [
+          2705,
+          1,
+          "translate(1%,-3%)"
+        ],
+        [
+          2830,
+          0,
+          "translate(-12%,19%)"
+        ]
+      ]
+    },
+    {
+      "file": "06-domino-mask.png",
+      "role": "front",
+      "motion": "domino-mask",
+      "origin": [
+        76,
+        68.7
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(21%,-17%) rotate(46deg) scale(.58)"
+        ],
+        [
+          350,
+          0,
+          "translate(21%,-17%) rotate(46deg) scale(.58)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          680,
+          1,
+          "rotate(-7deg) scale(1.06)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          965,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2500,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2795,
+          0,
+          "translate(23%,-13%) rotate(54deg)"
+        ]
+      ]
+    },
+    {
+      "file": "07-dueling-sash.png",
+      "role": "front",
+      "motion": "dueling-sash",
+      "origin": [
+        48,
+        76
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-40%,7%) rotate(-8deg) skewX(-12deg)"
+        ],
+        [
+          490,
+          0,
+          "translate(-40%,7%) rotate(-8deg) skewX(-12deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          775,
+          1,
+          "translate(1.4%,-.7%) rotate(1.5deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          965,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2555,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2845,
+          0,
+          "translate(47%,-12%) rotate(-9deg)"
+        ]
+      ]
+    },
+    {
+      "file": "08-silk-favor.png",
+      "role": "front",
+      "motion": "silk-favor",
+      "origin": [
+        50,
+        80
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-5%) rotate(-16deg) scaleX(.58)"
+        ],
+        [
+          710,
+          0,
+          "translateY(-5%) rotate(-16deg) scaleX(.58)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          910,
+          1,
+          "rotate(2.6deg) scaleX(1.07)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          1045,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2650,
+          0,
+          "translateY(10%) rotate(15deg) scaleX(.57)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    27.3,
+    20.5,
+    49.5,
+    55.7
+  ],
+  "name": {
+    "x": 50,
+    "y": 76,
+    "width": 49,
+    "height": 5.95,
+    "rotate": -6.1,
+    "color": "#fff2cb",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.006,
+    "motionLayer": "07-dueling-sash.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 81.21,
+    "width": 18.3,
+    "height": 2.35,
+    "rotate": -6.5,
+    "color": "#fff0c9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "08-silk-favor.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translate(-8%,4%) rotate(-4deg)"
+    ],
+    [
+      260,
+      0,
+      "translate(-8%,4%) rotate(-4deg)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      510,
+      1,
+      "translate(.5%,-.3%) rotate(.7deg)",
+      "ease-out"
+    ],
+    [
+      690,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translate(9%,-4%) rotate(4deg)"
+    ],
+    [
+      3100,
+      0,
+      "translate(9%,-4%) rotate(4deg)"
+    ]
+  ]
+}

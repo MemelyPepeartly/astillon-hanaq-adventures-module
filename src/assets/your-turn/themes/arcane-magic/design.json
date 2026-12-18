@@ -1,0 +1,484 @@
+{
+  "title": "Arcane Magic",
+  "id": "arcane-magic",
+  "description": "The grimoire opens as two spell diagrams counter-rotate and three crystals lock into position.",
+  "layers": [
+    {
+      "file": "01-nebula-disc.png",
+      "role": "back",
+      "motion": "nebula-disc",
+      "origin": [
+        50,
+        41.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 0%) rotate(0deg) scale(0.48, 0.48)"
+        ],
+        [
+          450,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1.045, 1.045)",
+          "ease-out"
+        ],
+        [
+          550,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2980,
+          0,
+          "translate(0%, 0%) rotate(0deg) scale(0.48, 0.48)"
+        ]
+      ]
+    },
+    {
+      "file": "02-brass-compass.png",
+      "role": "back",
+      "motion": "brass-compass",
+      "origin": [
+        50,
+        39.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 0%) rotate(-83deg) scale(0.65, 0.65)"
+        ],
+        [
+          120,
+          0.8,
+          "translate(0%, 0%) rotate(-49deg) scale(0.9, 0.9)"
+        ],
+        [
+          665,
+          1,
+          "translate(0%, 0%) rotate(4deg) scale(1, 1)"
+        ],
+        [
+          930,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2260,
+          1,
+          "translate(0%, 0%) rotate(9deg) scale(1, 1)"
+        ],
+        [
+          2500,
+          1,
+          "translate(0%, 0%) rotate(12deg) scale(1, 1)"
+        ],
+        [
+          3000,
+          0,
+          "translate(0%, 0%) rotate(72deg) scale(0.73, 0.73)"
+        ]
+      ]
+    },
+    {
+      "file": "03-crossed-orbits.png",
+      "role": "back",
+      "motion": "crossed-orbits",
+      "origin": [
+        50,
+        42.3
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 0%) rotate(76deg) scale(0.6, 0.6)"
+        ],
+        [
+          180,
+          0,
+          "translate(0%, 0%) rotate(76deg) scale(0.6, 0.6)"
+        ],
+        [
+          635,
+          1,
+          "translate(0%, 0%) rotate(-10deg) scale(1, 1)"
+        ],
+        [
+          955,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2280,
+          1,
+          "translate(0%, 0%) rotate(-10deg) scale(1, 1)"
+        ],
+        [
+          2530,
+          1,
+          "translate(0%, 0%) rotate(-11deg) scale(1, 1)"
+        ],
+        [
+          3040,
+          0,
+          "translate(0%, 0%) rotate(-75deg) scale(0.66, 0.66)"
+        ]
+      ]
+    },
+    {
+      "file": "04-left-focus.png",
+      "role": "back",
+      "motion": "left-focus",
+      "origin": [
+        13.7,
+        42.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-16%, 6%) rotate(-46deg) scale(0.62, 0.62)"
+        ],
+        [
+          210,
+          0,
+          "translate(-16%, 6%) rotate(-46deg) scale(0.62, 0.62)"
+        ],
+        [
+          670,
+          1,
+          "translate(1%, -0.7%) rotate(5deg) scale(1.03, 1.03)",
+          "ease-out"
+        ],
+        [
+          770,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2490,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2920,
+          0,
+          "translate(-16%, 6%) rotate(-46deg) scale(0.62, 0.62)"
+        ]
+      ]
+    },
+    {
+      "file": "05-right-focus.png",
+      "role": "back",
+      "motion": "right-focus",
+      "origin": [
+        86.3,
+        42.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(16%, -7%) rotate(47deg) scale(0.62, 0.62)"
+        ],
+        [
+          265,
+          0,
+          "translate(16%, -7%) rotate(47deg) scale(0.62, 0.62)"
+        ],
+        [
+          725,
+          1,
+          "translate(-1%, 0.6%) rotate(-5deg) scale(1.03, 1.03)",
+          "ease-out"
+        ],
+        [
+          825,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2450,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2910,
+          0,
+          "translate(16%, -7%) rotate(47deg) scale(0.62, 0.62)"
+        ]
+      ]
+    },
+    {
+      "file": "06-crown-focus.png",
+      "role": "back",
+      "motion": "crown-focus",
+      "origin": [
+        50,
+        10.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, -14%) rotate(10deg) scale(0.7, 0.7)"
+        ],
+        [
+          150,
+          0,
+          "translate(0%, -14%) rotate(10deg) scale(0.7, 0.7)"
+        ],
+        [
+          575,
+          1,
+          "translate(0%, 1%) rotate(-2deg) scale(1.05, 1.05)",
+          "ease-out"
+        ],
+        [
+          675,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          1450,
+          1,
+          "translate(0%, -0.65%) rotate(0deg) scale(1.035, 1.035)"
+        ],
+        [
+          1970,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2560,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2930,
+          0,
+          "translate(0%, -14%) rotate(10deg) scale(0.7, 0.7)"
+        ]
+      ]
+    },
+    {
+      "file": "07-unfolding-grimoire.png",
+      "role": "back",
+      "motion": "unfolding-grimoire",
+      "origin": [
+        50,
+        75
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-18%, 13%) rotate(-12deg) scale(0.78, 0.45)"
+        ],
+        [
+          80,
+          0,
+          "translate(-18%, 13%) rotate(-12deg) scale(0.78, 0.45)"
+        ],
+        [
+          695,
+          1,
+          "translate(1%, -0.6%) rotate(1.5deg) scale(1.02, 1.02)",
+          "ease-out"
+        ],
+        [
+          795,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2520,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          3020,
+          0,
+          "translate(-18%, 13%) rotate(-12deg) scale(0.78, 0.45)"
+        ]
+      ]
+    },
+    {
+      "file": "08-prismatic-seal.png",
+      "role": "front",
+      "motion": "prismatic-seal",
+      "origin": [
+        50,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ],
+        [
+          495,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ],
+        [
+          800,
+          1,
+          "translate(1%, -0.35%) rotate(0.7deg) scale(1, 1)",
+          "ease-out"
+        ],
+        [
+          900,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2970,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ]
+      ]
+    },
+    {
+      "file": "09-sigil-tab.png",
+      "role": "front",
+      "motion": "sigil-tab",
+      "origin": [
+        50,
+        84.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ],
+        [
+          590,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ],
+        [
+          885,
+          1,
+          "translate(-0.5%, -0.4%) rotate(-0.6deg) scale(1.02, 1.02)",
+          "ease-out"
+        ],
+        [
+          985,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2470,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2850,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    26,
+    16.1,
+    48,
+    56.4
+  ],
+  "name": {
+    "x": 50,
+    "y": 77.1,
+    "width": 53,
+    "height": 6.9,
+    "rotate": 0,
+    "color": "#fff0d9",
+    "font": "Georgia, \"DejaVu Serif\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.026,
+    "motionLayer": "08-prismatic-seal.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 84.5,
+    "width": 19.3,
+    "height": 2.6,
+    "rotate": 0,
+    "color": "#bff9ed",
+    "font": "\"Trebuchet MS\",Arial,sans-serif",
+    "weight": 800,
+    "style": "normal",
+    "tracking": 0.11,
+    "motionLayer": "09-sigil-tab.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "scale(.83) rotate(-3deg)"
+    ],
+    [
+      285,
+      0,
+      "scale(.83) rotate(-3deg)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      535,
+      1,
+      "scale(1.012)",
+      "ease-out"
+    ],
+    [
+      715,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "scale(.88) rotate(2deg)"
+    ],
+    [
+      3100,
+      0,
+      "scale(.88) rotate(2deg)"
+    ]
+  ]
+}

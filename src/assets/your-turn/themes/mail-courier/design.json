@@ -1,0 +1,515 @@
+{
+  "title": "Mail-Courier",
+  "id": "mail-courier",
+  "description": "Wingbeats carry three letters into place before a red wax seal stamps the envelope.",
+  "layers": [
+    {
+      "file": "01-port-wing.png",
+      "role": "back",
+      "motion": "flutter-port-wing",
+      "origin": [
+        22.169,
+        51.675
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(7%,13%) rotate(-46deg) scale(.49)"
+        ],
+        [
+          20,
+          0,
+          "translate(7%,13%) rotate(-46deg) scale(.49)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          280,
+          1,
+          "rotate(11deg) scale(1.04)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          520,
+          1,
+          "rotate(-4deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          710,
+          1,
+          "rotate(0deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          1400,
+          1,
+          "rotate(3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          2160,
+          1,
+          "rotate(-1deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          2450,
+          1,
+          "rotate(0deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2980,
+          0,
+          "translate(-24%,-20%) rotate(34deg)"
+        ],
+        [
+          3100,
+          0,
+          "rotate(34deg)"
+        ]
+      ]
+    },
+    {
+      "file": "02-starboard-wing.png",
+      "role": "back",
+      "motion": "flutter-starboard-wing",
+      "origin": [
+        78.788,
+        50.399
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-7%,13%) rotate(46deg) scale(.49)"
+        ],
+        [
+          110,
+          0,
+          "translate(-7%,13%) rotate(46deg) scale(.49)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          370,
+          1,
+          "rotate(-11deg) scale(1.04)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          540,
+          1,
+          "rotate(4deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          750,
+          1,
+          "rotate(0deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          1400,
+          1,
+          "rotate(-3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          2160,
+          1,
+          "rotate(1deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          2450,
+          1,
+          "rotate(0deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2980,
+          0,
+          "translate(24%,-20%) rotate(-34deg)"
+        ],
+        [
+          3100,
+          0,
+          "rotate(-34deg)"
+        ]
+      ]
+    },
+    {
+      "file": "03-blue-postcard.png",
+      "role": "back",
+      "motion": "deliver-blue-postcard",
+      "origin": [
+        49.681,
+        54.067
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-41%,-30%) rotate(-36deg) scale(.78)"
+        ],
+        [
+          70,
+          0,
+          "translate(-41%,-30%) rotate(-36deg) scale(.78)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          347,
+          1,
+          "translateX(1%) rotate(2deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          462,
+          1,
+          "none"
+        ],
+        [
+          2695,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2999,
+          0,
+          "translate(-39%,-22%) rotate(-31deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(-39%,-22%) rotate(-31deg)"
+        ]
+      ]
+    },
+    {
+      "file": "04-blue-edged-letter.png",
+      "role": "back",
+      "motion": "deliver-blue-edged-letter",
+      "origin": [
+        51.037,
+        55.662
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(41%,-28%) rotate(35deg) scale(.81)"
+        ],
+        [
+          240,
+          0,
+          "translate(41%,-28%) rotate(35deg) scale(.81)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          517,
+          1,
+          "translateX(1%) rotate(2deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          632,
+          1,
+          "none"
+        ],
+        [
+          2636,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2958,
+          0,
+          "translate(36%,-33%) rotate(26deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(36%,-33%) rotate(26deg)"
+        ]
+      ]
+    },
+    {
+      "file": "05-airmail-envelope.png",
+      "role": "back",
+      "motion": "deliver-airmail-envelope",
+      "origin": [
+        49.761,
+        55.662
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-43%,17%) rotate(-23deg) scale(.85)"
+        ],
+        [
+          386,
+          0,
+          "translate(-43%,17%) rotate(-23deg) scale(.85)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          663,
+          1,
+          "translateX(1%) rotate(2deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          778,
+          1,
+          "none"
+        ],
+        [
+          2584,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2923,
+          0,
+          "translate(-38%,14%) rotate(-21deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(-38%,14%) rotate(-21deg)"
+        ]
+      ]
+    },
+    {
+      "file": "06-wax-wing-seal.png",
+      "role": "front",
+      "motion": "stamp-sealing-wax",
+      "origin": [
+        79.585,
+        25.12
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(10%,-15%) scale(2.05) rotate(19deg)"
+        ],
+        [
+          583,
+          0,
+          "translate(10%,-15%) scale(2.05) rotate(19deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          775,
+          1,
+          "scale(.86) rotate(-4deg)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          866,
+          1,
+          "scale(1.05) rotate(1deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          956,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          2690,
+          0,
+          "translate(5%,-14%) scale(1.4) rotate(15deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(5%,-14%) scale(1.4) rotate(15deg)"
+        ]
+      ]
+    },
+    {
+      "file": "07-airmail-routing-slip.png",
+      "role": "front",
+      "motion": "nameplate-mail-courier",
+      "origin": [
+        50,
+        72
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(36%,1%) rotate(4deg)"
+        ],
+        [
+          570,
+          0,
+          "translate(36%,1%) rotate(4deg)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          825,
+          1,
+          "translateX(-1.2%) rotate(-.8deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          940,
+          1,
+          "none"
+        ],
+        [
+          2530,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2830,
+          0,
+          "translateX(37%) rotate(4deg)"
+        ],
+        [
+          3100,
+          0,
+          "translateX(37%) rotate(4deg)"
+        ]
+      ]
+    },
+    {
+      "file": "08-postage-stamp.png",
+      "role": "front",
+      "motion": "turn-tag-mail-courier",
+      "origin": [
+        65.87,
+        79.07
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(6%,-10%) scale(1.9) rotate(11deg)"
+        ],
+        [
+          753,
+          0,
+          "translate(6%,-10%) scale(1.9) rotate(11deg)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          942,
+          1,
+          "scale(.91)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          1057,
+          1,
+          "none"
+        ],
+        [
+          2450,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2730,
+          0,
+          "translate(10%,-11%) scale(1.44) rotate(13deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(10%,-11%) scale(1.44) rotate(13deg)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    23,
+    19,
+    55,
+    52.5
+  ],
+  "name": {
+    "x": 50,
+    "y": 72.2,
+    "width": 51.5,
+    "height": 6.08,
+    "rotate": -3,
+    "color": "#fff0cb",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Arial, sans-serif",
+    "weight": 850,
+    "style": "normal",
+    "tracking": 0.022,
+    "motionLayer": "07-airmail-routing-slip.png"
+  },
+  "label": {
+    "x": 65.87,
+    "y": 79.07,
+    "width": 18.5,
+    "height": 2.8,
+    "rotate": -6,
+    "color": "#ffffff",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Arial, sans-serif",
+    "weight": 800,
+    "style": "normal",
+    "tracking": 0.07,
+    "motionLayer": "08-postage-stamp.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translate(9%,-5%) rotate(4deg)"
+    ],
+    [
+      285,
+      0,
+      "translate(9%,-5%) rotate(4deg)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      535,
+      1,
+      "translate(-.6%,.4%) rotate(-.6deg)",
+      "ease-out"
+    ],
+    [
+      715,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translate(-9%,5%) rotate(-3deg)"
+    ],
+    [
+      3100,
+      0,
+      "translate(-9%,5%) rotate(-3deg)"
+    ]
+  ]
+}

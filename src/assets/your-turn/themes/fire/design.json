@@ -1,0 +1,546 @@
+{
+  "title": "Fire",
+  "id": "fire",
+  "description": "Coals strike, a flame column catches, and a windblown crown whips over the portrait.",
+  "layers": [
+    {
+      "file": "01-cinder-bed.png",
+      "role": "back",
+      "motion": "bank-coals",
+      "origin": [
+        50,
+        75
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(7%) scale(.82,.67)",
+          "ease-out"
+        ],
+        [
+          110,
+          1,
+          "translateY(-.9%) scale(1.045,1.08)",
+          "ease-in-out"
+        ],
+        [
+          350,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2360,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2640,
+          1,
+          "translateY(.6%) scale(.99,.97)",
+          "ease-in"
+        ],
+        [
+          2940,
+          0,
+          "translateY(8%) scale(.93,.6)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "02-furnace-column.png",
+      "role": "back",
+      "motion": "ignite-column",
+      "origin": [
+        76,
+        71
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "scale(.5,.05) skewX(-27deg)",
+          "ease-in-out"
+        ],
+        [
+          120,
+          0,
+          "scale(.55,.07) skewX(-27deg)",
+          "cubic-bezier(.16,.8,.3,1)"
+        ],
+        [
+          380,
+          1,
+          "scale(.98,1.04) skewX(2.5deg)",
+          "ease-in-out"
+        ],
+        [
+          560,
+          1,
+          "scale(1,.96) skewX(-1deg)",
+          "ease-in-out"
+        ],
+        [
+          840,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1160,
+          1,
+          "scale(1.02,1.035) skewX(-2deg)",
+          "ease-in-out"
+        ],
+        [
+          1510,
+          1,
+          "scale(.965,.945) skewX(2deg)",
+          "ease-in-out"
+        ],
+        [
+          1850,
+          1,
+          "scale(1.025,1.015) skewX(-2.2deg)",
+          "ease-in-out"
+        ],
+        [
+          2200,
+          1,
+          "scale(1.01,.975) skewX(1.3deg)",
+          "ease-in-out"
+        ],
+        [
+          2460,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2640,
+          0.93,
+          "scale(.89,1.105) skewX(-5deg)",
+          "ease-in"
+        ],
+        [
+          2890,
+          0,
+          "translateY(-9%) scale(.28,1.21) skewX(-12deg)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "03-wind-swept-crown.png",
+      "role": "back",
+      "motion": "whip-flame-crown",
+      "origin": [
+        82,
+        40
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-7deg) scale(.04,.18)",
+          "ease-in-out"
+        ],
+        [
+          260,
+          0,
+          "rotate(-7deg) scale(.04,.18)",
+          "cubic-bezier(.15,.7,.2,1)"
+        ],
+        [
+          535,
+          1,
+          "rotate(3.5deg) scale(1.025,.91)",
+          "ease-in-out"
+        ],
+        [
+          800,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1100,
+          1,
+          "rotate(-1.2deg) scale(.977,1.015)",
+          "ease-in-out"
+        ],
+        [
+          1460,
+          1,
+          "rotate(2.5deg) scale(1.04,.96)",
+          "ease-in-out"
+        ],
+        [
+          1850,
+          1,
+          "rotate(-1.9deg) scale(.98,1.025)",
+          "ease-in-out"
+        ],
+        [
+          2250,
+          1,
+          "rotate(1.2deg) scale(1.025,.965)",
+          "ease-in-out"
+        ],
+        [
+          2460,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2590,
+          1,
+          "rotate(3deg) scale(1.045,.93)",
+          "ease-in"
+        ],
+        [
+          2840,
+          0,
+          "translate(-13%,-6%) rotate(11deg) scale(.87,.61)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "04-kindling-tongue.png",
+      "role": "back",
+      "motion": "curl-near-flame",
+      "origin": [
+        17,
+        71
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(1%) scale(.82,.08) rotate(18deg)",
+          "ease-in-out"
+        ],
+        [
+          450,
+          0,
+          "translateY(1%) scale(.82,.08) rotate(18deg)",
+          "cubic-bezier(.2,.72,.25,1)"
+        ],
+        [
+          680,
+          1,
+          "scale(1.05,1.11) rotate(-6deg)",
+          "ease-in-out"
+        ],
+        [
+          920,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1200,
+          1,
+          "scale(.98,.96) rotate(2deg)",
+          "ease-in-out"
+        ],
+        [
+          1490,
+          1,
+          "scale(.95,1.08) rotate(-5deg)",
+          "ease-in-out"
+        ],
+        [
+          1810,
+          1,
+          "scale(1.05,.92) rotate(4deg)",
+          "ease-in-out"
+        ],
+        [
+          2130,
+          1,
+          "scale(.985,1.04) rotate(-3.4deg)",
+          "ease-in-out"
+        ],
+        [
+          2400,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2500,
+          1,
+          "scale(1.08,.95) rotate(4deg)",
+          "ease-in-out"
+        ],
+        [
+          2690,
+          0,
+          "translate(-3%,-1%) scale(.5,.25) rotate(-14deg)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "05-loose-embers.png",
+      "role": "back",
+      "motion": "lift-loose-embers",
+      "origin": [
+        47,
+        64
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(1%,11%) rotate(-3deg)",
+          "ease-in-out"
+        ],
+        [
+          280,
+          0,
+          "translate(1%,11%) rotate(-3deg)",
+          "ease-out"
+        ],
+        [
+          570,
+          0.99,
+          "translate(-.6%,3%) rotate(1.1deg)",
+          "ease-in-out"
+        ],
+        [
+          970,
+          0.82,
+          "translate(-1%,-.6%) rotate(.3deg)",
+          "ease-in-out"
+        ],
+        [
+          1320,
+          1,
+          "translate(-1.7%,-2.1%) rotate(-.6deg)",
+          "ease-in-out"
+        ],
+        [
+          1680,
+          0.62,
+          "translate(-2.4%,-3.4%) rotate(-1.4deg)",
+          "ease-in-out"
+        ],
+        [
+          2090,
+          1,
+          "translate(-3%,-4.9%) rotate(-2deg)",
+          "ease-in-out"
+        ],
+        [
+          2450,
+          0.75,
+          "translate(-3.8%,-6.4%) rotate(-3deg)",
+          "ease-in-out"
+        ],
+        [
+          2700,
+          1,
+          "translate(-5%,-9%) rotate(-5deg)",
+          "ease-out"
+        ],
+        [
+          3070,
+          0,
+          "translate(-9.5%,-19%) rotate(-10deg) scale(.96)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "06-obsidian-nameplate.png",
+      "role": "front",
+      "motion": "seat-obsidian",
+      "origin": [
+        50,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-6%) scale(.84,.92)",
+          "ease-in-out"
+        ],
+        [
+          560,
+          0,
+          "translateY(-6%) scale(.84,.92)",
+          "cubic-bezier(.5,0,.8,.42)"
+        ],
+        [
+          710,
+          1,
+          "translateY(.65%) scale(1.03,.91)",
+          "ease-out"
+        ],
+        [
+          850,
+          1,
+          "translateY(-.23%) scale(.994,1.02)",
+          "ease-in-out"
+        ],
+        [
+          980,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2450,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2590,
+          1,
+          "translateY(.4%) scale(1.01,.97)",
+          "ease-in"
+        ],
+        [
+          2820,
+          0,
+          "translateY(12%) rotate(2deg) scale(.98,.82)",
+          "ease-in-out"
+        ]
+      ]
+    },
+    {
+      "file": "07-cinder-badge.png",
+      "role": "front",
+      "motion": "strike-hot-stamp",
+      "origin": [
+        50.5,
+        83.4
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "scale(1.25,1.17) translateY(-1%)",
+          "ease-in-out"
+        ],
+        [
+          740,
+          0,
+          "scale(1.25,1.17) translateY(-1%)",
+          "ease-in"
+        ],
+        [
+          880,
+          1,
+          "scale(.97,.9) translateY(.21%)",
+          "ease-in-out"
+        ],
+        [
+          1015,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2550,
+          1,
+          "scale(1.05,.95)",
+          "ease-in"
+        ],
+        [
+          2730,
+          0,
+          "translate(3%,7%) rotate(4deg) scale(.8,.86)",
+          "ease-in-out"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    21,
+    19,
+    55,
+    54.5
+  ],
+  "name": {
+    "x": 50.1,
+    "y": 77.02,
+    "width": 61.4,
+    "height": 6.34,
+    "rotate": -0.45,
+    "color": "#fff1cd",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 900,
+    "style": "italic",
+    "tracking": 0.034,
+    "motionLayer": "06-obsidian-nameplate.png"
+  },
+  "label": {
+    "x": 50.5,
+    "y": 83.36,
+    "width": 24.4,
+    "height": 3,
+    "rotate": 0,
+    "color": "#371819",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": 0.105,
+    "motionLayer": "07-cinder-badge.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(12%) scale(.94)"
+    ],
+    [
+      300,
+      0,
+      "translateY(12%) scale(.94)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      550,
+      1,
+      "translateY(-.85%)",
+      "ease-out"
+    ],
+    [
+      730,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(-9%) scale(.96)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(-9%) scale(.96)"
+    ]
+  ]
+}

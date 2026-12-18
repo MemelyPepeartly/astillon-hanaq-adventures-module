@@ -1,0 +1,515 @@
+{
+  "title": "Chaotic",
+  "id": "chaotic",
+  "description": "Checker strips collide as two dice tumble through a jagged burst of ink.",
+  "layers": [
+    {
+      "file": "01-torn-ink-core.png",
+      "role": "back",
+      "motion": "torn-ink-core",
+      "origin": [
+        50,
+        49
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "scale(.23) rotate(-14deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          220,
+          1,
+          "scale(1.07) rotate(3deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          385,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2800,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3015,
+          0,
+          "scale(.16) rotate(15deg)"
+        ]
+      ]
+    },
+    {
+      "file": "02-cyan-speed-shards.png",
+      "role": "back",
+      "motion": "cyan-speed-shards",
+      "origin": [
+        70,
+        45
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateX(42%) skewX(-20deg)"
+        ],
+        [
+          40,
+          0,
+          "translateX(42%) skewX(-20deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          285,
+          1,
+          "translateX(-3%)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          505,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2550,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2870,
+          0,
+          "translate(39%,-10%)"
+        ]
+      ]
+    },
+    {
+      "file": "03-magenta-lightning.png",
+      "role": "back",
+      "motion": "magenta-lightning",
+      "origin": [
+        24,
+        62
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-34%,17%) rotate(-19deg)"
+        ],
+        [
+          135,
+          0,
+          "translate(-34%,17%) rotate(-19deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          405,
+          1,
+          "translate(3%,-1%) rotate(4deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          560,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2590,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2870,
+          0,
+          "translate(-40%,18%)"
+        ]
+      ]
+    },
+    {
+      "file": "04-upper-checker-tear.png",
+      "role": "back",
+      "motion": "upper-checker-tear",
+      "origin": [
+        35,
+        29
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-27%,-38%) rotate(-38deg)"
+        ],
+        [
+          95,
+          0,
+          "translate(-27%,-38%) rotate(-38deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          377,
+          1,
+          "translate(1.4%,1.8%) rotate(9deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          655,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2670,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2945,
+          0,
+          "translate(-29%,-38%) rotate(-47deg)"
+        ]
+      ]
+    },
+    {
+      "file": "05-counter-checker-tear.png",
+      "role": "back",
+      "motion": "counter-checker-tear",
+      "origin": [
+        67,
+        65
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(33%,22%) rotate(37deg)"
+        ],
+        [
+          178,
+          0,
+          "translate(33%,22%) rotate(37deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          455,
+          1,
+          "translate(-1.4%,-1.6%) rotate(-8deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          678,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2485,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2825,
+          0,
+          "translate(27%,29%) rotate(48deg)"
+        ]
+      ]
+    },
+    {
+      "file": "06-left-tumbling-die.png",
+      "role": "front",
+      "motion": "left-tumbling-die",
+      "origin": [
+        19.7,
+        32
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-23%,-25%) rotate(-129deg) scale(.55)"
+        ],
+        [
+          140,
+          0,
+          "translate(-23%,-25%) rotate(-129deg) scale(.55)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          510,
+          1,
+          "translate(1.8%,-.5%) rotate(22deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          900,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2650,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3000,
+          0,
+          "translate(-30%,-33%) rotate(-122deg)"
+        ]
+      ]
+    },
+    {
+      "file": "07-right-tumbling-die.png",
+      "role": "front",
+      "motion": "right-tumbling-die",
+      "origin": [
+        83.4,
+        53.7
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(28%,16%) rotate(174deg) scale(.4)"
+        ],
+        [
+          320,
+          0,
+          "translate(28%,16%) rotate(174deg) scale(.4)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          650,
+          1,
+          "translate(-1.3%,-1.3%) rotate(-18deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          966,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2500,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2790,
+          0,
+          "translate(29%,24%) rotate(138deg)"
+        ]
+      ]
+    },
+    {
+      "file": "08-ink-swipe.png",
+      "role": "front",
+      "motion": "ink-swipe",
+      "origin": [
+        48,
+        76
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateX(-51%) skewX(-15deg)"
+        ],
+        [
+          475,
+          0,
+          "translateX(-51%) skewX(-15deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          738,
+          1,
+          "translateX(2.8%) skewX(4deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          895,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2540,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2805,
+          0,
+          "translateX(64%) skewX(-17deg)"
+        ]
+      ]
+    },
+    {
+      "file": "09-torn-tag.png",
+      "role": "front",
+      "motion": "torn-tag",
+      "origin": [
+        57,
+        82
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(19%,-9%) rotate(26deg) scale(1.42)"
+        ],
+        [
+          695,
+          0,
+          "translate(19%,-9%) rotate(26deg) scale(1.42)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          888,
+          1,
+          "translate(-.6%,.5%) rotate(-5deg) scale(.95)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          1035,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2620,
+          0,
+          "translate(-21%,9%) rotate(-24deg)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    24,
+    17,
+    52.5,
+    58.6
+  ],
+  "name": {
+    "x": 50,
+    "y": 75.8,
+    "width": 53,
+    "height": 5.7,
+    "rotate": -2,
+    "color": "#fff7dd",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 900,
+    "style": "italic",
+    "tracking": 0.02,
+    "motionLayer": "08-ink-swipe.png"
+  },
+  "label": {
+    "x": 57.1,
+    "y": 82.2,
+    "width": 17.2,
+    "height": 2.45,
+    "rotate": -7,
+    "color": "#211325",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "09-torn-tag.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translate(-7%,4%) rotate(-4deg)"
+    ],
+    [
+      290,
+      0,
+      "translate(-7%,4%) rotate(-4deg)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      540,
+      1,
+      "translate(.6%,-.3%) rotate(.5deg)",
+      "ease-out"
+    ],
+    [
+      720,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translate(9%,-3%) rotate(5deg)"
+    ],
+    [
+      3100,
+      0,
+      "translate(9%,-3%) rotate(5deg)"
+    ]
+  ]
+}

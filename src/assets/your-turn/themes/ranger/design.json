@@ -1,0 +1,462 @@
+{
+  "title": "Ranger",
+  "id": "ranger",
+  "description": "A trail map unfolds between a bow and quiver, then a loose compass needle swings into bearing.",
+  "layers": [
+    {
+      "file": "01-map-west-fold.png",
+      "role": "back",
+      "motion": "map-west-fold",
+      "origin": [
+        51,
+        46
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(6%) skewY(-7deg) scaleX(.025)"
+        ],
+        [
+          5,
+          0,
+          "translateY(6%) skewY(-7deg) scaleX(.025)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          320,
+          1,
+          "scaleX(1.024) skewY(.55deg)",
+          "ease-out"
+        ],
+        [
+          535,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2700,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          3090,
+          0,
+          "translateY(7%) skewY(-7deg) scaleX(.025)"
+        ]
+      ]
+    },
+    {
+      "file": "02-map-east-fold.png",
+      "role": "back",
+      "motion": "map-east-fold",
+      "origin": [
+        51,
+        46
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(6%) skewY(7deg) scaleX(.025)"
+        ],
+        [
+          95,
+          0,
+          "translateY(6%) skewY(7deg) scaleX(.025)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          410,
+          1,
+          "scaleX(1.03) skewY(-.45deg)",
+          "ease-out"
+        ],
+        [
+          630,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2640,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          3010,
+          0,
+          "translateY(7%) skewY(7deg) scaleX(.025)"
+        ]
+      ]
+    },
+    {
+      "file": "03-yew-recurve.png",
+      "role": "back",
+      "motion": "yew-recurve",
+      "origin": [
+        22,
+        52
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-23%,7%) rotate(-17deg)"
+        ],
+        [
+          209,
+          0,
+          "translate(-23%,7%) rotate(-17deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          470,
+          1,
+          "translate(.7%,-.3%) rotate(1.7deg)",
+          "ease-out"
+        ],
+        [
+          670,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2870,
+          0,
+          "translate(-22%,2%) rotate(-20deg)"
+        ]
+      ]
+    },
+    {
+      "file": "04-fletched-quiver.png",
+      "role": "back",
+      "motion": "fletched-quiver",
+      "origin": [
+        74,
+        59
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(21%,-17%) rotate(16deg)"
+        ],
+        [
+          318,
+          0,
+          "translate(21%,-17%) rotate(16deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          590,
+          1,
+          "translate(-.8%,.7%) rotate(-1.6deg)",
+          "ease-out"
+        ],
+        [
+          810,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2515,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2830,
+          0,
+          "translate(21%,-15%) rotate(17deg)"
+        ]
+      ]
+    },
+    {
+      "file": "05-brass-compass.png",
+      "role": "back",
+      "motion": "brass-compass",
+      "origin": [
+        79.1,
+        52.3
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(4%,-8%) rotate(-34deg) scale(.7)"
+        ],
+        [
+          448,
+          0,
+          "translate(4%,-8%) rotate(-34deg) scale(.7)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          663,
+          1,
+          "rotate(6deg) scale(1.035)",
+          "ease-out"
+        ],
+        [
+          863,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2495,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2785,
+          0,
+          "translate(6%,8%) rotate(23deg) scale(.7)"
+        ]
+      ]
+    },
+    {
+      "file": "06-compass-needle.png",
+      "role": "back",
+      "motion": "compass-needle",
+      "origin": [
+        79.1,
+        59.925
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-151deg) scale(.48)"
+        ],
+        [
+          577,
+          0,
+          "rotate(-151deg) scale(.48)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          780,
+          1,
+          "rotate(35deg) scale(1.08)",
+          "ease-out"
+        ],
+        [
+          1000,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1210,
+          1,
+          "rotate(-12deg)",
+          "ease-in-out"
+        ],
+        [
+          1430,
+          1,
+          "rotate(7deg)",
+          "ease-in-out"
+        ],
+        [
+          1750,
+          1,
+          "rotate(-2deg)",
+          "ease-in-out"
+        ],
+        [
+          2030,
+          1,
+          "none"
+        ],
+        [
+          2430,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2690,
+          0,
+          "rotate(116deg) scale(.4)"
+        ]
+      ]
+    },
+    {
+      "file": "07-whittled-trail-marker.png",
+      "role": "front",
+      "motion": "whittled-trail-marker",
+      "origin": [
+        50,
+        76.42
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-15%,3%) rotate(-6deg)"
+        ],
+        [
+          466,
+          0,
+          "translate(-15%,3%) rotate(-6deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          725,
+          1,
+          "translate(.65%,-.3%) rotate(.65deg)",
+          "ease-out"
+        ],
+        [
+          925,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2510,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2810,
+          0,
+          "translate(16%,5%) rotate(6deg)"
+        ]
+      ]
+    },
+    {
+      "file": "08-stitched-linen-tag.png",
+      "role": "front",
+      "motion": "stitched-linen-tag",
+      "origin": [
+        50,
+        82.25
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-6%) scaleY(.35)"
+        ],
+        [
+          660,
+          0,
+          "translateY(-6%) scaleY(.35)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          864,
+          1,
+          "translateY(.35%) scaleY(1.08)",
+          "ease-out"
+        ],
+        [
+          1000,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2405,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2700,
+          0,
+          "translateY(7%) rotate(-6deg)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    26.5,
+    16.6,
+    47,
+    58.8
+  ],
+  "name": {
+    "x": 50,
+    "y": 76.42,
+    "width": 55,
+    "height": 6.2,
+    "rotate": 0,
+    "color": "#f8ebc4",
+    "font": "Georgia, \"Palatino Linotype\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.026,
+    "motionLayer": "07-whittled-trail-marker.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 82.25,
+    "width": 19.8,
+    "height": 2.55,
+    "rotate": 0,
+    "color": "#332518",
+    "font": "\"Trebuchet MS\", Arial, sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.115,
+    "motionLayer": "08-stitched-linen-tag.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translate(-10%,4%)"
+    ],
+    [
+      290,
+      0,
+      "translate(-10%,4%)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      540,
+      1,
+      "translate(.6%,-.3%)",
+      "ease-out"
+    ],
+    [
+      720,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translate(10%,-3%)"
+    ],
+    [
+      3100,
+      0,
+      "translate(10%,-3%)"
+    ]
+  ]
+}

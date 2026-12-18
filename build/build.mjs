@@ -138,6 +138,10 @@ function main() {
   compileTypescript();
   const manifest = renderManifest();
   copyDirectory(path.join(ROOT, "src", "assets"), path.join(DIST_DIR, "assets"));
+  // Make the style allowlist available to the editor without fetching artwork or JSON at startup.
+  const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "src/assets/your-turn/themes/index.json"), "utf8"));
+  fs.writeFileSync(path.join(DIST_DIR, "scripts/features/your-turn-catalog.js"),
+    `export const turnCatalog = ${JSON.stringify(catalog)};\n`);
   buildGifAssets(path.join(ROOT, "src", "assets", "jojo_menace.gif"), path.join(DIST_DIR, "assets"));
   copyDirectory(path.join(ROOT, "src", "lang"), path.join(DIST_DIR, "lang"));
   copyDirectory(path.join(ROOT, "src", "styles"), path.join(DIST_DIR, "styles"));

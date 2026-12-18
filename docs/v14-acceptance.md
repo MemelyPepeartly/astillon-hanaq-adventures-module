@@ -17,6 +17,8 @@ Use a V14-compatible PF2e release and enable the current Astillon Hanaq Adventur
 
 ## Your Turn
 
+Use Electric Impact for the original tint, sizing and timing checks below. For the 15 illustrated designs, follow the [style acceptance scenarios](../specs/004-your-turn-styles/spec.md), including inheritance and the longer timelines.
+
 Upgrade check: on V14, save differing personal values for the primary GM and a player before updating. After all clients reload, missing world enable/scale/hold choices must use only the GM's values. An already saved world Off must remain Off. With no saved GM preference, use the defaults. Verify secondary GMs and players do not seed the shared settings, and disabling the world toggle cancels loaded/pending artwork and stingers on both GM and player clients.
 
 1. Leave **Your Turn Cut-In** off. Advance initiative. No cut-in should appear. From an actor sheet you can edit, open Your Turn and choose Preview. The draft plays anyway, without enabling the setting, writing flags, or advancing combat. A sheet you cannot edit has no control.

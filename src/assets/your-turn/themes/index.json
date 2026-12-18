@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fortunes-wheel",
+    "title": "Fortune’s Wheel",
+    "manifest": "fortunes-wheel/design.json",
+    "durationMs": 2670
+  },
+  {
+    "id": "front-page",
+    "title": "Front Page",
+    "manifest": "front-page/design.json",
+    "durationMs": 2670
+  },
+  {
+    "id": "clockwork",
+    "title": "Clockwork",
+    "manifest": "clockwork/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "business-money",
+    "title": "Business / Money",
+    "manifest": "business-money/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bardic-performance",
+    "title": "Bardic / Performance",
+    "manifest": "bardic-performance/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "arcane-magic",
+    "title": "Arcane Magic",
+    "manifest": "arcane-magic/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "holy",
+    "title": "Holy",
+    "manifest": "holy/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "unholy",
+    "title": "Unholy",
+    "manifest": "unholy/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "chaotic",
+    "title": "Chaotic",
+    "manifest": "chaotic/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "mail-courier",
+    "title": "Mail-Courier",
+    "manifest": "mail-courier/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "barbarian-brute",
+    "title": "Barbarian / Brute",
+    "manifest": "barbarian-brute/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "ranger",
+    "title": "Ranger",
+    "manifest": "ranger/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "druid",
+    "title": "Druid",
+    "manifest": "druid/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "fire",
+    "title": "Fire",
+    "manifest": "fire/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "panache",
+    "title": "Panache",
+    "manifest": "panache/design.json",
+    "durationMs": 3100
+  }
+]

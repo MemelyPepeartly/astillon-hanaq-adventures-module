@@ -1,0 +1,494 @@
+{
+  "title": "Bardic / Performance",
+  "id": "bardic-performance",
+  "description": "The stage lights rise and velvet curtains part beneath a gilded lyre.",
+  "layers": [
+    {
+      "file": "01-stage-backcloth.png",
+      "role": "back",
+      "motion": "stage-backcloth",
+      "origin": [
+        50,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "scale(.78) translateY(12%)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          265,
+          1,
+          "scale(1.016)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          530,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2820,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3100,
+          0,
+          "scale(.84) translateY(9%)"
+        ]
+      ]
+    },
+    {
+      "file": "02-left-velvet-drape.png",
+      "role": "front",
+      "motion": "left-velvet-drape",
+      "origin": [
+        12,
+        17
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(27%,0) scaleX(1.32)"
+        ],
+        [
+          50,
+          0,
+          "translate(27%,0) scaleX(1.32)"
+        ],
+        [
+          165,
+          1,
+          "translate(25%,0) scaleX(1.35)"
+        ],
+        [
+          245,
+          1,
+          "translate(25%,0) scaleX(1.35)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          775,
+          1,
+          "translate(-1.7%,0) skewX(-2deg)"
+        ],
+        [
+          1060,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2510,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2875,
+          1,
+          "translate(23%,0) scaleX(1.3)"
+        ],
+        [
+          3090,
+          0,
+          "translate(27%,-8%) scaleX(1.28)"
+        ]
+      ]
+    },
+    {
+      "file": "03-right-velvet-drape.png",
+      "role": "front",
+      "motion": "right-velvet-drape",
+      "origin": [
+        88,
+        17
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-27%,0) scaleX(1.3)"
+        ],
+        [
+          45,
+          0,
+          "translate(-27%,0) scaleX(1.3)"
+        ],
+        [
+          160,
+          1,
+          "translate(-25%,0) scaleX(1.35)"
+        ],
+        [
+          270,
+          1,
+          "translate(-25%,0) scaleX(1.35)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          800,
+          1,
+          "translate(1.5%,0) skewX(2deg)"
+        ],
+        [
+          1090,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2535,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2890,
+          1,
+          "translate(-23%,0) scaleX(1.3)"
+        ],
+        [
+          3095,
+          0,
+          "translate(-27%,-8%) scaleX(1.3)"
+        ]
+      ]
+    },
+    {
+      "file": "04-carved-stage-cornice.png",
+      "role": "front",
+      "motion": "carved-stage-cornice",
+      "origin": [
+        50,
+        19
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-19%) scaleX(.82)"
+        ],
+        [
+          45,
+          0,
+          "translateY(-19%) scaleX(.82)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          400,
+          1,
+          "translateY(1.2%)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          690,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2780,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3095,
+          0,
+          "translateY(-24%)"
+        ]
+      ]
+    },
+    {
+      "file": "05-gilded-lyre.png",
+      "role": "front",
+      "motion": "gilded-lyre",
+      "origin": [
+        50,
+        5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-15%) rotate(-23deg)"
+        ],
+        [
+          195,
+          0,
+          "translateY(-15%) rotate(-23deg)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          560,
+          1,
+          "rotate(8deg)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          989,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2710,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          3020,
+          0,
+          "translateY(-18%) rotate(17deg)"
+        ]
+      ]
+    },
+    {
+      "file": "06-footlights-and-folio.png",
+      "role": "front",
+      "motion": "footlights-and-folio",
+      "origin": [
+        50,
+        82
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(23%)"
+        ],
+        [
+          205,
+          0,
+          "translateY(23%)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          585,
+          1,
+          "translateY(-1.4%)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          815,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2695,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2990,
+          0,
+          "translateY(24%)"
+        ]
+      ]
+    },
+    {
+      "file": "07-theatre-marquee.png",
+      "role": "front",
+      "motion": "theatre-marquee",
+      "origin": [
+        50,
+        76
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(18%) scale(.85)"
+        ],
+        [
+          480,
+          0,
+          "translateY(18%) scale(.85)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          790,
+          1,
+          "translateY(-.8%) scale(1.02)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          985,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2550,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2870,
+          0,
+          "translateY(19%) scale(.8)"
+        ]
+      ]
+    },
+    {
+      "file": "08-cue-tab.png",
+      "role": "front",
+      "motion": "cue-tab",
+      "origin": [
+        50,
+        79.8
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "scaleY(.1) translateY(-3%)"
+        ],
+        [
+          700,
+          0,
+          "scaleY(.1) translateY(-3%)",
+          "cubic-bezier(.16,.82,.26,1)"
+        ],
+        [
+          885,
+          1,
+          "scaleY(1.16)",
+          "cubic-bezier(.12,.85,.29,1)"
+        ],
+        [
+          1035,
+          1,
+          "none"
+        ],
+        [
+          2400,
+          1,
+          "none"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "cubic-bezier(.58,.02,.91,.38)"
+        ],
+        [
+          2620,
+          0,
+          "scaleY(.12) translateY(-3%)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    27,
+    21.7,
+    46.5,
+    53.6
+  ],
+  "name": {
+    "x": 50,
+    "y": 75.65,
+    "width": 53.5,
+    "height": 5.5,
+    "rotate": 0,
+    "color": "#fff1d1",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.014,
+    "motionLayer": "07-theatre-marquee.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 82.15,
+    "width": 18,
+    "height": 2.05,
+    "rotate": 0,
+    "color": "#432319",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.1,
+    "motionLayer": "08-cue-tab.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(5%) scale(.9)"
+    ],
+    [
+      330,
+      0,
+      "translateY(5%) scale(.9)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      580,
+      1,
+      "scale(1.015)",
+      "ease-out"
+    ],
+    [
+      760,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(5%) scale(.94)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(5%) scale(.94)"
+    ]
+  ]
+}

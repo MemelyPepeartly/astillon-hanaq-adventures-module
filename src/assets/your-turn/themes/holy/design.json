@@ -1,0 +1,422 @@
+{
+  "title": "Holy",
+  "id": "holy",
+  "description": "A golden sun rises, ivory wings unfold, and two altar lights sweep into place.",
+  "layers": [
+    {
+      "file": "01-solar-glory.png",
+      "role": "back",
+      "motion": "solar-glory",
+      "origin": [
+        50,
+        38.3
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 7%) rotate(-25deg) scale(0.55, 0.55)"
+        ],
+        [
+          440,
+          1,
+          "translate(0%, -1%) rotate(4deg) scale(1.03, 1.03)"
+        ],
+        [
+          820,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2310,
+          1,
+          "translate(0%, 0%) rotate(5deg) scale(1, 1)"
+        ],
+        [
+          2530,
+          1,
+          "translate(0%, 0%) rotate(5deg) scale(1, 1)"
+        ],
+        [
+          3000,
+          0,
+          "translate(0%, -10%) rotate(29deg) scale(0.67, 0.67)"
+        ]
+      ]
+    },
+    {
+      "file": "02-rose-window.png",
+      "role": "back",
+      "motion": "rose-window",
+      "origin": [
+        50,
+        42.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 16%) rotate(0deg) scale(0.76, 0.76)"
+        ],
+        [
+          70,
+          0,
+          "translate(0%, 16%) rotate(0deg) scale(0.76, 0.76)"
+        ],
+        [
+          645,
+          1,
+          "translate(0%, -1.9%) rotate(0deg) scale(1.015, 1.015)",
+          "ease-out"
+        ],
+        [
+          745,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          3030,
+          0,
+          "translate(0%, 16%) rotate(0deg) scale(0.76, 0.76)"
+        ]
+      ]
+    },
+    {
+      "file": "03-left-ivory-wing.png",
+      "role": "back",
+      "motion": "left-ivory-wing",
+      "origin": [
+        34,
+        63
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(9%, 9%) rotate(-51deg) scale(0.49, 0.88)"
+        ],
+        [
+          170,
+          0,
+          "translate(9%, 9%) rotate(-51deg) scale(0.49, 0.88)"
+        ],
+        [
+          620,
+          1,
+          "translate(-1.3%, -0.7%) rotate(3.7deg) scale(1.03, 1)"
+        ],
+        [
+          930,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2470,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2960,
+          0,
+          "translate(9%, 10%) rotate(-43deg) scale(0.56, 0.87)"
+        ]
+      ]
+    },
+    {
+      "file": "04-right-ivory-wing.png",
+      "role": "back",
+      "motion": "right-ivory-wing",
+      "origin": [
+        66,
+        63
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-9%, 9%) rotate(51deg) scale(0.49, 0.88)"
+        ],
+        [
+          215,
+          0,
+          "translate(-9%, 9%) rotate(51deg) scale(0.49, 0.88)"
+        ],
+        [
+          670,
+          1,
+          "translate(1.3%, -0.7%) rotate(-3.7deg) scale(1.03, 1)"
+        ],
+        [
+          975,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2500,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          3005,
+          0,
+          "translate(-9%, 10%) rotate(43deg) scale(0.56, 0.87)"
+        ]
+      ]
+    },
+    {
+      "file": "05-left-votive.png",
+      "role": "back",
+      "motion": "left-votive",
+      "origin": [
+        19.5,
+        75.4
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-13%, 6%) rotate(-16deg) scale(0.87, 0.87)"
+        ],
+        [
+          265,
+          0,
+          "translate(-13%, 6%) rotate(-16deg) scale(0.87, 0.87)"
+        ],
+        [
+          710,
+          1,
+          "translate(0.7%, -0.5%) rotate(2deg) scale(1, 1)",
+          "ease-out"
+        ],
+        [
+          810,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2460,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2870,
+          0,
+          "translate(-13%, 6%) rotate(-16deg) scale(0.87, 0.87)"
+        ]
+      ]
+    },
+    {
+      "file": "06-right-votive.png",
+      "role": "back",
+      "motion": "right-votive",
+      "origin": [
+        80.5,
+        75.4
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(13%, 6%) rotate(16deg) scale(0.87, 0.87)"
+        ],
+        [
+          315,
+          0,
+          "translate(13%, 6%) rotate(16deg) scale(0.87, 0.87)"
+        ],
+        [
+          760,
+          1,
+          "translate(-0.7%, -0.5%) rotate(-2deg) scale(1, 1)",
+          "ease-out"
+        ],
+        [
+          860,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2480,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2905,
+          0,
+          "translate(13%, 6%) rotate(16deg) scale(0.87, 0.87)"
+        ]
+      ]
+    },
+    {
+      "file": "07-gilded-cartouche.png",
+      "role": "front",
+      "motion": "gilded-cartouche",
+      "origin": [
+        50,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 12%) rotate(0deg) scale(0.78, 0.78)"
+        ],
+        [
+          495,
+          0,
+          "translate(0%, 12%) rotate(0deg) scale(0.78, 0.78)"
+        ],
+        [
+          800,
+          1,
+          "translate(1%, -0.35%) rotate(0.7deg) scale(1, 1)",
+          "ease-out"
+        ],
+        [
+          900,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2970,
+          0,
+          "translate(0%, 12%) rotate(0deg) scale(0.78, 0.78)"
+        ]
+      ]
+    },
+    {
+      "file": "08-votive-tab.png",
+      "role": "front",
+      "motion": "votive-tab",
+      "origin": [
+        50,
+        84.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 8%) rotate(0deg) scale(0.8, 0.8)"
+        ],
+        [
+          590,
+          0,
+          "translate(0%, 8%) rotate(0deg) scale(0.8, 0.8)"
+        ],
+        [
+          885,
+          1,
+          "translate(-0.5%, -0.4%) rotate(-0.6deg) scale(1.02, 1.02)",
+          "ease-out"
+        ],
+        [
+          985,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2470,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2850,
+          0,
+          "translate(0%, 8%) rotate(0deg) scale(0.8, 0.8)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    25,
+    16,
+    51,
+    57
+  ],
+  "name": {
+    "x": 50,
+    "y": 77.35,
+    "width": 51.4,
+    "height": 6.9,
+    "rotate": 0,
+    "color": "#493018",
+    "font": "\"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.04,
+    "motionLayer": "07-gilded-cartouche.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 84.3,
+    "width": 18,
+    "height": 2.65,
+    "rotate": 0,
+    "color": "#fff5c9",
+    "font": "Georgia,serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.1,
+    "motionLayer": "08-votive-tab.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(-7%) scale(.96)"
+    ],
+    [
+      270,
+      0,
+      "translateY(-7%) scale(.96)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      520,
+      1,
+      "translateY(.45%)",
+      "ease-out"
+    ],
+    [
+      700,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(-6%) scale(1.025)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(-6%) scale(1.025)"
+    ]
+  ]
+}

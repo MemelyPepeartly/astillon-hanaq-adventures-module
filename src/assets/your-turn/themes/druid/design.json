@@ -1,0 +1,512 @@
+{
+  "title": "Druid",
+  "id": "druid",
+  "description": "A hawthorn takes root beneath the moon. A leaf canopy grows overhead and ivory blossoms open along the bough.",
+  "layers": [
+    {
+      "file": "01-waxing-moon.png",
+      "role": "back",
+      "motion": "waxing-moon",
+      "origin": [
+        76.1,
+        14.3
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-9%,11%) scale(.48)"
+        ],
+        [
+          147,
+          0,
+          "translate(-9%,11%) scale(.48)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          496,
+          1,
+          "translate(.25%,-.4%) scale(1.02)",
+          "ease-out"
+        ],
+        [
+          705,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1710,
+          1,
+          "translateY(-.65%)",
+          "ease-in-out"
+        ],
+        [
+          2330,
+          1,
+          "none"
+        ],
+        [
+          2685,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          3070,
+          0,
+          "translate(8%,-9%) scale(.7)"
+        ]
+      ]
+    },
+    {
+      "file": "02-rooted-hawthorn.png",
+      "role": "back",
+      "motion": "rooted-hawthorn",
+      "origin": [
+        28,
+        76
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(5%) scale(.57,.12) rotate(-8deg)"
+        ],
+        [
+          5,
+          0,
+          "translateY(5%) scale(.57,.12) rotate(-8deg)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          414,
+          1,
+          "scale(1.015,1.018) rotate(.7deg)",
+          "ease-out"
+        ],
+        [
+          628,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2680,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          3090,
+          0,
+          "translateY(8%) scale(.65,.2) rotate(-6deg)"
+        ]
+      ]
+    },
+    {
+      "file": "03-arching-leaf-bough.png",
+      "role": "back",
+      "motion": "arching-leaf-bough",
+      "origin": [
+        25.5,
+        34
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-31deg) scale(.22,.5)"
+        ],
+        [
+          177,
+          0,
+          "rotate(-31deg) scale(.22,.5)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          552,
+          1,
+          "rotate(2deg) scale(1.03)",
+          "ease-out"
+        ],
+        [
+          820,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          1330,
+          1,
+          "rotate(-1.3deg)",
+          "ease-in-out"
+        ],
+        [
+          1830,
+          1,
+          "rotate(.7deg)",
+          "ease-in-out"
+        ],
+        [
+          2270,
+          1,
+          "none"
+        ],
+        [
+          2620,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2980,
+          0,
+          "rotate(-27deg) scale(.28,.5)"
+        ]
+      ]
+    },
+    {
+      "file": "04-root-leaf-spray.png",
+      "role": "back",
+      "motion": "root-leaf-spray",
+      "origin": [
+        52,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-4%,2%) rotate(-25deg) scale(.12,.45)"
+        ],
+        [
+          275,
+          0,
+          "translate(-4%,2%) rotate(-25deg) scale(.12,.45)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          641,
+          1,
+          "rotate(2.6deg) scale(1.055)",
+          "ease-out"
+        ],
+        [
+          862,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2560,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2910,
+          0,
+          "rotate(-24deg) scale(.23,.5)"
+        ]
+      ]
+    },
+    {
+      "file": "05-crown-blossoms.png",
+      "role": "back",
+      "motion": "crown-blossoms",
+      "origin": [
+        46.2,
+        17.9
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-32deg) scale(.025)"
+        ],
+        [
+          473,
+          0,
+          "rotate(-32deg) scale(.025)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          655,
+          1,
+          "rotate(3deg) scale(1.16)",
+          "ease-out"
+        ],
+        [
+          827,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2490,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2800,
+          0,
+          "rotate(20deg) scale(.16)"
+        ]
+      ]
+    },
+    {
+      "file": "06-branch-blossoms.png",
+      "role": "back",
+      "motion": "branch-blossoms",
+      "origin": [
+        72,
+        16.2
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(28deg) scale(.025)"
+        ],
+        [
+          555,
+          0,
+          "rotate(28deg) scale(.025)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          751,
+          1,
+          "rotate(-4deg) scale(1.13)",
+          "ease-out"
+        ],
+        [
+          922,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2460,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2740,
+          0,
+          "rotate(-24deg) scale(.1)"
+        ]
+      ]
+    },
+    {
+      "file": "07-root-blossoms.png",
+      "role": "back",
+      "motion": "root-blossoms",
+      "origin": [
+        72,
+        67.4
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-18deg) scale(.035)"
+        ],
+        [
+          650,
+          0,
+          "rotate(-18deg) scale(.035)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          826,
+          1,
+          "rotate(4deg) scale(1.13)",
+          "ease-out"
+        ],
+        [
+          1000,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2695,
+          0,
+          "rotate(15deg) scale(.12)"
+        ]
+      ]
+    },
+    {
+      "file": "08-flowering-bough.png",
+      "role": "front",
+      "motion": "flowering-bough",
+      "origin": [
+        50,
+        76.85
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(5%) scale(.18,.7)"
+        ],
+        [
+          450,
+          0,
+          "translateY(5%) scale(.18,.7)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          738,
+          1,
+          "translateY(-.3%) scale(1.045,1.02)",
+          "ease-out"
+        ],
+        [
+          950,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2490,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2830,
+          0,
+          "translateY(6%) scale(.25,.78)"
+        ]
+      ]
+    },
+    {
+      "file": "09-gilt-seed-pod.png",
+      "role": "front",
+      "motion": "gilt-seed-pod",
+      "origin": [
+        50,
+        82.58
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(-4%) scale(.5,.45)"
+        ],
+        [
+          662,
+          0,
+          "translateY(-4%) scale(.5,.45)",
+          "cubic-bezier(.16,.72,.19,1)"
+        ],
+        [
+          864,
+          1,
+          "translateY(.35%) scale(1.04)",
+          "ease-out"
+        ],
+        [
+          1000,
+          1,
+          "none",
+          "ease-in-out"
+        ],
+        [
+          2400,
+          1,
+          "none",
+          "ease-in"
+        ],
+        [
+          2690,
+          0,
+          "translateY(4%) scale(.48)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    27.7,
+    15.6,
+    50.7,
+    59.7
+  ],
+  "name": {
+    "x": 50,
+    "y": 76.85,
+    "width": 53,
+    "height": 6.2,
+    "rotate": 0,
+    "color": "#fff5d6",
+    "font": "\"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+    "weight": 600,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "08-flowering-bough.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 82.58,
+    "width": 18.6,
+    "height": 2.45,
+    "rotate": 0,
+    "color": "#3e371e",
+    "font": "Georgia, \"Book Antiqua\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.1,
+    "motionLayer": "09-gilt-seed-pod.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(7%) scale(.91)"
+    ],
+    [
+      325,
+      0,
+      "translateY(7%) scale(.91)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      575,
+      1,
+      "translateY(-.45%) scale(1.007)",
+      "ease-out"
+    ],
+    [
+      755,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(8%) scale(.94)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(8%) scale(.94)"
+    ]
+  ]
+}

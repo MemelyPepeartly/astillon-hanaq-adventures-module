@@ -1,0 +1,506 @@
+{
+  "title": "Unholy",
+  "id": "unholy",
+  "description": "A chained gate snaps into place while twin witchfires climb the horns above its iron jaw.",
+  "layers": [
+    {
+      "file": "01-void-portal.png",
+      "role": "back",
+      "motion": "void-portal",
+      "origin": [
+        50,
+        44
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 0%) rotate(-16deg) scale(0.46, 0.54)"
+        ],
+        [
+          460,
+          1,
+          "translate(0%, 0%) rotate(2deg) scale(1.03, 1.03)",
+          "ease-out"
+        ],
+        [
+          560,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2550,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          3030,
+          0,
+          "translate(0%, 0%) rotate(-16deg) scale(0.46, 0.54)"
+        ]
+      ]
+    },
+    {
+      "file": "02-left-obsidian-horn.png",
+      "role": "back",
+      "motion": "left-obsidian-horn",
+      "origin": [
+        30,
+        61.7
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-17%, -7%) rotate(-22deg) scale(0.85, 0.85)"
+        ],
+        [
+          95,
+          0,
+          "translate(-17%, -7%) rotate(-22deg) scale(0.85, 0.85)"
+        ],
+        [
+          595,
+          1,
+          "translate(1.6%, 0.7%) rotate(3.8deg) scale(1.01, 1.01)",
+          "ease-out"
+        ],
+        [
+          695,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2510,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          3000,
+          0,
+          "translate(-17%, -7%) rotate(-22deg) scale(0.85, 0.85)"
+        ]
+      ]
+    },
+    {
+      "file": "03-right-obsidian-horn.png",
+      "role": "back",
+      "motion": "right-obsidian-horn",
+      "origin": [
+        70,
+        61.7
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(18%, 4%) rotate(31deg) scale(0.82, 0.82)"
+        ],
+        [
+          160,
+          0,
+          "translate(18%, 4%) rotate(31deg) scale(0.82, 0.82)"
+        ],
+        [
+          675,
+          1,
+          "translate(-1.3%, -0.6%) rotate(-4deg) scale(1.015, 1.015)",
+          "ease-out"
+        ],
+        [
+          775,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2460,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2940,
+          0,
+          "translate(18%, 4%) rotate(31deg) scale(0.82, 0.82)"
+        ]
+      ]
+    },
+    {
+      "file": "04-broken-chain.png",
+      "role": "back",
+      "motion": "broken-chain",
+      "origin": [
+        14.4,
+        37.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-10%, -2%) rotate(46deg) scale(1, 1)"
+        ],
+        [
+          245,
+          0,
+          "translate(-10%, -2%) rotate(46deg) scale(1, 1)"
+        ],
+        [
+          580,
+          1,
+          "translate(0%, 0%) rotate(-14deg) scale(1, 1)"
+        ],
+        [
+          820,
+          1,
+          "translate(0%, 0%) rotate(7deg) scale(1, 1)"
+        ],
+        [
+          1020,
+          1,
+          "translate(0%, 0%) rotate(-3deg) scale(1, 1)"
+        ],
+        [
+          1510,
+          1,
+          "translate(0%, 0%) rotate(2.2deg) scale(1, 1)"
+        ],
+        [
+          2030,
+          1,
+          "translate(0%, 0%) rotate(-1deg) scale(1, 1)"
+        ],
+        [
+          2450,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2910,
+          0,
+          "translate(-9%, 6%) rotate(38deg) scale(1, 1)"
+        ]
+      ]
+    },
+    {
+      "file": "05-left-witchfire.png",
+      "role": "back",
+      "motion": "left-witchfire",
+      "origin": [
+        18.5,
+        68.7
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-1%, 9%) rotate(0deg) scale(0.85, 0.15)"
+        ],
+        [
+          260,
+          0,
+          "translate(-1%, 9%) rotate(0deg) scale(0.85, 0.15)"
+        ],
+        [
+          665,
+          1,
+          "translate(0%, -1%) rotate(5deg) scale(0.96, 1.12)"
+        ],
+        [
+          920,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          1330,
+          0.84,
+          "translate(0%, 0%) rotate(-4deg) scale(1.08, 0.92)"
+        ],
+        [
+          1690,
+          1,
+          "translate(0%, -0.4%) rotate(3deg) scale(0.96, 1.08)"
+        ],
+        [
+          2140,
+          0.92,
+          "translate(0%, 0%) rotate(-2deg) scale(1.02, 0.97)"
+        ],
+        [
+          2510,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2940,
+          0,
+          "translate(-2%, -6%) rotate(-4deg) scale(0.53, 1.3)"
+        ]
+      ]
+    },
+    {
+      "file": "06-right-witchfire.png",
+      "role": "back",
+      "motion": "right-witchfire",
+      "origin": [
+        82.4,
+        68.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(2%, 8%) rotate(0deg) scale(0.8, 0.1)"
+        ],
+        [
+          335,
+          0,
+          "translate(2%, 8%) rotate(0deg) scale(0.8, 0.1)"
+        ],
+        [
+          720,
+          1,
+          "translate(0%, -1%) rotate(-3deg) scale(0.94, 1.15)"
+        ],
+        [
+          965,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          1400,
+          1,
+          "translate(0%, -0.4%) rotate(3deg) scale(0.96, 1.08)"
+        ],
+        [
+          1770,
+          0.85,
+          "translate(0%, 0%) rotate(-4deg) scale(1.08, 0.91)"
+        ],
+        [
+          2220,
+          1,
+          "translate(0%, -0.5%) rotate(2deg) scale(0.92, 1.07)"
+        ],
+        [
+          2470,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)"
+        ],
+        [
+          2950,
+          0,
+          "translate(2%, -8%) rotate(7deg) scale(0.48, 1.25)"
+        ]
+      ]
+    },
+    {
+      "file": "07-iron-jaw.png",
+      "role": "back",
+      "motion": "iron-jaw",
+      "origin": [
+        50,
+        72.2
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(0%, 19%) rotate(-5deg) scale(0.82, 0.57)"
+        ],
+        [
+          240,
+          0,
+          "translate(0%, 19%) rotate(-5deg) scale(0.82, 0.57)"
+        ],
+        [
+          750,
+          1,
+          "translate(0%, -1%) rotate(1.2deg) scale(1.02, 1.02)",
+          "ease-out"
+        ],
+        [
+          850,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2530,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          3020,
+          0,
+          "translate(0%, 19%) rotate(-5deg) scale(0.82, 0.57)"
+        ]
+      ]
+    },
+    {
+      "file": "08-black-iron-plate.png",
+      "role": "front",
+      "motion": "black-iron-plate",
+      "origin": [
+        50,
+        77
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ],
+        [
+          495,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ],
+        [
+          800,
+          1,
+          "translate(1%, -0.35%) rotate(0.7deg) scale(1, 1)",
+          "ease-out"
+        ],
+        [
+          900,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2540,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2970,
+          0,
+          "translate(-19%, 3%) rotate(-5deg) scale(0.83, 0.83)"
+        ]
+      ]
+    },
+    {
+      "file": "09-barbed-tab.png",
+      "role": "front",
+      "motion": "barbed-tab",
+      "origin": [
+        50,
+        84.5
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ],
+        [
+          590,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ],
+        [
+          885,
+          1,
+          "translate(-0.5%, -0.4%) rotate(-0.6deg) scale(1.02, 1.02)",
+          "ease-out"
+        ],
+        [
+          985,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in-out"
+        ],
+        [
+          2470,
+          1,
+          "translate(0%, 0%) rotate(0deg) scale(1, 1)",
+          "ease-in"
+        ],
+        [
+          2850,
+          0,
+          "translate(14%, 4%) rotate(7deg) scale(0.8, 0.8)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    25,
+    17,
+    50,
+    55.3
+  ],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 52,
+    "height": 6.9,
+    "rotate": 0,
+    "color": "#f2ead6",
+    "font": "Georgia, \"DejaVu Serif\", serif",
+    "weight": 800,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "08-black-iron-plate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 84.8,
+    "width": 19,
+    "height": 2.6,
+    "rotate": 0,
+    "color": "#d4ed9b",
+    "font": "\"Arial Narrow\", Arial, sans-serif",
+    "weight": 800,
+    "style": "normal",
+    "tracking": 0.105,
+    "motionLayer": "09-barbed-tab.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(12%) scale(.93)"
+    ],
+    [
+      335,
+      0,
+      "translateY(12%) scale(.93)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      585,
+      1,
+      "translateY(-.65%)",
+      "ease-out"
+    ],
+    [
+      765,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(11%)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(11%)"
+    ]
+  ]
+}

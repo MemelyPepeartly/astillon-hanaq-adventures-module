@@ -1,4 +1,7 @@
 import type { ModuleFeature } from "./feature.js";
+import { turnCatalog } from "./your-turn-catalog.js";
+import { composeTurnStage } from "./your-turn-composition.js";
+import { createThemeLoader, ELECTRIC_IMPACT, turnStyle, type PreparedTheme } from "./your-turn-themes.js";
 import { createOutlinePainter, drawOutlineExclusions, normalizeOutlineMask, type OutlineMask } from "./your-turn-outline.js";
 
 const FEATURE_ID = "your-turn";
@@ -8,6 +11,7 @@ const SETTING_HOLD = "yourTurnHold";
 const SETTING_PORTRAIT_WIDTH = "yourTurnPortraitWidth";
 const DEFAULT_PORTRAIT_WIDTH = 400;
 const ART_FLAG = "yourTurnArt";
+const STYLE_FLAG = "yourTurnStyle";
 const COLOR_FLAG = "yourTurnColor";
 const SOUND_FLAG = "yourTurnSound";
 const TRANSFORM_FLAG = "yourTurnPortraitTransform";
@@ -65,6 +69,7 @@ type ArtResult = {
 
 type Subject = {
   name: string;
+  style: string;
   art: string[];
   color: string;
   sound: string;
@@ -74,8 +79,16 @@ type Subject = {
 };
 
 type PortraitTransform = { x: number; y: number; scale: number };
-type ArtDraft = { art: string; color: string; sound?: string; transform?: PortraitTransform; opaqueOnly?: boolean; outlineMask?: OutlineMask | null };
-type EditorSession = { closed: boolean; transform?: PortraitTransform; color?: string; opaqueOnly?: boolean; artRevision?: number; outlineMask?: OutlineMask | null; painting?: boolean };
+type ArtDraft = { art: string; color: string; style?: string; sound?: string; transform?: PortraitTransform; opaqueOnly?: boolean; outlineMask?: OutlineMask | null };
+type EditorSession = {
+  closed: boolean;
+  initial?: ArtDraft;
+  transform?: PortraitTransform;
+  color?: string;
+  artRevision?: number;
+  outlineMask?: OutlineMask | null;
+  painting?: boolean;
+};
 type Stinger = { sound?: any; starting?: Promise<unknown> };
 
 type Rgb = { r: number; g: number; b: number };
@@ -398,7 +411,10 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   let overlay: HTMLElement | null = null;
   let removeTimer: ReturnType<typeof setTimeout> | undefined;
   let resizeObserver: ResizeObserver | undefined;
-  let observedSidebar: Element | null = null;
+  let resizeFrame: number | undefined;
+  let refitType: (() => void) | undefined;
+  let pendingStage: AbortController | undefined;
+  const loadTheme = createThemeLoader(sliceUrl, loadImage, ART_LOAD_TIMEOUT_MS);
   let presentationOwner: EditorSession | undefined;
   let stinger: Stinger | undefined;
   let soundCleanup: Promise<void> = Promise.resolve();
@@ -411,7 +427,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   const artQueue = new Map<string, { art: string[]; background: boolean; opaqueOnly: boolean; outlineMask: OutlineMask | null }>();
   let preloadEpoch = 0;
   const boundEditors = new WeakSet<HTMLElement>();
-  const liveBlobs = new Set<string>();
+  const liveBlobs = new Map<string, number>();
   const motions = new Map<HTMLElement, Animation[]>();
 
   function revokeIfUnused(url: string): void {
@@ -524,6 +540,12 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       ?? DEFAULT_COLOR;
   }
 
+  function styleFrom(actor: any, baseActor: any, draft?: string): string {
+    // An empty draft clears the override even before the actor update is saved.
+    const value = draft === undefined ? flagRaw(actor, STYLE_FLAG) : draft;
+    return turnStyle(value === "" || value == null ? flagRaw(baseActor, STYLE_FLAG) : value);
+  }
+
   function transformFrom(actor: any, baseActor = actor?.token?.baseActor): PortraitTransform {
     return normalizePortraitTransform(flagRaw(actor, TRANSFORM_FLAG) ?? flagRaw(baseActor, TRANSFORM_FLAG));
   }
@@ -546,6 +568,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       || game.i18n.localize("ASTILLON.YourTurn.UnknownName");
     return {
       name,
+      style: styleFrom(actor, baseActor),
       art: artChainFrom(actor, baseActor, actor?.img, combatant?.token?.texture?.src, null),
       color: colorFrom(actor, baseActor, null),
       sound: trimmed(flagRaw(actor ?? baseActor, SOUND_FLAG)),
@@ -557,10 +580,12 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
 
   function subjectFromActor(actor: any, draft: ArtDraft | null = null): Subject {
     const name = trimmed(actor?.name) || game.i18n.localize("ASTILLON.YourTurn.UnknownName");
+    const baseActor = actor?.token?.baseActor;
     return {
       name,
-      art: artChainFrom(actor, null, actor?.img, null, draft ? draft.art : null),
-      color: colorFrom(actor, null, draft ? draft.color : null),
+      style: styleFrom(actor, baseActor, draft?.style),
+      art: artChainFrom(actor, baseActor, actor?.img, actor?.token?.texture?.src, draft ? draft.art : null),
+      color: colorFrom(actor, baseActor, draft ? draft.color : null),
       sound: draft?.sound !== undefined ? trimmed(draft.sound) : trimmed(flagRaw(actor, SOUND_FLAG)),
       transform: draft?.transform ? normalizePortraitTransform(draft.transform) : transformFrom(actor),
       opaqueOnly: draft?.opaqueOnly ?? opaqueOutlineFrom(actor),
@@ -698,26 +723,37 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     motions.set(root, running);
   }
 
-  function watchSidebar(): void {
+  function watchComposition(root: HTMLElement, fit: () => void): void {
+    refitType = fit;
+    fit();
+    void document.fonts.ready.then(() => {
+      if (overlay === root) fit();
+    });
+    document.defaultView?.addEventListener("resize", refreshInsets);
     const sidebar = ui.sidebar?.element;
     if (!sidebar || typeof ResizeObserver === "undefined") return;
-    if (resizeObserver && observedSidebar === sidebar) return;
-    resizeObserver?.disconnect();
-    resizeObserver = new ResizeObserver(() => {
-      // Measured once at creation. A sidebar resize must not move a playing cut-in.
-    });
+    resizeObserver = new ResizeObserver(refreshInsets);
     resizeObserver.observe(sidebar);
-    observedSidebar = sidebar;
   }
 
   function refreshInsets(): void {
-    // Window resize and sidebar collapse are ignored while a cut-in is on screen.
+    // Electric Impact keeps its original fixed insets for the duration of the cut-in.
+    if (!overlay || !refitType || resizeFrame !== undefined) return;
+    resizeFrame = requestAnimationFrame(() => {
+      resizeFrame = undefined;
+      if (!overlay || !refitType) return;
+      applyInsets(overlay);
+      refitType();
+    });
   }
 
   function releaseOverlayBlob(node: HTMLElement): void {
     const url = node.dataset.blobUrl ?? "";
     if (!url) return;
-    liveBlobs.delete(url);
+    delete node.dataset.blobUrl;
+    const remaining = (liveBlobs.get(url) ?? 1) - 1;
+    if (remaining) liveBlobs.set(url, remaining);
+    else liveBlobs.delete(url);
     revokeIfUnused(url);
   }
 
@@ -739,13 +775,14 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     ]).then(() => {});
   }
 
-  async function playStinger(src: string, root: HTMLElement, gen: number, automatic: boolean): Promise<void> {
+  async function playStinger(src: string, gen: number, automatic: boolean): Promise<void> {
     if (!src) return;
     const run: Stinger = {};
     stinger = run;
     const active = () => stinger === run && generation === gen && (!automatic || isEnabled());
     // Only start while the card is visible, but a started clip may outlive the card.
-    const current = () => active() && overlay === root && root.isConnected;
+    // A held preview can replace its artwork within the same presentation.
+    const current = () => active() && overlay?.isConnected;
     try {
       const audio = game.audio;
       if (!audio?.interface || typeof audio.create !== "function") throw new Error("Foundry audio is unavailable.");
@@ -774,7 +811,17 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   }
 
   function removeOverlay(stopAudio = true): void {
-    if (stopAudio) stopStinger();
+    if (stopAudio) {
+      pendingStage?.abort();
+      pendingStage = undefined;
+      stopStinger();
+    }
+    resizeObserver?.disconnect();
+    resizeObserver = undefined;
+    document.defaultView?.removeEventListener("resize", refreshInsets);
+    if (resizeFrame !== undefined) cancelAnimationFrame(resizeFrame);
+    resizeFrame = undefined;
+    refitType = undefined;
     if (removeTimer !== undefined) {
       clearTimeout(removeTimer);
       removeTimer = undefined;
@@ -846,7 +893,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     parent.style.fontSize = `${px}px`;
   }
 
-  function buildOverlay(subject: Subject, gen: number, reduced: boolean): HTMLElement {
+  function buildOverlay(subject: Subject, gen: number, reduced: boolean, theme?: PreparedTheme) {
     const root = document.createElement("div");
     root.className = ROOT_CLASS;
     root.dataset.generation = String(gen);
@@ -864,6 +911,24 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     stage.style.transformOrigin = "100% 100%";
     stage.style.transform = "scale(var(--yt-scale))";
     stage.style.pointerEvents = "none";
+
+    const portrait = layer("astillon-yt-layer");
+    portrait.dataset.layer = "portrait";
+    const character = layer("astillon-yt-character");
+    const portraitImage = document.createElement("img");
+    portraitImage.alt = "";
+    portraitImage.draggable = false;
+    character.append(portraitImage);
+    portrait.append(character);
+
+    root.append(stage);
+    applyPortraitTransform(root, subject.transform);
+    applyInsets(root);
+    if (theme) {
+      const composition = composeTurnStage(stage, theme.design, theme.images, portrait, subject.name,
+        game.i18n.localize("ASTILLON.YourTurn.Strip"));
+      return { root, composition, duration: reduced ? 1250 : theme.duration };
+    }
 
     for (const spec of SLICES) {
       const piece = layer(spec.tint ? "astillon-yt-layer can-tint" : "astillon-yt-layer");
@@ -905,40 +970,27 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       piece.dataset.exitMs = String(spec.exitMs);
     }
 
-    const portrait = layer("astillon-yt-layer");
-    portrait.dataset.layer = "portrait";
     portrait.style.zIndex = "50";
-    const character = document.createElement("div");
-    character.className = "astillon-yt-character";
-    const portraitImage = document.createElement("img");
-    portraitImage.alt = "";
-    portraitImage.draggable = false;
-    character.append(portraitImage);
-    portrait.append(character);
     stage.append(portrait);
     portrait.dataset.enterMs = String(PORTRAIT_ENTER_MS);
     portrait.dataset.exitMs = String(PORTRAIT_EXIT_MS);
 
-    root.append(stage);
-    applyPortraitTransform(root, subject.transform);
-    applyInsets(root);
     const stagePx = Number.parseInt(stage.style.width, 10) || 0;
     const name = stage.querySelector<HTMLElement>(".astillon-yt-name");
     const strip = stage.querySelector<HTMLElement>(".astillon-yt-strip");
     if (name) fitLine(name, stagePx, 0.65, 0.095);
     if (strip) fitLine(strip, stagePx, 0.31, 0.043);
-    return root;
+    return { root, composition: undefined, duration: TURN_INTRO_MS };
   }
 
   function retainBlob(root: HTMLElement, url: string): void {
     if (!url.startsWith("blob:")) return;
     const previous = root.dataset.blobUrl ?? "";
-    if (previous && previous !== url) {
-      liveBlobs.delete(previous);
-      revokeIfUnused(previous);
-    }
+    if (previous === url) return;
+    if (previous) releaseOverlayBlob(root);
     root.dataset.blobUrl = url;
-    liveBlobs.add(url);
+    // A visible preview and its decoding replacement may share the same portrait.
+    liveBlobs.set(url, (liveBlobs.get(url) ?? 0) + 1);
   }
 
   function revealPortrait(root: HTMLElement, result: ArtResult): void {
@@ -958,19 +1010,23 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     if (result.mode === "sticker") retainBlob(root, result.url);
   }
 
-  function loadImage(src: string): Promise<HTMLImageElement> {
+  function loadImage(src: string, signal?: AbortSignal): Promise<HTMLImageElement> {
     return new Promise((resolve, reject) => {
+      signal?.throwIfAborted();
       const image = new Image();
       let settled = false;
+      const aborted = () => finish(signal?.reason);
       const finish = (error?: unknown) => {
         if (settled) return;
         settled = true;
         clearTimeout(timeout);
+        signal?.removeEventListener("abort", aborted);
         image.onload = image.onerror = null;
-        if (error) reject(error);
+        if (error) { image.removeAttribute("src"); reject(error); }
         else resolve(image);
       };
       const timeout = setTimeout(() => finish(new Error(`Your Turn image timed out: ${src}`)), ART_LOAD_TIMEOUT_MS);
+      signal?.addEventListener("abort", aborted, { once: true });
       image.onload = () => {
         // onload alone need not mean the browser has decoded the pixels for painting.
         void Promise.resolve().then(() => image.decode?.()).then(() => finish(), finish);
@@ -1134,13 +1190,16 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   async function preload(): Promise<void> {
     if (!isEnabled()) return;
     stopPreload();
+    let needsElectric = false;
     // Only the current combat and viewed map need synthetic actors prepared now.
     for (const combatant of documents(game.combat?.combatants)) {
       const subject = subjectFromCombatant(combatant);
+      needsElectric ||= subject.style === ELECTRIC_IMPACT;
       enqueueArt(subject.art, false, subject.opaqueOnly, subject.outlineMask);
     }
     if (canvas.ready) for (const token of documents(canvas.scene?.tokens)) {
       const subject = subjectFromCombatant({ actor: token.actor, token, name: token.name });
+      needsElectric ||= subject.style === ELECTRIC_IMPACT;
       enqueueArt(subject.art, false, subject.opaqueOnly, subject.outlineMask);
     }
     // World actors are already instantiated; never walk inactive maps' token.actor getters.
@@ -1148,7 +1207,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       if (artQueue.size >= ART_CACHE_LIMIT * 2) break;
       enqueueArt(artChainFrom(actor, null, actor.img, actor.prototypeToken?.texture?.src, null), true, opaqueOutlineFrom(actor), outlineMaskFrom(actor));
     }
-    await Promise.all([preloadSlices(), drainArtQueue()]);
+    await Promise.all([needsElectric ? preloadSlices() : undefined, drainArtQueue()]);
   }
 
   const artChanged = (changed: any) => Object.keys(changed ?? {}).some(key => ["img", "texture", "prototypeToken", "delta"].includes(key)
@@ -1173,61 +1232,91 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   }
 
   async function present(subject: Subject, owner?: EditorSession, automatic = false): Promise<void> {
-    const gen = generation + 1;
-    generation = gen;
-    const reduced = prefersReducedMotion();
+    const gen = ++generation;
     removeOverlay();
     presentationOwner = owner;
-    const opaqueOnly = owner?.opaqueOnly ?? subject.opaqueOnly;
-    const outlineMask = owner?.outlineMask !== undefined ? owner.outlineMask : subject.outlineMask;
-    const artRevision = owner?.artRevision;
-    const [art] = await Promise.all([firstArt(subject.art, opaqueOnly, outlineMask), preloadSlices()]);
-    if (gen !== generation || (automatic && !isEnabled())) return;
-    const root = buildOverlay(subject, gen, reduced);
-    if (art) revealPortrait(root, art);
-    const image = root.querySelector<HTMLImageElement>(".astillon-yt-character img");
-    if (art && image?.decode) {
-      try { await image.decode(); }
-      catch { releaseOverlayBlob(root); return; }
-    }
-    if (gen !== generation || (automatic && !isEnabled())) { releaseOverlayBlob(root); return; }
-    if (owner && owner.artRevision !== artRevision) {
-      releaseOverlayBlob(root);
-      return present(subject, owner, automatic); // Draft changed during loading/decoding; no sound has started.
-    }
-    document.body.append(root);
-    overlay = root;
-    if (owner) {
-      root.dataset.preview = "held";
-      applyPortraitTransform(root, owner.transform ?? subject.transform);
-      applyThemeColors(root, owner.color ?? subject.color);
-    }
-    for (const piece of Array.from(root.querySelectorAll<HTMLElement>(".astillon-yt-layer"))) {
-      if (owner) {
-        // Editing is a stationary composition view, not a looping animation.
-        piece.dataset.motion = "preview";
-        piece.style.opacity = "1";
-        piece.style.transform = "none";
-      } else playLayer(root, piece, Number(piece.dataset.enterMs), Number(piece.dataset.exitMs), reduced);
-    }
-    watchSidebar();
-    void playStinger(subject.sound, root, gen, automatic);
-    if (owner) return; // Stop/close/save, another preview, or combat replaces this held view.
-    removeTimer = setTimeout(() => {
-      try {
-        if (gen !== generation || overlay !== root) return;
-        removeOverlay(false);
-      } catch {
-        // Removal is cosmetic.
+    await renderPresentation(subject, gen, owner, automatic);
+  }
+
+  /** A draft refresh replaces the composition within its current generation, including during a cold load. */
+  async function renderPresentation(subject: Subject, gen: number, owner?: EditorSession, automatic = false): Promise<void> {
+    pendingStage?.abort();
+    const request = pendingStage = new AbortController();
+    const revision = owner?.artRevision;
+    const current = () => !request.signal.aborted && generation === gen && presentationOwner === owner
+      && !owner?.closed && owner?.artRevision === revision && (!automatic || isEnabled());
+    const reduced = prefersReducedMotion();
+    const art = firstArt(subject.art, subject.opaqueOnly, subject.outlineMask);
+    try {
+      if (subject.style !== ELECTRIC_IMPACT) {
+        try {
+          const [portrait, theme] = await Promise.all([art, loadTheme(subject.style, request.signal)]);
+          if (current()) await mount(portrait, theme);
+          return;
+        } catch (error) {
+          if (!current()) return;
+          console.warn(`${moduleId} | Your Turn: using Electric Impact for ${subject.style}`, error);
+        }
       }
-    }, TURN_INTRO_MS);
+      const [portrait] = await Promise.all([art, preloadSlices()]);
+      if (current()) await mount(portrait);
+    } finally {
+      if (pendingStage === request) pendingStage = undefined;
+    }
+
+    async function mount(portrait: ArtResult | null, theme?: PreparedTheme): Promise<void> {
+      const { root, composition, duration } = buildOverlay(subject, gen, reduced, theme);
+      if (portrait) {
+        revealPortrait(root, portrait);
+        const image = root.querySelector<HTMLImageElement>(".astillon-yt-character img");
+        try { await image?.decode?.(); }
+        catch { releaseOverlayBlob(root); return; }
+      }
+      if (!current()) { releaseOverlayBlob(root); return; }
+      const replacingDraft = !!owner && !!overlay;
+      if (replacingDraft) removeOverlay(false);
+      if (owner) {
+        root.dataset.preview = "held";
+        applyPortraitTransform(root, owner.transform ?? subject.transform);
+        applyThemeColors(root, owner.color ?? subject.color);
+      }
+      document.body.append(root);
+      overlay = root;
+      try {
+        if (composition) {
+          watchComposition(root, composition.fit);
+          if (!owner) {
+            const animations: Animation[] = [];
+            motions.set(root, animations);
+            composition.play(duration, reduced, animations);
+          }
+        } else if (!owner) {
+          for (const piece of Array.from(root.querySelectorAll<HTMLElement>(".astillon-yt-layer"))) {
+            playLayer(root, piece, Number(piece.dataset.enterMs), Number(piece.dataset.exitMs), reduced);
+          }
+        }
+      } catch (error) {
+        removeOverlay(false);
+        throw error;
+      }
+      if (!replacingDraft) void playStinger(subject.sound, gen, automatic);
+      if (owner) return;
+      removeTimer = setTimeout(() => {
+        if (gen === generation && overlay === root) removeOverlay(false);
+      }, duration);
+    }
   }
 
   async function preview(actor: any, draft: ArtDraft | null = null, owner?: EditorSession): Promise<void> {
     try {
       if (owner?.closed) return;
       const subject = subjectFromActor(actor, draft);
-      if (owner) { owner.transform = subject.transform; owner.color = subject.color; owner.opaqueOnly = subject.opaqueOnly; owner.outlineMask = subject.outlineMask; owner.artRevision = (owner.artRevision ?? 0) + 1; }
+      if (owner) {
+        owner.transform = subject.transform;
+        owner.color = subject.color;
+        owner.outlineMask = subject.outlineMask;
+        owner.artRevision = (owner.artRevision ?? 0) + 1;
+      }
       await present(subject, owner);
     } catch (error) {
       reportEditorError("preview", error);
@@ -1300,34 +1389,42 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     }
   }
 
-  async function writeFlags(actor: any, art: string, color: string, sound: string, transform: PortraitTransform, opaqueOnly: boolean, outlineMask: OutlineMask | null): Promise<void> {
+  async function writeFlags(actor: any, form: HTMLElement, owner: EditorSession): Promise<void> {
     if (actor?.isOwner === false || typeof actor?.update !== "function") throw new Error("You do not have permission to edit this actor.");
-    const trimmedArt = art.trim();
-    const trimmedSound = sound.trim();
-    const hex = normalizeHexColor(color);
+    const draft = editorDraft(form, owner);
+    const initial = owner.initial;
+    const hex = normalizeHexColor(draft.color);
     if (!hex) throw new Error("Choose a valid six-digit hex color.");
-    // One document update: never leave the artwork and its placement half-saved.
-    await actor.update({
-      [`flags.${moduleId}.${trimmedArt ? ART_FLAG : `-=${ART_FLAG}`}`]: trimmedArt || null,
-      [`flags.${moduleId}.${COLOR_FLAG}`]: hex,
-      [`flags.${moduleId}.${trimmedSound ? SOUND_FLAG : `-=${SOUND_FLAG}`}`]: trimmedSound || null,
-      [`flags.${moduleId}.${TRANSFORM_FLAG}`]: normalizePortraitTransform(transform),
-      [`flags.${moduleId}.${OUTLINE_FLAG}`]: opaqueOnly === true,
-      [`flags.${moduleId}.${MASK_FLAG}`]: normalizeOutlineMask(outlineMask),
-    });
-    if (trimmedArt) failedArt.delete(artKey(trimmedArt, opaqueOnly, outlineMask));
-    warmActor(actor);
+    // Write one delta. Changing only the style must not pin inherited art, color or masks on a token.
+    const changes: Record<string, unknown> = {};
+    const set = (key: string, value: unknown) => { changes[`flags.${moduleId}.${key}`] = value; };
+    const optional = (key: string, value: string) => set(value ? key : `-=${key}`, value || null);
+    if (draft.style !== initial?.style) optional(STYLE_FLAG, draft.style ? turnStyle(draft.style) : "");
+    if (draft.art !== initial?.art) optional(ART_FLAG, draft.art.trim());
+    if (draft.color !== initial?.color) set(COLOR_FLAG, hex);
+    if (draft.sound !== initial?.sound) optional(SOUND_FLAG, draft.sound?.trim() ?? "");
+    if (draft.transform?.x !== initial?.transform?.x || draft.transform?.y !== initial?.transform?.y
+      || draft.transform?.scale !== initial?.transform?.scale) set(TRANSFORM_FLAG, draft.transform);
+    if (draft.opaqueOnly !== initial?.opaqueOnly) set(OUTLINE_FLAG, draft.opaqueOnly);
+    if (draft.outlineMask !== initial?.outlineMask) set(MASK_FLAG, normalizeOutlineMask(draft.outlineMask));
+    if (!Object.keys(changes).length) return;
+    await actor.update(changes);
+    if (draft.art !== initial?.art || draft.opaqueOnly !== initial?.opaqueOnly || draft.outlineMask !== initial?.outlineMask) {
+      if (draft.art.trim()) failedArt.delete(artKey(draft.art.trim(), !!draft.opaqueOnly, draft.outlineMask));
+      warmActor(actor);
+    }
   }
 
   function editorDraft(element: HTMLElement, owner?: EditorSession): ArtDraft {
+    const style = element.querySelector<HTMLSelectElement>("[name=yourTurnStyle]");
     const art = element.querySelector<HTMLInputElement>("[name=yourTurnArt]");
     const color = element.querySelector<HTMLInputElement>("[name=yourTurnColor]");
     const sound = element.querySelector<HTMLInputElement>("[name=yourTurnSound]");
-    if (!art || !color || !sound) throw new Error("The editor fields are missing; close it and open it again.");
+    if (!style || !art || !color || !sound) throw new Error("The editor fields are missing; close it and open it again.");
     const x = element.querySelector<HTMLInputElement>("[name=yourTurnPortraitX]")?.valueAsNumber;
     const y = element.querySelector<HTMLInputElement>("[name=yourTurnPortraitY]")?.valueAsNumber;
     const scale = element.querySelector<HTMLInputElement>("[name=yourTurnPortraitScale]")?.valueAsNumber;
-    return { art: art.value, color: color.value, sound: sound.value,
+    return { art: art.value, color: color.value, sound: sound.value, style: style.value,
       opaqueOnly: element.querySelector<HTMLInputElement>("[name=yourTurnOpaqueOutline]")?.checked === true,
       outlineMask: owner?.outlineMask,
       transform: normalizePortraitTransform({ x, y, scale: Number(scale) / 100 }) };
@@ -1335,12 +1432,26 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
 
   function editorContent(actor: any): string {
     const art = trimmed(flagRaw(actor, ART_FLAG));
-    const color = normalizeHexColor(flagRaw(actor, COLOR_FLAG)) ?? DEFAULT_COLOR;
+    const baseActor = actor?.token?.baseActor;
+    const color = colorFrom(actor, baseActor, null);
     const sound = trimmed(flagRaw(actor, SOUND_FLAG));
     const transform = transformFrom(actor);
     const label = (key: string) => escapeHtml(game.i18n.localize(`ASTILLON.YourTurn.${key}`));
+    // The synthetic actor includes base flags. Only a delta flag represents a token's own choice.
+    const inherits = baseActor && baseActor !== actor;
+    const own = flagRaw(inherits ? actor.token.delta ?? actor : actor, STYLE_FLAG);
+    const selected = inherits && own == null ? "" : turnStyle(own);
+    const option = (id: string, text: string) => `<option value="${escapeHtml(id)}"${selected === id ? " selected" : ""}>${text}</option>`;
+    const styleName = (id: string) => label(`Styles.${id}`);
+    const options = [ELECTRIC_IMPACT, ...turnCatalog.map(entry => entry.id)].map(id => option(id, styleName(id)));
+    if (inherits) options.unshift(option("", `${label("InheritStyle")} (${styleName(turnStyle(flagRaw(baseActor, STYLE_FLAG)))})`));
     // DialogV2 owns the surrounding form. Nested forms are discarded by HTML parsing.
     return `<div class="astillon-yt-editor">
+      <label class="astillon-yt-editor-label">
+        <span>${label("Style")}</span>
+        <select name="yourTurnStyle">${options.join("")}</select>
+      </label>
+      <p class="hint">${label("StyleHint")}</p>
       <label class="astillon-yt-editor-label">
         <span>${escapeHtml(game.i18n.localize("ASTILLON.YourTurn.Art"))}</span>
         <span class="astillon-yt-editor-file">
@@ -1402,11 +1513,17 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     if (presentationOwner === owner) cancel();
   }
 
-  function refreshEditorArt(actor: any, form: HTMLElement, owner: EditorSession): void {
+  function refreshEditorArt(actor: any, form: HTMLElement, owner: EditorSession, styleChanged = false): void {
     const revision = owner.artRevision = (owner.artRevision ?? 0) + 1;
     const root = overlay, gen = generation;
-    if (owner.closed || presentationOwner !== owner || root?.dataset.preview !== "held") return;
+    if (owner.closed || presentationOwner !== owner) return;
     const subject = subjectFromActor(actor, editorDraft(form, owner));
+    if (styleChanged || pendingStage || !root) {
+      void renderPresentation(subject, gen, owner).catch(error => {
+        if (!owner.closed && generation === gen && owner.artRevision === revision) reportEditorError("update the preview", error);
+      });
+      return;
+    }
     const current = () => !owner.closed && owner.artRevision === revision && generation === gen
       && presentationOwner === owner && overlay === root;
     void (async () => {
@@ -1466,6 +1583,10 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     const form = element.querySelector<HTMLElement>(".astillon-yt-editor");
     if (!form || boundEditors.has(form)) return;
     boundEditors.add(form);
+    owner.initial ??= editorDraft(form, owner);
+    form.querySelector<HTMLSelectElement>("[name=yourTurnStyle]")?.addEventListener("change", () => {
+      refreshEditorArt(actor, form, owner, true);
+    });
     form.querySelector<HTMLButtonElement>("[data-action=browse]")?.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();
@@ -1491,7 +1612,6 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     const sound = form.querySelector<HTMLInputElement>("[name=yourTurnSound]");
     for (const event of ["input", "change"]) sound?.addEventListener(event, () => stopEditorPreview(owner));
     form.querySelector<HTMLInputElement>("[name=yourTurnOpaqueOutline]")?.addEventListener("change", () => {
-      owner.opaqueOnly = editorDraft(form).opaqueOnly;
       refreshEditorArt(actor, form, owner);
     });
     form.querySelector<HTMLButtonElement>("[data-action=paint-outline]")?.addEventListener("click", event => {
@@ -1579,9 +1699,8 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
               // Read this dialog's form, never another actor's last-opened editor.
               const element = htmlRoot(dialog?.element) ?? button.form;
               if (!element) throw new Error("The editor form is unavailable.");
-              const { art, color, sound, transform, opaqueOnly, outlineMask } = editorDraft(element, owner);
-              try { await writeFlags(actor, art, color, sound ?? "", transform!, opaqueOnly === true, outlineMask ?? null); }
-              catch (error) { reportEditorError("save the portrait, color, and sound", error); throw error; }
+              try { await writeFlags(actor, element, owner); }
+              catch (error) { reportEditorError("save Your Turn preferences", error); throw error; }
             },
           },
           { action: "cancel", label: "Cancel" },
@@ -1612,16 +1731,9 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     save.dataset.action = "save";
     save.textContent = game.i18n.localize("ASTILLON.YourTurn.Save");
     save.addEventListener("click", () => {
-      void writeFlags(
-        actor,
-        wrap.querySelector<HTMLInputElement>("[name=yourTurnArt]")?.value ?? "",
-        wrap.querySelector<HTMLInputElement>("[name=yourTurnColor]")?.value ?? "",
-        wrap.querySelector<HTMLInputElement>("[name=yourTurnSound]")?.value ?? "",
-        editorDraft(wrap).transform!,
-        editorDraft(wrap).opaqueOnly === true,
-        owner.outlineMask ?? null,
-      ).then(() => { owner.closed = true; stopEditorPreview(owner); wrap.remove(); })
-        .catch(error => reportEditorError("save the portrait, color, and sound", error));
+      void writeFlags(actor, wrap, owner)
+        .then(() => { owner.closed = true; stopEditorPreview(owner); wrap.remove(); })
+        .catch(error => reportEditorError("save Your Turn preferences", error));
     });
     const dismiss = document.createElement("button");
     dismiss.type = "button";
@@ -1771,9 +1883,6 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       Hooks.on("canvasTearDown", () => { stopPreload(); cancel(); });
       Hooks.on("userConnected", () => { void migrateWorldSettings(); });
       Hooks.on("updateUser", () => { void migrateWorldSettings(); });
-
-      const view = document.defaultView;
-      view?.addEventListener("resize", refreshInsets);
     },
     ready() {
       // Every client warms portraits; only the primary settings-authorized GM seeds shared settings.

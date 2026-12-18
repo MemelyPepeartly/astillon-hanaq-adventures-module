@@ -1,0 +1,61 @@
+{
+  "title": "Front Page",
+  "id": "front-page",
+  "layers": [
+    {
+      "file": "01-late-edition-stack.png",
+      "role": "back",
+      "motion": "fan"
+    },
+    {
+      "file": "02-broadsheet.png",
+      "role": "back",
+      "motion": "base"
+    },
+    {
+      "file": "03-woodcut-and-masthead.png",
+      "role": "back",
+      "motion": "ink"
+    },
+    {
+      "file": "04-headline-galley.png",
+      "role": "front",
+      "motion": "plate"
+    },
+    {
+      "file": "05-press-stamp.png",
+      "role": "front",
+      "motion": "accent"
+    }
+  ],
+  "portrait": [
+    28.1,
+    26.5,
+    58.6,
+    46.5
+  ],
+  "name": {
+    "x": 57.33,
+    "y": 76.13,
+    "width": 69,
+    "height": 8,
+    "rotate": -3.3,
+    "color": "#24211f",
+    "font": "Georgia, \"DejaVu Serif\", serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": -0.046
+  },
+  "label": {
+    "x": 73.7,
+    "y": 86.8,
+    "width": 24,
+    "height": 4.6,
+    "rotate": -9,
+    "color": "#fff2d7",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 900,
+    "style": "normal",
+    "tracking": 0.06
+  }
+}

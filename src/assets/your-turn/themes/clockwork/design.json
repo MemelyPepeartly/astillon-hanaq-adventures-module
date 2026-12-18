@@ -1,0 +1,440 @@
+{
+  "title": "Clockwork",
+  "id": "clockwork",
+  "description": "Three gears mesh as a brass hand sweeps across the teal clock face.",
+  "layers": [
+    {
+      "file": "01-enameled-watch-case.png",
+      "role": "back",
+      "motion": "case-unfolds",
+      "origin": [
+        50.0,
+        50.638
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(20%) scale(.64) rotate(-17deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          210,
+          0.95,
+          "translateY(-1.2%) scale(1.04) rotate(2deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          410,
+          1,
+          "none"
+        ],
+        [
+          2750,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3100,
+          0,
+          "translateY(25%) scale(.7) rotate(13deg)"
+        ]
+      ]
+    },
+    {
+      "file": "02-copper-pinion.png",
+      "role": "back",
+      "motion": "mesh-copper-pinion",
+      "origin": [
+        66.268,
+        31.26
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(14%,-12%) rotate(110deg) scale(.64)"
+        ],
+        [
+          120,
+          0,
+          "translate(14%,-12%) rotate(110deg) scale(.64)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          365,
+          1,
+          "translate(0%,0%) rotate(0deg) scale(1)",
+          "linear"
+        ],
+        [
+          1030,
+          1,
+          "rotate(-82deg)",
+          "linear"
+        ],
+        [
+          2450,
+          1,
+          "rotate(-148deg)",
+          "linear"
+        ],
+        [
+          2680,
+          1,
+          "rotate(-185deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3010,
+          0,
+          "translate(16%,-13%) rotate(-265deg) scale(.7)"
+        ],
+        [
+          3100,
+          0,
+          "scale(.7)"
+        ]
+      ]
+    },
+    {
+      "file": "03-brass-drive-wheel.png",
+      "role": "back",
+      "motion": "mesh-brass-drive-wheel",
+      "origin": [
+        70.813,
+        44.338
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(14%,-12%) rotate(-110deg) scale(.64)"
+        ],
+        [
+          220,
+          0,
+          "translate(14%,-12%) rotate(-110deg) scale(.64)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          465,
+          1,
+          "translate(0%,0%) rotate(0deg) scale(1)",
+          "linear"
+        ],
+        [
+          1030,
+          1,
+          "rotate(82deg)",
+          "linear"
+        ],
+        [
+          2450,
+          1,
+          "rotate(148deg)",
+          "linear"
+        ],
+        [
+          2680,
+          1,
+          "rotate(185deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3010,
+          0,
+          "translate(16%,-13%) rotate(265deg) scale(.7)"
+        ],
+        [
+          3100,
+          0,
+          "scale(.7)"
+        ]
+      ]
+    },
+    {
+      "file": "04-return-pinion.png",
+      "role": "back",
+      "motion": "mesh-return-pinion",
+      "origin": [
+        68.022,
+        57.257
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(14%,-12%) rotate(110deg) scale(.64)"
+        ],
+        [
+          340,
+          0,
+          "translate(14%,-12%) rotate(110deg) scale(.64)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          585,
+          1,
+          "translate(0%,0%) rotate(0deg) scale(1)",
+          "linear"
+        ],
+        [
+          1030,
+          1,
+          "rotate(-82deg)",
+          "linear"
+        ],
+        [
+          2450,
+          1,
+          "rotate(-148deg)",
+          "linear"
+        ],
+        [
+          2680,
+          1,
+          "rotate(-185deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3010,
+          0,
+          "translate(16%,-13%) rotate(-265deg) scale(.7)"
+        ],
+        [
+          3100,
+          0,
+          "scale(.7)"
+        ]
+      ]
+    },
+    {
+      "file": "05-sweeping-hand.png",
+      "role": "back",
+      "motion": "wind-the-hand",
+      "origin": [
+        50.0,
+        50.558
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "rotate(-65deg) scale(.5)"
+        ],
+        [
+          320,
+          0,
+          "rotate(-65deg) scale(.5)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          590,
+          1,
+          "rotate(16deg) scale(1)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          840,
+          1,
+          "rotate(0deg)",
+          "linear"
+        ],
+        [
+          2300,
+          1,
+          "rotate(31deg)",
+          "linear"
+        ],
+        [
+          2530,
+          1,
+          "rotate(52deg)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2900,
+          0,
+          "rotate(125deg) scale(.5)"
+        ],
+        [
+          3100,
+          0,
+          "rotate(125deg) scale(.5)"
+        ]
+      ]
+    },
+    {
+      "file": "06-machined-enamel-plate.png",
+      "role": "front",
+      "motion": "nameplate-clockwork",
+      "origin": [
+        50,
+        73
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(18%) scaleX(.7)"
+        ],
+        [
+          510,
+          0,
+          "translateY(18%) scaleX(.7)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          795,
+          1,
+          "translateY(-1%) scaleX(1.03)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          910,
+          1,
+          "none"
+        ],
+        [
+          2510,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2900,
+          0,
+          "translateY(15%) scaleX(.76)"
+        ],
+        [
+          3100,
+          0,
+          "translateY(15%) scaleX(.76)"
+        ]
+      ]
+    },
+    {
+      "file": "07-brass-tab.png",
+      "role": "front",
+      "motion": "turn-tag-clockwork",
+      "origin": [
+        50,
+        80
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(10%) scale(.55)"
+        ],
+        [
+          670,
+          0,
+          "translateY(10%) scale(.55)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          885,
+          1,
+          "translateY(-.75%) scale(1.06)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          1000,
+          1,
+          "none"
+        ],
+        [
+          2410,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2770,
+          0,
+          "translateY(10%) scale(.65)"
+        ],
+        [
+          3100,
+          0,
+          "translateY(10%) scale(.65)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    20,
+    20,
+    54,
+    52
+  ],
+  "name": {
+    "x": 50,
+    "y": 72.4,
+    "width": 50,
+    "height": 6.0,
+    "rotate": 0,
+    "color": "#fff0c6",
+    "font": "Georgia, \"Times New Roman\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.025,
+    "motionLayer": "06-machined-enamel-plate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 79.85,
+    "width": 18.3,
+    "height": 2.45,
+    "rotate": 0,
+    "color": "#f8db9b",
+    "font": "Arial, sans-serif",
+    "weight": 750,
+    "style": "normal",
+    "tracking": 0.105,
+    "motionLayer": "07-brass-tab.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translate(2%,6%) scale(.94)"
+    ],
+    [
+      300,
+      0,
+      "translate(2%,6%) scale(.94)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      550,
+      1,
+      "translateY(-.5%)",
+      "ease-out"
+    ],
+    [
+      730,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translate(3%,6%) scale(.94)"
+    ],
+    [
+      3100,
+      0,
+      "translate(3%,6%) scale(.94)"
+    ]
+  ]
+}

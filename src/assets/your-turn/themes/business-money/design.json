@@ -1,0 +1,544 @@
+{
+  "title": "Business / Money",
+  "id": "business-money",
+  "description": "Banknotes fan around a gilded seal as loose coins bounce onto the stack.",
+  "layers": [
+    {
+      "file": "01-blue-back-note.png",
+      "role": "back",
+      "motion": "fan-blue-back-note",
+      "origin": [
+        49.681,
+        67.544
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-26%,12%) rotate(-36deg) scale(.79)"
+        ],
+        [
+          10,
+          0,
+          "translate(-26%,12%) rotate(-36deg) scale(.79)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          340,
+          1,
+          "rotate(3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          455,
+          1,
+          "none"
+        ],
+        [
+          2720,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3080,
+          0,
+          "translate(-34%,-17%) rotate(-39deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(-34%,-17%) rotate(-39deg)"
+        ]
+      ]
+    },
+    {
+      "file": "02-rose-fan-note.png",
+      "role": "back",
+      "motion": "fan-rose-fan-note",
+      "origin": [
+        49.681,
+        67.544
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(25%,-13%) rotate(34deg) scale(.79)"
+        ],
+        [
+          135,
+          0,
+          "translate(25%,-13%) rotate(34deg) scale(.79)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          465,
+          1,
+          "rotate(-3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          580,
+          1,
+          "none"
+        ],
+        [
+          2625,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          3030,
+          0,
+          "translate(33%,-23%) rotate(31deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(33%,-23%) rotate(31deg)"
+        ]
+      ]
+    },
+    {
+      "file": "03-engraved-green-note.png",
+      "role": "back",
+      "motion": "fan-engraved-green-note",
+      "origin": [
+        49.681,
+        67.544
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-26%,12%) rotate(-19deg) scale(.79)"
+        ],
+        [
+          270,
+          0,
+          "translate(-26%,12%) rotate(-19deg) scale(.79)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          600,
+          1,
+          "rotate(3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          715,
+          1,
+          "none"
+        ],
+        [
+          2530,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2980,
+          0,
+          "translate(9%,36%) rotate(19deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(9%,36%) rotate(19deg)"
+        ]
+      ]
+    },
+    {
+      "file": "04-scales-medallion.png",
+      "role": "back",
+      "motion": "scales-impression",
+      "origin": [
+        18.501,
+        31.898
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(-12%,-9%) rotate(-38deg) scale(1.42)"
+        ],
+        [
+          375,
+          0,
+          "translate(-12%,-9%) rotate(-38deg) scale(1.42)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          665,
+          1,
+          "rotate(2deg) scale(.94)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          780,
+          1,
+          "none"
+        ],
+        [
+          2560,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2900,
+          0,
+          "translate(-14%,-12%) rotate(-29deg) scale(.76)"
+        ],
+        [
+          3100,
+          0,
+          "translate(-14%,-12%) rotate(-29deg) scale(.76)"
+        ]
+      ]
+    },
+    {
+      "file": "05-rolled-gold.png",
+      "role": "back",
+      "motion": "roll-in-gold",
+      "origin": [
+        78.389,
+        59.49
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(29%,-7%) rotate(51deg)"
+        ],
+        [
+          390,
+          0,
+          "translate(29%,-7%) rotate(51deg)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          745,
+          1,
+          "translateX(-1.1%) rotate(-3deg)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          860,
+          1,
+          "none"
+        ],
+        [
+          2530,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2910,
+          0,
+          "translate(26%,6%) rotate(26deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(26%,6%) rotate(26deg)"
+        ]
+      ]
+    },
+    {
+      "file": "06-first-gold-piece.png",
+      "role": "back",
+      "motion": "drop-first-gold-piece",
+      "origin": [
+        74.482,
+        65.231
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(6%,-43%) rotate(-60deg) scaleX(.60)"
+        ],
+        [
+          465,
+          0,
+          "translate(6%,-43%) rotate(-60deg) scaleX(.60)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          575,
+          1,
+          "translate(3%,-21%) rotate(-28deg) scaleX(.85)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          715,
+          1,
+          "translateY(.7%) rotate(5deg) scaleY(.88)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          777,
+          1,
+          "translateY(-3%) rotate(-3deg) scaleY(1)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          870,
+          1,
+          "none"
+        ],
+        [
+          2430,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2810,
+          0,
+          "translate(10%,33%) rotate(42deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(10%,33%) rotate(42deg)"
+        ]
+      ]
+    },
+    {
+      "file": "07-second-gold-piece.png",
+      "role": "back",
+      "motion": "drop-second-gold-piece",
+      "origin": [
+        81.18,
+        64.195
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translate(6%,-43%) rotate(-60deg) scaleX(.60)"
+        ],
+        [
+          590,
+          0,
+          "translate(6%,-43%) rotate(-60deg) scaleX(.60)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          700,
+          1,
+          "translate(3%,-21%) rotate(-28deg) scaleX(.85)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          840,
+          1,
+          "translateY(.7%) rotate(5deg) scaleY(.88)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          902,
+          1,
+          "translateY(-3%) rotate(-3deg) scaleY(1)",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          995,
+          1,
+          "none"
+        ],
+        [
+          2510,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2880,
+          0,
+          "translate(10%,33%) rotate(42deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(10%,33%) rotate(42deg)"
+        ]
+      ]
+    },
+    {
+      "file": "08-engraved-voucher.png",
+      "role": "front",
+      "motion": "nameplate-business-money",
+      "origin": [
+        50,
+        73
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateX(-32%) scaleX(.83)"
+        ],
+        [
+          520,
+          0,
+          "translateX(-32%) scaleX(.83)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          800,
+          1,
+          "translateX(1.1%) scaleX(1.02)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          915,
+          1,
+          "none"
+        ],
+        [
+          2510,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2870,
+          0,
+          "translate(-21%,8%) rotate(-3deg)"
+        ],
+        [
+          3100,
+          0,
+          "translate(-21%,8%) rotate(-3deg)"
+        ]
+      ]
+    },
+    {
+      "file": "09-treasury-seal.png",
+      "role": "front",
+      "motion": "turn-tag-business-money",
+      "origin": [
+        50,
+        80
+      ],
+      "cues": [
+        [
+          0,
+          0,
+          "translateY(10%) scale(1.5)"
+        ],
+        [
+          740,
+          0,
+          "translateY(10%) scale(1.5)",
+          "cubic-bezier(.18,.95,.22,1.18)"
+        ],
+        [
+          930,
+          1,
+          "scale(.93)",
+          "cubic-bezier(.18,.74,.23,1)"
+        ],
+        [
+          1045,
+          1,
+          "none"
+        ],
+        [
+          2420,
+          1,
+          "none",
+          "cubic-bezier(.55,.02,.83,.45)"
+        ],
+        [
+          2690,
+          0,
+          "translateY(14%) rotate(4deg)"
+        ],
+        [
+          3100,
+          0,
+          "translateY(14%) rotate(4deg)"
+        ]
+      ]
+    }
+  ],
+  "portrait": [
+    22,
+    21,
+    53,
+    50.8
+  ],
+  "name": {
+    "x": 50,
+    "y": 72.15,
+    "width": 47,
+    "height": 6.12,
+    "rotate": 0,
+    "color": "#183e2c",
+    "font": "Georgia, \"Times New Roman\", serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.013,
+    "motionLayer": "08-engraved-voucher.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 79.15,
+    "width": 17.6,
+    "height": 2.65,
+    "rotate": 0,
+    "color": "#f6e7b9",
+    "font": "Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.095,
+    "motionLayer": "09-treasury-seal.png"
+  },
+  "portraitCues": [
+    [
+      0,
+      0,
+      "translateY(12%) scale(.955)"
+    ],
+    [
+      230,
+      0,
+      "translateY(12%) scale(.955)",
+      "cubic-bezier(.16,.82,.28,1)"
+    ],
+    [
+      480,
+      1,
+      "translateY(-.6%)",
+      "ease-out"
+    ],
+    [
+      660,
+      1,
+      "none"
+    ],
+    [
+      2490,
+      1,
+      "none",
+      "ease-in"
+    ],
+    [
+      2860,
+      0,
+      "translateY(10%)"
+    ],
+    [
+      3100,
+      0,
+      "translateY(10%)"
+    ]
+  ]
+}
