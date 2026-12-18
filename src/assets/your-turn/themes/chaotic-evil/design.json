@@ -1,0 +1,188 @@
+{
+  "id": "chaotic-evil",
+  "title": "Chaotic Evil — The Maw",
+  "description": "A single eye opens in the dark. Two rows of teeth snap apart as claw marks tear through the rim of the vortex.",
+  "layers": [
+    {
+      "file": "01-red-void.png",
+      "role": "back",
+      "motion": "red-void",
+      "origin": [50, 43],
+      "bounds": [16, 8.306, 68, 69.388],
+      "cues": [
+        [0, 0, "rotate(-144deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(31deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(89.28deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-left-rift.png",
+      "role": "back",
+      "motion": "left-rift",
+      "origin": [22, 44],
+      "bounds": [10.5, 18.179, 23, 51.642],
+      "angle": -14,
+      "cues": [
+        [0, 0, "translate(28%,0%) rotate(-13deg)"],
+        [114, 0, "translate(28%,0%) rotate(-13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [509, 1, "rotate(6deg)", "ease-out"],
+        [654, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(24%,3%)"]
+      ]
+    },
+    {
+      "file": "03-right-rift.png",
+      "role": "back",
+      "motion": "right-rift",
+      "origin": [78, 44],
+      "bounds": [66.5, 17.192, 23, 53.617],
+      "angle": 14,
+      "cues": [
+        [0, 0, "translate(-28%,0%) rotate(13deg)"],
+        [114, 0, "translate(-28%,0%) rotate(13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [509, 1, "rotate(-6deg)", "ease-out"],
+        [654, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-24%,3%)"]
+      ]
+    },
+    {
+      "file": "04-upper-fangs.png",
+      "role": "back",
+      "motion": "upper-fangs",
+      "origin": [50, 29],
+      "bounds": [18.5, 5.695, 63, 46.61],
+      "cues": [
+        [0, 0, "translate(0%,-22%)"],
+        [141, 1, "translate(0%,-6%)"],
+        [243, 1, "translate(0%,11%)"],
+        [335, 1, "translate(0%,10%)", "cubic-bezier(.14,.76,.25,1)"],
+        [622, 1, "translate(0%,-3%) rotate(-6deg)"],
+        [825, 1, "rotate(2deg)"],
+        [1070, 1, "none"],
+        [2170, 1, "translate(0%,-1%)"],
+        [2420, 1, "translate(0%,-2%)", "ease-in"],
+        [2660, 1, "translate(0%,12%)"],
+        [2770, 1, "translate(0%,9%)"],
+        [3040, 0, "translate(0%,-38%)"]
+      ]
+    },
+    {
+      "file": "05-lower-fangs.png",
+      "role": "back",
+      "motion": "lower-fangs",
+      "origin": [50, 55],
+      "bounds": [18.5, 35.663, 63, 38.675],
+      "cues": [
+        [0, 0, "translate(0%,22%)"],
+        [141, 1, "translate(0%,6%)"],
+        [243, 1, "translate(0%,-11%)"],
+        [335, 1, "translate(0%,-10%)", "cubic-bezier(.14,.76,.25,1)"],
+        [622, 1, "translate(0%,3%) rotate(6deg)"],
+        [825, 1, "rotate(-2deg)"],
+        [1070, 1, "none"],
+        [2170, 1, "translate(0%,1%)"],
+        [2420, 1, "translate(0%,2%)", "ease-in"],
+        [2660, 1, "translate(0%,-12%)"],
+        [2770, 1, "translate(0%,-9%)"],
+        [3040, 0, "translate(0%,38%)"]
+      ]
+    },
+    {
+      "file": "06-watching-eye.png",
+      "role": "back",
+      "motion": "watching-eye",
+      "origin": [50, 17],
+      "bounds": [33.5, 6.748, 33, 20.504],
+      "cues": [
+        [0, 0, "none", "linear", "inset(17% 0% 83% 0%)"],
+        [283, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(17% 0% 83% 0%)"],
+        [644, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [789, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2780, 0, "none", "linear", "inset(17% 0% 83% 0%)"]
+      ]
+    },
+    {
+      "file": "07-claw-marks.png",
+      "role": "front",
+      "motion": "claw-marks",
+      "origin": [77, 48],
+      "bounds": [62, 32.455, 30, 31.091],
+      "cues": [
+        [0, 0, "translate(6%,-9%)", "linear", "inset(0% 0% 72% 0%)"],
+        [662, 0, "translate(6%,-9%)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 72% 0%)"],
+        [854, 1, "translate(-0.5%,0.5%)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [999, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2280, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2670, 0, "translate(-4%,4%)", "linear", "inset(0% 0% 72% 0%)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [21.5, 64.9, 57, 25.2],
+      "cues": [
+        [0, 0, "translate(0%,18%) rotate(11deg)"],
+        [538, 0, "translate(0%,18%) rotate(11deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [848, 1, "translate(0%,-0.6839999999999999%) rotate(-0.7150000000000001deg)", "ease-out"],
+        [993, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,15.12%) rotate(-7.04deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88.7],
+      "bounds": [37.5, 83.348, 25, 10.705],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-44deg)"],
+        [716, 0, "scale(0.23) rotate(-44deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1026, 1, "scale(1.08) rotate(2.2deg)", "ease-out"],
+        [1171, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(28.6deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 37,
+    "height": 5.9,
+    "color": "#ffdec1",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88.7,
+    "width": 15.6,
+    "height": 2.38,
+    "color": "#601509",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,8%) rotate(-6deg) scale(0.45)"],
+    [444, 0, "translate(0%,8%) rotate(-6deg) scale(0.45)", "cubic-bezier(.14,.76,.25,1)"],
+    [725, 1, "scale(1.09)", "ease-out"],
+    [870, 1, "none"],
+    [2320, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2710, 0, "scale(0.16)"]
+  ]
+}

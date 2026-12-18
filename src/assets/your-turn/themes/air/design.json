@@ -1,0 +1,187 @@
+{
+  "id": "air",
+  "title": "Air — Jetstream",
+  "description": "The pennant catches a gust. Brass chimes swing as the clouds part and a swallow banks into open sky.",
+  "layers": [
+    {
+      "file": "01-open-sky.png",
+      "role": "back",
+      "motion": "open-sky",
+      "origin": [50, 41],
+      "bounds": [17.5, 8.92, 65, 64.16],
+      "cues": [
+        [0, 0, "translate(-25%,6%) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [310, 1, "translate(0.95%,-0.22799999999999998%) rotate(0.52deg)", "ease-out"],
+        [455, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-21%,5.04%) rotate(5.12deg)"]
+      ]
+    },
+    {
+      "file": "02-west-wind.png",
+      "role": "back",
+      "motion": "west-wind",
+      "origin": [32, 43],
+      "bounds": [3.5, 20.982, 47, 48.036],
+      "cues": [
+        [0, 0, "translate(-23%,-11%) rotate(107deg) scale(0.53)"],
+        [66, 0, "translate(-23%,-11%) rotate(107deg) scale(0.53)", "cubic-bezier(.14,.76,.25,1)"],
+        [514, 1, "rotate(-9deg)", "ease-out"],
+        [659, 1, "none"],
+        [1410, 1, "rotate(13deg)"],
+        [1965, 1, "rotate(20deg)"],
+        [2220, 1, "rotate(10deg)"],
+        [2508, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2898, 0, "translate(14%,8%) rotate(-102deg) scale(0.45)"]
+      ]
+    },
+    {
+      "file": "03-east-wind.png",
+      "role": "back",
+      "motion": "east-wind",
+      "origin": [68, 43],
+      "bounds": [49.5, 13.173, 47, 45.654],
+      "cues": [
+        [0, 0, "translate(23%,11%) rotate(-107deg) scale(0.53)"],
+        [258, 0, "translate(23%,11%) rotate(-107deg) scale(0.53)", "cubic-bezier(.14,.76,.25,1)"],
+        [706, 1, "rotate(9deg)", "ease-out"],
+        [851, 1, "none"],
+        [1410, 1, "rotate(-13deg)"],
+        [1965, 1, "rotate(-20deg)"],
+        [2220, 1, "rotate(-10deg)"],
+        [2332, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2722, 0, "translate(-14%,8%) rotate(102deg) scale(0.45)"]
+      ]
+    },
+    {
+      "file": "04-streamer.png",
+      "role": "back",
+      "motion": "streamer",
+      "origin": [35, 20],
+      "bounds": [33.5, 7.716, 53, 26.568],
+      "cues": [
+        [0, 0, "translate(-8%,5%) rotate(14deg)", "linear", "inset(0% 68% 0% 0%)"],
+        [194, 0, "translate(-8%,5%) rotate(14deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 68% 0% 0%)"],
+        [629, 1, "rotate(-8deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [774, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1260, 1, "rotate(-7deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [1710, 1, "rotate(6deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [1980, 1, "rotate(-5deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [2360, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2750, 0, "translate(19%,-4%)", "linear", "inset(0% 68% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "05-wind-chimes.png",
+      "role": "front",
+      "motion": "wind-chimes",
+      "origin": [22, 25],
+      "bounds": [11, 23.962, 22, 38.077],
+      "cues": [
+        [0, 0, "rotate(38deg)"],
+        [263, 0, "rotate(38deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [575, 1, "rotate(-12.920000000000002deg)", "ease-out"],
+        [720, 1, "none"],
+        [973, 1, "rotate(5.7deg)", "ease-in-out"],
+        [1273, 1, "rotate(-3.2300000000000004deg)"],
+        [1633, 1, "rotate(0.9500000000000001deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(-38deg)"]
+      ]
+    },
+    {
+      "file": "06-feather.png",
+      "role": "front",
+      "motion": "feather",
+      "origin": [77, 56],
+      "bounds": [67, 45.71, 20, 20.58],
+      "cues": [
+        [0, 0, "rotate(-40deg)"],
+        [518, 0, "translate(-6%,-37%) rotate(-35deg)"],
+        [986, 1, "translate(2%,-18%) rotate(16deg)"],
+        [1380, 1, "translate(-8%,-8%) rotate(-38deg)"],
+        [2000, 1, "none"],
+        [2310, 1, "translate(-3%,2%)"],
+        [2770, 0, "translate(23%,-14%) rotate(-86deg)"]
+      ]
+    },
+    {
+      "file": "07-swallow.png",
+      "role": "back",
+      "motion": "swallow",
+      "origin": [68, 18],
+      "bounds": [57, 7.056, 22, 21.887],
+      "cues": [
+        [0, 0, "scale(0.3)"],
+        [271, 0, "translate(-63%,32%) rotate(38deg)"],
+        [598, 1, "translate(-38%,-2%) rotate(34deg)"],
+        [986, 1, "translate(-14%,-4%) rotate(13deg)"],
+        [1372, 1, "none"],
+        [2076, 1, "translate(9%,6%) rotate(31deg)"],
+        [2586, 0, "translate(35%,-26%)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.838, 63, 21.323],
+      "cues": [
+        [0, 0, "translate(-22%,0%) rotate(-3deg)"],
+        [472, 0, "translate(-22%,0%) rotate(-3deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [782, 1, "translate(0.836%,0%) rotate(0.195deg)", "ease-out"],
+        [927, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-18.48%,0%) rotate(1.92deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.8],
+      "bounds": [36, 83.514, 28, 8.571],
+      "cues": [
+        [0, 0, "translate(17%,-1%) rotate(5deg)"],
+        [688, 0, "translate(17%,-1%) rotate(5deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [998, 1, "translate(-0.646%,0.038%) rotate(-0.325deg)", "ease-out"],
+        [1143, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(14.28%,-0.84%) rotate(-3.2deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 41,
+    "height": 6.1,
+    "color": "#f1fffc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.086,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.8,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#125361",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-16%,2%) rotate(-5deg)"],
+    [380, 0, "translate(-16%,2%) rotate(-5deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [690, 1, "translate(0.608%,-0.076%) rotate(0.325deg)", "ease-out"],
+    [835, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(-13.44%,1.68%) rotate(3.2deg)"]
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "neutral-good",
+  "title": "Neutral Good — A Light Left On",
+  "description": "A lantern sways in the evening air. Fireflies carry its light across a sleeping village to a second lantern.",
+  "layers": [
+    {
+      "file": "01-village.png",
+      "role": "back",
+      "motion": "village",
+      "origin": [50, 42],
+      "bounds": [17.5, 9.589, 65, 64.821],
+      "cues": [
+        [0, 0, "translate(0%,7%) scale(0.61)", "cubic-bezier(.14,.76,.25,1)"],
+        [587, 1, "scale(1.026)", "ease-out"],
+        [732, 1, "none"],
+        [2670, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3060, 0, "translate(0%,12%)"]
+      ]
+    },
+    {
+      "file": "02-lamp-post.png",
+      "role": "back",
+      "motion": "lamp-post",
+      "origin": [21, 44],
+      "bounds": [1.5, 15.405, 39, 57.19],
+      "cues": [
+        [0, 0, "translate(-11%,7%) rotate(-8deg)"],
+        [15, 0, "translate(-11%,7%) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [325, 1, "translate(0.418%,-0.266%) rotate(0.52deg)", "ease-out"],
+        [470, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-9.24%,5.88%) rotate(5.12deg)"]
+      ]
+    },
+    {
+      "file": "03-far-post.png",
+      "role": "back",
+      "motion": "far-post",
+      "origin": [79, 44],
+      "bounds": [59.5, 15.405, 39, 57.19],
+      "cues": [
+        [0, 0, "translate(11%,7%) rotate(8deg)"],
+        [135, 0, "translate(11%,7%) rotate(8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [445, 1, "translate(-0.418%,-0.266%) rotate(-0.52deg)", "ease-out"],
+        [590, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(9.24%,5.88%) rotate(-5.12deg)"]
+      ]
+    },
+    {
+      "file": "04-lamplight.png",
+      "role": "front",
+      "motion": "lamplight",
+      "origin": [25.7, 33],
+      "bounds": [17.7, 34.285, 16, 25.43],
+      "cues": [
+        [0, 0, "rotate(27deg)"],
+        [235, 0, "rotate(27deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [547, 1, "rotate(-9.180000000000001deg)", "ease-out"],
+        [692, 1, "none"],
+        [945, 1, "rotate(4.05deg)", "ease-in-out"],
+        [1245, 1, "rotate(-2.2950000000000004deg)"],
+        [1605, 1, "rotate(0.675deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(-27deg)"]
+      ]
+    },
+    {
+      "file": "05-second-light.png",
+      "role": "front",
+      "motion": "second-light",
+      "origin": [74.3, 33],
+      "bounds": [69.8, 32.343, 9, 31.314],
+      "cues": [
+        [0, 0, "rotate(-22deg)"],
+        [943, 0, "rotate(-22deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1255, 1, "rotate(7.48deg)", "ease-out"],
+        [1400, 1, "none"],
+        [1653, 1, "rotate(-3.3deg)", "ease-in-out"],
+        [1953, 1, "rotate(1.87deg)"],
+        [2313, 1, "rotate(-0.55deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(22deg)"]
+      ]
+    },
+    {
+      "file": "06-fireflies.png",
+      "role": "back",
+      "motion": "fireflies",
+      "origin": [28, 41],
+      "bounds": [15.5, 27.584, 25, 26.833],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [496, 0, "scale(0.12)"],
+        [736, 1, "translate(3%,-7%) scale(0.73)"],
+        [912, 1, "translate(21%,-21%) rotate(31deg)"],
+        [1156, 1, "translate(43%,-2%) rotate(75deg)"],
+        [1583, 0.57, "translate(51%,-7%) rotate(106deg)"],
+        [1920, 0.92, "translate(47%,-14%) rotate(134deg)"],
+        [2430, 0, "translate(35%,-27%) scale(0.71)"]
+      ]
+    },
+    {
+      "file": "07-warm-glow.png",
+      "role": "back",
+      "motion": "warm-glow",
+      "origin": [25, 46],
+      "bounds": [8, 27.754, 34, 36.493],
+      "cues": [
+        [0, 0, "translate(6%,7%) rotate(-40deg) scale(0.4)"],
+        [423, 0, "translate(6%,7%) rotate(-40deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [763, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [908, 1, "none"],
+        [1403, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [1953, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-3.3000000000000003%,7%) rotate(40deg)"]
+      ]
+    },
+    {
+      "file": "08-heart.png",
+      "role": "front",
+      "motion": "heart",
+      "origin": [50, 67],
+      "bounds": [44, 61.061, 12, 11.878],
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [793, 0, "scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [1033, 1, "scale(1.13)", "ease-out"],
+        [1178, 1, "none"],
+        [1200, 1, "scale(1.1)", "ease-in-out"],
+        [1390, 1, "none", "ease-in-out"],
+        [1825, 1, "scale(1.1)", "ease-in-out"],
+        [2015, 1, "none", "ease-in-out"],
+        [2600, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2990, 0, "scale(0.45)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [17.5, 68.226, 65, 18.549],
+      "cues": [
+        [0, 0, "translate(0%,9%) scale(0.7)"],
+        [470, 0, "translate(0%,9%) scale(0.7)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "translate(0%,-0.7%) scale(1.03)", "ease-out"],
+        [925, 1, "none"],
+        [2480, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,12%) scale(0.73)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.3],
+      "bounds": [36, 82.014, 28, 10.573],
+      "cues": [
+        [0, 0, "translate(0%,-8%) rotate(0deg)"],
+        [814, 0, "translate(0%,-8%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1124, 1, "translate(0%,0.304%) rotate(0deg)", "ease-out"],
+        [1269, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-6.72%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 41,
+    "height": 6.1,
+    "color": "#ffecbf",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.056,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.3,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,5%) scale(0.93)"],
+    [462, 0, "translate(0%,5%) scale(0.93)", "cubic-bezier(.14,.76,.25,1)"],
+    [1044, 1, "scale(1.018)", "ease-out"],
+    [1189, 1, "none"],
+    [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2840, 0, "translate(0%,9%)"]
+  ]
+}

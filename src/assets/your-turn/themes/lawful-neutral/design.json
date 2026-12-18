@@ -1,0 +1,186 @@
+{
+  "id": "lawful-neutral",
+  "title": "Lawful Neutral — Exact Measure",
+  "description": "A brass balance dips first one way and then the other. A plumb weight comes to rest as the pans level out.",
+  "layers": [
+    {
+      "file": "01-sundial.png",
+      "role": "back",
+      "motion": "sundial",
+      "origin": [50, 43],
+      "bounds": [17.5, 11.008, 65, 63.984],
+      "cues": [
+        [0, 0, "rotate(-31deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(4deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(19.22deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-west-column.png",
+      "role": "back",
+      "motion": "west-column",
+      "origin": [17, 44],
+      "bounds": [6.5, 16.24, 21, 55.521],
+      "cues": [
+        [0, 0, "translate(-11%,-24%) rotate(0deg)"],
+        [77, 0, "translate(-11%,-24%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [387, 1, "translate(0.418%,0.9119999999999999%) rotate(0deg)", "ease-out"],
+        [532, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-9.24%,-20.16%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "03-east-column.png",
+      "role": "back",
+      "motion": "east-column",
+      "origin": [83, 44],
+      "bounds": [72.5, 16.168, 21, 55.664],
+      "cues": [
+        [0, 0, "translate(11%,-24%) rotate(0deg)"],
+        [77, 0, "translate(11%,-24%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [387, 1, "translate(-0.418%,0.9119999999999999%) rotate(0deg)", "ease-out"],
+        [532, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(9.24%,-20.16%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "04-fulcrum.png",
+      "role": "back",
+      "motion": "fulcrum",
+      "origin": [50, 20],
+      "bounds": [14, 11.529, 72, 16.941],
+      "cues": [
+        [0, 0, "translate(0%,-28%)"],
+        [158, 0, "translate(0%,-24%)", "cubic-bezier(.14,.76,.25,1)"],
+        [538, 1, "rotate(-12deg)", "ease-in-out"],
+        [940, 1, "rotate(9deg)", "ease-in-out"],
+        [1370, 1, "rotate(-4deg)", "ease-in-out"],
+        [1640, 1, "rotate(2deg)", "ease-in-out"],
+        [1890, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2790, 0, "translate(0%,-27%)"]
+      ]
+    },
+    {
+      "file": "05-left-pan.png",
+      "role": "front",
+      "motion": "left-pan",
+      "origin": [18, 39],
+      "bounds": [6, 23.766, 24, 30.468],
+      "cues": [
+        [0, 0, "translate(0%,-25%)"],
+        [158, 0, "translate(0%,-24%)", "cubic-bezier(.14,.76,.25,1)"],
+        [538, 1, "translate(0%,6.7%)", "ease-in-out"],
+        [940, 1, "translate(0%,-5.05%)", "ease-in-out"],
+        [1370, 1, "translate(0%,2.24%)", "ease-in-out"],
+        [1640, 1, "translate(0%,-1.12%)", "ease-in-out"],
+        [1890, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2790, 0, "translate(0%,-27%)"]
+      ]
+    },
+    {
+      "file": "06-right-pan.png",
+      "role": "front",
+      "motion": "right-pan",
+      "origin": [82, 39],
+      "bounds": [70, 23.834, 24, 30.332],
+      "cues": [
+        [0, 0, "translate(0%,-25%)"],
+        [158, 0, "translate(0%,-24%)", "cubic-bezier(.14,.76,.25,1)"],
+        [538, 1, "translate(0%,-6.7%)", "ease-in-out"],
+        [940, 1, "translate(0%,5.05%)", "ease-in-out"],
+        [1370, 1, "translate(0%,-2.24%)", "ease-in-out"],
+        [1640, 1, "translate(0%,1.12%)", "ease-in-out"],
+        [1890, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2790, 0, "translate(0%,-27%)"]
+      ]
+    },
+    {
+      "file": "07-plumb.png",
+      "role": "back",
+      "motion": "plumb",
+      "origin": [50, 21],
+      "bounds": [44, 20.472, 12, 37.056],
+      "cues": [
+        [0, 0, "translate(0%,-24%)"],
+        [158, 0, "translate(0%,-24%)", "cubic-bezier(.14,.76,.25,1)"],
+        [538, 1, "rotate(19deg)", "ease-in-out"],
+        [940, 1, "rotate(-16deg)", "ease-in-out"],
+        [1370, 1, "rotate(7deg)", "ease-in-out"],
+        [1640, 1, "rotate(-3deg)", "ease-in-out"],
+        [1890, 1, "none"],
+        [2380, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2790, 0, "translate(0%,-27%)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.417, 63, 20.166],
+      "cues": [
+        [0, 0, "translate(0%,-8%) rotate(0deg)"],
+        [611, 0, "translate(0%,-8%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [921, 1, "translate(0%,0.304%) rotate(0deg)", "ease-out"],
+        [1066, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-6.72%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88],
+      "bounds": [36, 83.796, 28, 8.408],
+      "cues": [
+        [0, 0, "translate(0%,-5%) rotate(0deg)"],
+        [814, 0, "translate(0%,-5%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1124, 1, "translate(0%,0.19%) rotate(0deg)", "ease-out"],
+        [1269, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-4.2%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 39,
+    "height": 6.1,
+    "color": "#fff6e0",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.09,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#343039",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,15%)"],
+    [460, 0, "translate(0%,15%)", "cubic-bezier(.14,.76,.25,1)"],
+    [921, 1, "translate(0%,-1%)", "ease-out"],
+    [1066, 1, "none"],
+    [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2840, 0, "translate(0%,13%)"]
+  ]
+}

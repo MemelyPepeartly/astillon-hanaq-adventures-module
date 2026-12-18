@@ -1,0 +1,199 @@
+{
+  "id": "metal",
+  "title": "Metal — Lodestone",
+  "description": "A floating magnet pulls loose shards into two fans of polished blades. A glint runs along the steel as the fans lock together.",
+  "layers": [
+    {
+      "file": "01-magnetic-core.png",
+      "role": "back",
+      "motion": "magnetic-core",
+      "origin": [50, 42],
+      "bounds": [18, 9.596, 64, 64.808],
+      "cues": [
+        [0, 0, "rotate(-102deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(25deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(63.24deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-first-shards.png",
+      "role": "back",
+      "motion": "first-shards",
+      "origin": [26, 43],
+      "bounds": [8, 28.132, 36, 29.735],
+      "angle": -62,
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [110, 0, "translate(-18%,6%) rotate(-85deg) scale(0.37)"],
+        [433, 1, "rotate(12deg)"],
+        [589, 1, "translate(9%,5%) rotate(44deg)"],
+        [825, 0, "translate(21%,13%) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "03-west-blades.png",
+      "role": "back",
+      "motion": "west-blades",
+      "origin": [50, 43],
+      "bounds": [4.5, 11.637, 47, 60.727],
+      "cues": [
+        [0, 0, "rotate(125deg)"],
+        [357, 0, "rotate(125deg) scale(0.46)", "cubic-bezier(.14,.76,.25,1)"],
+        [773, 1, "rotate(-13deg)"],
+        [865, 1, "rotate(7deg)"],
+        [981, 1, "none"],
+        [2271, 1, "none"],
+        [2445, 1, "rotate(9deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "rotate(-120deg) scale(0.24)"]
+      ]
+    },
+    {
+      "file": "04-second-shards.png",
+      "role": "back",
+      "motion": "second-shards",
+      "origin": [74, 43],
+      "bounds": [56, 28.132, 36, 29.735],
+      "angle": 62,
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [110, 0, "translate(18%,6%) rotate(85deg) scale(0.37)"],
+        [433, 1, "rotate(-12deg)"],
+        [589, 1, "translate(-9%,5%) rotate(-44deg)"],
+        [825, 0, "translate(-21%,13%) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "05-east-blades.png",
+      "role": "back",
+      "motion": "east-blades",
+      "origin": [50, 43],
+      "bounds": [48.5, 11.807, 47, 60.386],
+      "cues": [
+        [0, 0, "rotate(-125deg)"],
+        [357, 0, "rotate(-125deg) scale(0.46)", "cubic-bezier(.14,.76,.25,1)"],
+        [773, 1, "rotate(13deg)"],
+        [865, 1, "rotate(-7deg)"],
+        [981, 1, "none"],
+        [2271, 1, "none"],
+        [2445, 1, "rotate(-9deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "rotate(120deg) scale(0.24)"]
+      ]
+    },
+    {
+      "file": "06-bismuth.png",
+      "role": "front",
+      "motion": "bismuth",
+      "origin": [77, 59],
+      "bounds": [66.5, 47.946, 21, 22.108],
+      "cues": [
+        [0, 0, "translate(11%,-3%) rotate(55deg) scale(0.4)"],
+        [539, 0, "translate(11%,-3%) rotate(55deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [879, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [1024, 1, "none"],
+        [1519, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [2069, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-6.050000000000001%,-3%) rotate(-55deg)"]
+      ]
+    },
+    {
+      "file": "07-magnet.png",
+      "role": "front",
+      "motion": "magnet",
+      "origin": [22, 56],
+      "bounds": [11, 45.555, 22, 20.891],
+      "angle": 22,
+      "cues": [
+        [0, 0, "translate(-7%,-23%) rotate(-77deg)"],
+        [103, 0, "translate(-7%,-23%) rotate(-77deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [454, 1, "rotate(12deg)", "ease-out"],
+        [599, 1, "none"],
+        [916, 1, "rotate(28deg)"],
+        [1255, 1, "rotate(-7deg)"],
+        [1700, 1, "none"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(-12%,21%)"]
+      ]
+    },
+    {
+      "file": "08-metal-glint.png",
+      "role": "back",
+      "motion": "metal-glint",
+      "origin": [50, 14],
+      "bounds": [38, 2.038, 24, 23.925],
+      "cues": [
+        [0, 0, "scale(0.05)"],
+        [816, 0, "translate(-29%,20%)"],
+        [975, 1, "translate(-22%,2%)"],
+        [1150, 0.86, "rotate(80deg)"],
+        [1309, 1, "translate(22%,4%) rotate(148deg)"],
+        [1518, 0, "translate(35%,31%)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [17, 68.523, 66, 17.953],
+      "cues": [
+        [0, 0, "translate(0%,13%) rotate(0deg)"],
+        [633, 0, "translate(0%,13%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [943, 1, "translate(0%,-0.494%) rotate(0deg)", "ease-out"],
+        [1088, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,10.92%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 86.8],
+      "bounds": [36, 82.582, 28, 8.435],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg)"],
+        [786, 0, "translate(0%,-6%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1096, 1, "translate(0%,0.22799999999999998%) rotate(0deg)", "ease-out"],
+        [1241, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-5.04%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 44,
+    "height": 6.2,
+    "color": "#eaf8ff",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.081,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 86.8,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#3b251c",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.23) rotate(-12deg)"],
+    [554, 0, "scale(0.23) rotate(-12deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [864, 1, "scale(1.08) rotate(0.6000000000000001deg)", "ease-out"],
+    [1009, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "scale(0.35) rotate(7.800000000000001deg)"]
+  ]
+}

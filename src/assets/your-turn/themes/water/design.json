@@ -1,0 +1,179 @@
+{
+  "id": "water",
+  "title": "Water — The Ninth Wave",
+  "description": "Two curling breakers race past one another. A silver fish leaps through the spray and a pearl rises from the surf.",
+  "layers": [
+    {
+      "file": "01-reef-window.png",
+      "role": "back",
+      "motion": "reef-window",
+      "origin": [50, 41],
+      "bounds": [17, 8, 66, 66],
+      "cues": [
+        [0, 0, "rotate(24deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(-4deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(-14.879999999999999deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-swell.png",
+      "role": "back",
+      "motion": "swell",
+      "origin": [37, 62],
+      "bounds": [2.5, 14.486, 51, 49.028],
+      "cues": [
+        [0, 0, "translate(9%,21%) rotate(-92deg)"],
+        [58, 0, "translate(9%,21%) rotate(-92deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [583, 1, "rotate(11deg)", "ease-out"],
+        [728, 1, "none"],
+        [1390, 1, "rotate(-6deg)"],
+        [1990, 1, "rotate(4deg)"],
+        [2410, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2800, 0, "translate(0%,24%) rotate(-76deg)"]
+      ]
+    },
+    {
+      "file": "03-undertow.png",
+      "role": "back",
+      "motion": "undertow",
+      "origin": [63, 62],
+      "bounds": [46.5, 22.552, 51, 48.897],
+      "cues": [
+        [0, 0, "translate(-9%,21%) rotate(92deg)"],
+        [214, 0, "translate(-9%,21%) rotate(92deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [739, 1, "rotate(-11deg)", "ease-out"],
+        [884, 1, "none"],
+        [1390, 1, "rotate(6deg)"],
+        [1990, 1, "rotate(-4deg)"],
+        [2570, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2960, 0, "translate(0%,24%) rotate(76deg)"]
+      ]
+    },
+    {
+      "file": "04-bubble-trail.png",
+      "role": "back",
+      "motion": "bubble-trail",
+      "origin": [73, 48],
+      "bounds": [56.5, 31.676, 33, 32.647],
+      "cues": [
+        [0, 0, "translate(0%,13%)"],
+        [360, 0, "translate(0%,18%)"],
+        [760, 0.89, "none"],
+        [1400, 0.72, "translate(0%,-9%)"],
+        [2210, 0.31, "translate(-2%,-25%) scale(0.85)"],
+        [2560, 0, "translate(0%,-30%)"]
+      ]
+    },
+    {
+      "file": "05-coral-garden.png",
+      "role": "front",
+      "motion": "coral-garden",
+      "origin": [20, 57],
+      "bounds": [6, 43, 28, 28],
+      "cues": [
+        [0, 0, "translate(0%,16%) rotate(-12deg)"],
+        [388, 0, "translate(0%,16%) rotate(-12deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [698, 1, "translate(0%,-0.608%) rotate(0.78deg)", "ease-out"],
+        [843, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,13.44%) rotate(7.68deg)"]
+      ]
+    },
+    {
+      "file": "06-mother-of-pearl.png",
+      "role": "front",
+      "motion": "mother-of-pearl",
+      "origin": [78, 60],
+      "bounds": [66, 48.355, 24, 23.29],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(17deg)"],
+        [586, 0, "scale(0.23) rotate(17deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [896, 1, "scale(1.08) rotate(-0.8500000000000001deg)", "ease-out"],
+        [1041, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-11.05deg)"]
+      ]
+    },
+    {
+      "file": "07-silver-leap.png",
+      "role": "back",
+      "motion": "silver-leap",
+      "origin": [31, 19],
+      "bounds": [23, 9.473, 16, 19.055],
+      "cues": [
+        [0, 0, "translate(54%,46%)"],
+        [409, 0, "translate(54%,37%) rotate(30deg)", "ease-out"],
+        [670, 1, "translate(40%,1%) rotate(20deg)"],
+        [835, 1, "translate(26%,-6%) rotate(-21deg)"],
+        [971, 1, "translate(8%,-3%) rotate(-53deg)"],
+        [1105, 1, "rotate(-64deg)", "ease-in"],
+        [1355, 0, "translate(-12%,28%) rotate(-122deg)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [17, 67.854, 66, 19.292],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(4deg)"],
+        [560, 0, "translate(0%,11%) rotate(4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [870, 1, "translate(0%,-0.418%) rotate(-0.26deg)", "ease-out"],
+        [1015, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,9.24%) rotate(-2.56deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.3],
+      "bounds": [36, 82.434, 28, 9.733],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-15deg)"],
+        [803, 0, "scale(0.23) rotate(-15deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1113, 1, "scale(1.08) rotate(0.75deg)", "ease-out"],
+        [1258, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(9.75deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 44,
+    "height": 6.1,
+    "color": "#ecffff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.025,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.3,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#154966",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,17%)"],
+    [444, 0, "translate(6%,17%)", "cubic-bezier(.14,.76,.25,1)"],
+    [855, 1, "translate(-1%,-1%)", "ease-out"],
+    [1000, 1, "none"],
+    [2440, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2830, 0, "translate(-6%,13%)"]
+  ]
+}

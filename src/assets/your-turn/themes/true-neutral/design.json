@@ -1,0 +1,178 @@
+{
+  "id": "true-neutral",
+  "title": "True Neutral — Equinox",
+  "description": "Spring and autumn meet at the horizon. The sun and moon take opposite sides of the sky as a single leaf drifts between them.",
+  "layers": [
+    {
+      "file": "01-horizon.png",
+      "role": "back",
+      "motion": "horizon",
+      "origin": [50, 42],
+      "bounds": [17, 8.914, 66, 66.173],
+      "cues": [
+        [0, 0, "scale(0.41)", "cubic-bezier(.14,.76,.25,1)"],
+        [522, 1, "scale(1.028)", "ease-out"],
+        [667, 1, "none"],
+        [2630, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3020, 0, "scale(0.28)"]
+      ]
+    },
+    {
+      "file": "02-spring.png",
+      "role": "back",
+      "motion": "spring",
+      "origin": [50, 43],
+      "bounds": [4, 16.318, 48, 53.364],
+      "cues": [
+        [0, 0, "rotate(-112deg) scale(0.48)"],
+        [149, 0, "rotate(-112deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [777, 1, "rotate(6deg)", "ease-out"],
+        [922, 1, "none"],
+        [1589, 1, "rotate(-3deg)"],
+        [2280, 1, "none"],
+        [2559, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2949, 0, "rotate(98deg) scale(0.24)"]
+      ]
+    },
+    {
+      "file": "03-sun.png",
+      "role": "front",
+      "motion": "sun",
+      "origin": [23, 24],
+      "bounds": [14, 15.023, 18, 17.954],
+      "cues": [
+        [0, 0, "scale(0.14)"],
+        [302, 0, "translate(0%,32%) scale(0.35)", "ease-out"],
+        [1060, 1, "translate(3%,-3%) rotate(-9deg)"],
+        [1820, 1, "none"],
+        [2380, 1, "translate(0%,2%)", "ease-in"],
+        [2840, 0, "translate(0%,33%) scale(0.3)"]
+      ]
+    },
+    {
+      "file": "04-autumn.png",
+      "role": "back",
+      "motion": "autumn",
+      "origin": [50, 43],
+      "bounds": [48, 15.888, 48, 54.225],
+      "cues": [
+        [0, 0, "rotate(112deg) scale(0.48)"],
+        [149, 0, "rotate(112deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [777, 1, "rotate(-6deg)", "ease-out"],
+        [922, 1, "none"],
+        [1589, 1, "rotate(3deg)"],
+        [2280, 1, "none"],
+        [2559, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2949, 0, "rotate(-98deg) scale(0.24)"]
+      ]
+    },
+    {
+      "file": "05-moon.png",
+      "role": "front",
+      "motion": "moon",
+      "origin": [77, 24],
+      "bounds": [68, 14.453, 18, 19.094],
+      "cues": [
+        [0, 0, "scale(0.14)"],
+        [302, 0, "translate(0%,32%) scale(0.35)", "ease-out"],
+        [1060, 1, "translate(-3%,-3%) rotate(9deg)"],
+        [1820, 1, "none"],
+        [2380, 1, "translate(0%,2%)", "ease-in"],
+        [2840, 0, "translate(0%,33%) scale(0.3)"]
+      ]
+    },
+    {
+      "file": "06-autumn-leaf.png",
+      "role": "front",
+      "motion": "autumn-leaf",
+      "origin": [74, 48],
+      "bounds": [68, 41.828, 12, 12.344],
+      "cues": [
+        [0, 0, "scale(0.3)"],
+        [682, 0, "translate(-25%,-37%) rotate(-56deg)"],
+        [1144, 1, "translate(-7%,-22%) rotate(46deg)"],
+        [1620, 1, "rotate(-42deg)"],
+        [2143, 1, "translate(-7%,9%) rotate(55deg)"],
+        [2571, 0, "translate(-22%,21%)"]
+      ]
+    },
+    {
+      "file": "07-double-spiral.png",
+      "role": "front",
+      "motion": "double-spiral",
+      "origin": [50, 63],
+      "bounds": [41.5, 54.543, 17, 16.914],
+      "cues": [
+        [0, 0, "rotate(-177deg) scale(0.42)"],
+        [544, 0, "rotate(-177deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [1039, 1, "rotate(-4deg)", "ease-out"],
+        [1184, 1, "none"],
+        [1580, 1, "rotate(38deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(109.74deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18, 67.755, 64, 19.49],
+      "cues": [
+        [0, 0, "scale(0.54)"],
+        [694, 0, "scale(0.54)", "cubic-bezier(.14,.76,.25,1)"],
+        [1116, 1, "scale(1.025)", "ease-out"],
+        [1261, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2900, 0, "scale(0.37)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88],
+      "bounds": [37.5, 82.721, 25, 10.559],
+      "cues": [
+        [0, 0, "translate(0%,-7%) rotate(0deg)"],
+        [912, 0, "translate(0%,-7%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1222, 1, "translate(0%,0.266%) rotate(0deg)", "ease-out"],
+        [1367, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-5.88%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 41,
+    "height": 6.1,
+    "color": "#fff2c8",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.059,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88,
+    "width": 15.9,
+    "height": 2.38,
+    "color": "#342111",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,7%) scale(0.89)"],
+    [401, 0, "translate(0%,7%) scale(0.89)", "cubic-bezier(.14,.76,.25,1)"],
+    [935, 1, "scale(1.022)", "ease-out"],
+    [1080, 1, "none"],
+    [2420, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2810, 0, "translate(0%,13%)"]
+  ]
+}

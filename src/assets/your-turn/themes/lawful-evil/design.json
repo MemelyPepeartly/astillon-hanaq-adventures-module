@@ -1,0 +1,183 @@
+{
+  "id": "lawful-evil",
+  "title": "Lawful Evil — The Fine Print",
+  "description": "A contract unfurls between iron pillars. A black quill signs it and a heavy brass stamp seals the bargain in scarlet wax.",
+  "layers": [
+    {
+      "file": "01-indenture.png",
+      "role": "back",
+      "motion": "indenture",
+      "origin": [50, 42],
+      "bounds": [15.5, 9.54, 69, 64.92],
+      "angle": -3,
+      "cues": [
+        [0, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(42% 0% 58% 0%)"],
+        [488, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [633, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [3010, 0, "none", "linear", "inset(42% 0% 58% 0%)"]
+      ]
+    },
+    {
+      "file": "02-left-spire.png",
+      "role": "back",
+      "motion": "left-spire",
+      "origin": [21, 43],
+      "bounds": [3.5, 19.267, 35, 47.466],
+      "cues": [
+        [0, 0, "translate(-19%,0%) rotate(0deg)"],
+        [141, 0, "translate(-19%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [451, 1, "translate(0.722%,0%) rotate(0deg)", "ease-out"],
+        [596, 1, "none"],
+        [2570, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2960, 0, "translate(-15.959999999999999%,0%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "03-right-spire.png",
+      "role": "back",
+      "motion": "right-spire",
+      "origin": [79, 43],
+      "bounds": [61.5, 19.125, 35, 47.749],
+      "cues": [
+        [0, 0, "translate(19%,0%) rotate(0deg)"],
+        [141, 0, "translate(19%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [451, 1, "translate(-0.722%,0%) rotate(0deg)", "ease-out"],
+        [596, 1, "none"],
+        [2570, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2960, 0, "translate(15.959999999999999%,0%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "04-signature.png",
+      "role": "back",
+      "motion": "signature",
+      "origin": [62, 55],
+      "bounds": [60.5, 19.804, 33, 36.392],
+      "cues": [
+        [0, 0, "translate(20%,-20%)"],
+        [186, 0, "translate(20%,-20%)", "cubic-bezier(.14,.76,.25,1)"],
+        [458, 1, "translate(-31%,6%) rotate(-29deg)"],
+        [587, 1, "translate(-19%,2%) rotate(-25deg)"],
+        [673, 1, "translate(-17%,7%) rotate(-19deg)"],
+        [835, 1, "translate(3%,-3%) rotate(6deg)"],
+        [1047, 1, "none"],
+        [2320, 1, "none"],
+        [2700, 0, "translate(15%,-23%)"]
+      ]
+    },
+    {
+      "file": "05-ribbon.png",
+      "role": "front",
+      "motion": "ribbon",
+      "origin": [25, 66],
+      "bounds": [15.5, 57.587, 19, 16.825],
+      "cues": [
+        [0, 0, "translate(0%,-11%) rotate(-22deg)"],
+        [774, 0, "translate(0%,-11%) rotate(-22deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1084, 1, "translate(0%,0.418%) rotate(1.4300000000000002deg)", "ease-out"],
+        [1229, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-9.24%) rotate(14.08deg)"]
+      ]
+    },
+    {
+      "file": "06-wax.png",
+      "role": "front",
+      "motion": "wax",
+      "origin": [25, 59],
+      "bounds": [16, 49.329, 18, 19.343],
+      "cues": [
+        [0, 0, "scale(0.15)"],
+        [922, 0, "scale(0.15)", "cubic-bezier(.14,.76,.25,1)"],
+        [1014, 1, "scale(1.14)", "ease-out"],
+        [1159, 1, "none"],
+        [2430, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2820, 0, "scale(0.27)"]
+      ]
+    },
+    {
+      "file": "07-stamp.png",
+      "role": "front",
+      "motion": "stamp",
+      "origin": [25, 44],
+      "bounds": [17, 28.972, 16, 30.056],
+      "cues": [
+        [0, 0, "translate(0%,-37%)"],
+        [602, 0, "translate(0%,-37%)"],
+        [790, 1, "translate(0%,-18%)", "ease-in"],
+        [949, 1, "none"],
+        [1006, 1, "translate(0%,1%)"],
+        [1083, 1, "none"],
+        [1320, 1, "translate(-4%,-11%) rotate(-13deg)"],
+        [1540, 1, "translate(-3%,-10%) rotate(-9deg)"],
+        [2290, 1, "translate(-3%,-10%) rotate(-9deg)"],
+        [2650, 0, "translate(-12%,-33%)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [20.5, 66.094, 59, 22.811],
+      "cues": [
+        [0, 0, "translate(0%,-12%) rotate(0deg)"],
+        [573, 0, "translate(0%,-12%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [883, 1, "translate(0%,0.45599999999999996%) rotate(0deg)", "ease-out"],
+        [1028, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-10.08%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88.3],
+      "bounds": [34.5, 84.666, 31, 7.268],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg)"],
+        [1080, 0, "translate(0%,-6%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1390, 1, "translate(0%,0.22799999999999998%) rotate(0deg)", "ease-out"],
+        [1535, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-5.04%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 37,
+    "height": 5.7,
+    "color": "#ffe2a9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.058,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88.3,
+    "width": 18,
+    "height": 2.38,
+    "color": "#511610",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,-7%)"],
+    [543, 0, "translate(0%,-7%)", "cubic-bezier(.14,.76,.25,1)"],
+    [801, 1, "translate(0%,0.6%)", "ease-out"],
+    [946, 1, "none"],
+    [970, 1, "translate(0%,0.95%)"],
+    [1031, 1, "none"],
+    [2410, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2800, 0, "translate(0%,-16%)"]
+  ]
+}

@@ -78,12 +78,6 @@
     "durationMs": 3100
   },
   {
-    "id": "fire",
-    "title": "Fire",
-    "manifest": "fire/design.json",
-    "durationMs": 3100
-  },
-  {
     "id": "panache",
     "title": "Panache",
     "manifest": "panache/design.json",
@@ -231,6 +225,108 @@
     "id": "wizard",
     "title": "Wizard — Master of the Written Word",
     "manifest": "wizard/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "air",
+    "title": "Air — Jetstream",
+    "manifest": "air/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "earth",
+    "title": "Earth — Fault Line",
+    "manifest": "earth/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "fire",
+    "title": "Fire — Heart of the Caldera",
+    "manifest": "fire/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "ice",
+    "title": "Ice — Diamond Dust",
+    "manifest": "ice/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "lightning",
+    "title": "Lightning — Thunderhead",
+    "manifest": "lightning/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "metal",
+    "title": "Metal — Lodestone",
+    "manifest": "metal/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "water",
+    "title": "Water — The Ninth Wave",
+    "manifest": "water/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "wood",
+    "title": "Wood — Heartwood",
+    "manifest": "wood/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "lawful-good",
+    "title": "Lawful Good — The Dawn Watch",
+    "manifest": "lawful-good/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "neutral-good",
+    "title": "Neutral Good — A Light Left On",
+    "manifest": "neutral-good/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "chaotic-good",
+    "title": "Chaotic Good — Jailbreak",
+    "manifest": "chaotic-good/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "lawful-neutral",
+    "title": "Lawful Neutral — Exact Measure",
+    "manifest": "lawful-neutral/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "true-neutral",
+    "title": "True Neutral — Equinox",
+    "manifest": "true-neutral/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "chaotic-neutral",
+    "title": "Chaotic Neutral — Wild Card",
+    "manifest": "chaotic-neutral/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "lawful-evil",
+    "title": "Lawful Evil — The Fine Print",
+    "manifest": "lawful-evil/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "neutral-evil",
+    "title": "Neutral Evil — The Last Coin",
+    "manifest": "neutral-evil/design.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "chaotic-evil",
+    "title": "Chaotic Evil — The Maw",
+    "manifest": "chaotic-evil/design.json",
     "durationMs": 3100
   }
 ]

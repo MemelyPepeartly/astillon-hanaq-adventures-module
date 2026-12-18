@@ -1,0 +1,196 @@
+{
+  "id": "earth",
+  "title": "Earth — Fault Line",
+  "description": "A stone splits along a seam of gold. Amethyst and amber crystals rise through the gap as the loose stones fall.",
+  "layers": [
+    {
+      "file": "01-gold-vein.png",
+      "role": "back",
+      "motion": "gold-vein",
+      "origin": [50, 42],
+      "bounds": [17.5, 10.403, 65, 63.194],
+      "cues": [
+        [0, 0, "translate(0%,15%)", "cubic-bezier(.14,.76,.25,1)"],
+        [197, 1, "translate(0%,-1%)", "ease-out"],
+        [342, 1, "none"],
+        [407, 1, "translate(0.8%,1%)"],
+        [457, 1, "translate(-0.7%,-0.6%)"],
+        [511, 1, "none"],
+        [2660, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3050, 0, "translate(0%,22%)"]
+      ]
+    },
+    {
+      "file": "02-left-geode.png",
+      "role": "back",
+      "motion": "left-geode",
+      "origin": [26, 42],
+      "bounds": [6, 12.352, 40, 59.296],
+      "cues": [
+        [0, 0, "translate(8%,12%)"],
+        [218, 1, "translate(7%,0%)"],
+        [298, 1, "translate(6%,1%)"],
+        [372, 1, "translate(8%,0%)", "cubic-bezier(.14,.76,.25,1)"],
+        [567, 1, "translate(-3%,0%) rotate(-11deg)"],
+        [818, 1, "rotate(-3deg)"],
+        [1032, 1, "none"],
+        [2470, 1, "none"],
+        [2730, 1, "translate(7%,0%)"],
+        [3020, 0, "translate(7%,23%)"]
+      ]
+    },
+    {
+      "file": "03-amethyst.png",
+      "role": "front",
+      "motion": "amethyst",
+      "origin": [21, 57],
+      "bounds": [7.5, 41.765, 27, 30.469],
+      "cues": [
+        [0, 0, "translate(0%,24%) rotate(-15deg)", "linear", "inset(0% 0% 30% 0%)"],
+        [398, 0, "translate(0%,24%) rotate(-15deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 30% 0%)"],
+        [708, 1, "translate(0%,-0.9119999999999999%) rotate(0.9750000000000001deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [853, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0%,20.16%) rotate(9.6deg)", "linear", "inset(0% 0% 30% 0%)"]
+      ]
+    },
+    {
+      "file": "04-right-geode.png",
+      "role": "back",
+      "motion": "right-geode",
+      "origin": [74, 42],
+      "bounds": [54, 11.534, 40, 60.932],
+      "cues": [
+        [0, 0, "translate(-8%,12%)"],
+        [218, 1, "translate(-7%,0%)"],
+        [298, 1, "translate(-6%,1%)"],
+        [372, 1, "translate(-8%,0%)", "cubic-bezier(.14,.76,.25,1)"],
+        [567, 1, "translate(3%,0%) rotate(11deg)"],
+        [818, 1, "rotate(3deg)"],
+        [1032, 1, "none"],
+        [2470, 1, "none"],
+        [2730, 1, "translate(-7%,0%)"],
+        [3020, 0, "translate(-7%,23%)"]
+      ]
+    },
+    {
+      "file": "05-amber.png",
+      "role": "front",
+      "motion": "amber",
+      "origin": [79, 57],
+      "bounds": [65.5, 42.645, 27, 28.711],
+      "cues": [
+        [0, 0, "translate(0%,24%) rotate(15deg)", "linear", "inset(0% 0% 30% 0%)"],
+        [508, 0, "translate(0%,24%) rotate(15deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 30% 0%)"],
+        [818, 1, "translate(0%,-0.9119999999999999%) rotate(-0.9750000000000001deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [963, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0%,20.16%) rotate(-9.6deg)", "linear", "inset(0% 0% 30% 0%)"]
+      ]
+    },
+    {
+      "file": "06-ore.png",
+      "role": "back",
+      "motion": "ore",
+      "origin": [26, 30],
+      "bounds": [17, 19.978, 18, 20.044],
+      "cues": [
+        [0, 0, "translate(6%,21%)"],
+        [409, 0, "translate(12%,22%) scale(0.26)", "ease-out"],
+        [701, 1, "translate(0%,-5%) rotate(63deg)"],
+        [820, 1, "rotate(107deg)", "ease-in"],
+        [1101, 0, "translate(-12%,23%) rotate(169deg)"]
+      ]
+    },
+    {
+      "file": "07-split-glint.png",
+      "role": "back",
+      "motion": "split-glint",
+      "origin": [50, 19],
+      "bounds": [36, 3.681, 28, 30.638],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [338, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [481, 1, "scale(1.2)"],
+        [650, 1, "none"],
+        [908, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "08-crystal-glint.png",
+      "role": "front",
+      "motion": "crystal-glint",
+      "origin": [79, 50],
+      "bounds": [72.5, 42.888, 13, 14.225],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1125, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1268, 1, "scale(1.2)"],
+        [1437, 1, "none"],
+        [1695, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [19, 66.937, 62, 21.126],
+      "cues": [
+        [0, 0, "translate(0%,16%) rotate(0deg)"],
+        [582, 0, "translate(0%,16%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [892, 1, "translate(0%,-0.608%) rotate(0deg)", "ease-out"],
+        [1037, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,13.44%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88],
+      "bounds": [36, 83.333, 28, 9.333],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(12deg)"],
+        [744, 0, "scale(0.23) rotate(12deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1054, 1, "scale(1.08) rotate(-0.6000000000000001deg)", "ease-out"],
+        [1199, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-7.800000000000001deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 41,
+    "height": 6.1,
+    "color": "#fff1bb",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.068,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#523451",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,19%) rotate(-2deg)"],
+    [488, 0, "translate(0%,19%) rotate(-2deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [798, 1, "translate(0%,-0.722%) rotate(0.13deg)", "ease-out"],
+    [943, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,15.959999999999999%) rotate(1.28deg)"]
+  ]
+}

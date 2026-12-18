@@ -1,0 +1,181 @@
+{
+  "id": "wood",
+  "title": "Wood — Heartwood",
+  "description": "An acorn splits. Young branches race along growth rings and burst into pink flowers while a maple seed spirals away.",
+  "layers": [
+    {
+      "file": "01-growth-rings.png",
+      "role": "back",
+      "motion": "growth-rings",
+      "origin": [50, 41],
+      "bounds": [17.5, 8.5, 65, 65],
+      "cues": [
+        [0, 0, "rotate(-52deg) scale(0.42)"],
+        [128, 0, "rotate(-52deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [623, 1, "rotate(-4deg)", "ease-out"],
+        [768, 1, "none"],
+        [1580, 1, "rotate(8deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(32.24deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-green-bough.png",
+      "role": "back",
+      "motion": "green-bough",
+      "origin": [38, 66],
+      "bounds": [4, 11.115, 46, 59.771],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(16deg) scale(0.61)", "linear", "inset(0% 0% 31% 0%)"],
+        [135, 0, "translate(0%,11%) rotate(16deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 31% 0%)"],
+        [801, 1, "rotate(-4deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [946, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1650, 1, "rotate(3deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [2110, 1, "rotate(-2deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [2430, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2820, 0, "rotate(26deg) scale(0.56)", "linear", "inset(0% 0% 31% 0%)"]
+      ]
+    },
+    {
+      "file": "03-pink-bough.png",
+      "role": "back",
+      "motion": "pink-bough",
+      "origin": [62, 66],
+      "bounds": [50, 10.003, 46, 61.993],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(-16deg) scale(0.61)", "linear", "inset(0% 0% 31% 0%)"],
+        [329, 0, "translate(0%,11%) rotate(-16deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 31% 0%)"],
+        [995, 1, "rotate(4deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1140, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1650, 1, "rotate(-3deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [2110, 1, "rotate(2deg)", "linear", "inset(0% 0% 0% 0%)"],
+        [2590, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2980, 0, "rotate(-26deg) scale(0.56)", "linear", "inset(0% 0% 31% 0%)"]
+      ]
+    },
+    {
+      "file": "04-acorn.png",
+      "role": "front",
+      "motion": "acorn",
+      "origin": [25, 69],
+      "bounds": [16, 47.765, 18, 22.47],
+      "cues": [
+        [0, 0, "translate(0%,-26%)"],
+        [166, 1, "translate(0%,3%)"],
+        [310, 1, "translate(0%,-2%)"],
+        [416, 1, "none"],
+        [714, 1, "rotate(13deg)"],
+        [934, 1, "none"],
+        [2522, 1, "none"],
+        [2840, 0, "translate(0%,14%)"]
+      ]
+    },
+    {
+      "file": "05-apple-blossom.png",
+      "role": "front",
+      "motion": "apple-blossom",
+      "origin": [76, 56],
+      "bounds": [60.5, 41.996, 31, 28.007],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(74deg)"],
+        [770, 0, "scale(0.23) rotate(74deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1080, 1, "scale(1.08) rotate(-3.7deg)", "ease-out"],
+        [1225, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-48.1deg)"]
+      ]
+    },
+    {
+      "file": "06-drifting-leaves.png",
+      "role": "front",
+      "motion": "drifting-leaves",
+      "origin": [21, 29],
+      "bounds": [11, 18.761, 20, 20.478],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [702, 0, "translate(2%,-16%)"],
+        [1118, 1, "rotate(-36deg)"],
+        [1432, 1, "none"],
+        [2236, 1, "translate(-6%,14%) rotate(69deg)"],
+        [2675, 0, "translate(2%,22%) rotate(96deg)"]
+      ]
+    },
+    {
+      "file": "07-maple-seed.png",
+      "role": "back",
+      "motion": "maple-seed",
+      "origin": [49, 16],
+      "bounds": [39.5, 9.507, 19, 12.987],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [712, 0, "translate(-6%,-12%)"],
+        [1070, 1, "rotate(138deg)"],
+        [1530, 1, "translate(-12%,3%) rotate(310deg)"],
+        [2120, 1, "translate(-26%,15%) rotate(540deg)"],
+        [2720, 0, "translate(-45%,36%) rotate(779deg)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.765, 63, 21.471],
+      "cues": [
+        [0, 0, "translate(0%,10%) rotate(0deg)"],
+        [616, 0, "translate(0%,10%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [926, 1, "translate(0%,-0.38%) rotate(0deg)", "ease-out"],
+        [1071, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,8.4%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88],
+      "bounds": [36, 83.554, 28, 8.891],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-17deg)"],
+        [815, 0, "scale(0.23) rotate(-17deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1125, 1, "scale(1.08) rotate(0.8500000000000001deg)", "ease-out"],
+        [1270, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(11.05deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 41,
+    "height": 6.1,
+    "color": "#fff2c0",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.053,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#37391c",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,14%) scale(0.68)"],
+    [451, 0, "translate(0%,14%) scale(0.68)", "cubic-bezier(.14,.76,.25,1)"],
+    [888, 1, "scale(1.035)", "ease-out"],
+    [1033, 1, "none"],
+    [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2780, 0, "translate(0%,16%)"]
+  ]
+}

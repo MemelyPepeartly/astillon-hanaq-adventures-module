@@ -1,0 +1,184 @@
+{
+  "id": "neutral-evil",
+  "title": "Neutral Evil — The Last Coin",
+  "description": "A vault unlocks. Twin serpents guard a stolen emerald as the last coin falls, bounces and disappears into the hoard.",
+  "layers": [
+    {
+      "file": "01-vault.png",
+      "role": "back",
+      "motion": "vault",
+      "origin": [50, 43],
+      "bounds": [17.5, 9.091, 65, 67.818],
+      "cues": [
+        [0, 0, "rotate(-125deg) scale(0.45)", "cubic-bezier(.14,.76,.25,1)"],
+        [453, 1, "rotate(18deg)"],
+        [592, 1, "rotate(18deg)"],
+        [807, 1, "rotate(-25deg)"],
+        [922, 1, "rotate(-25deg)"],
+        [1046, 1, "none"],
+        [2415, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(155deg) scale(0.17)"]
+      ]
+    },
+    {
+      "file": "02-hoard.png",
+      "role": "back",
+      "motion": "hoard",
+      "origin": [50, 62],
+      "bounds": [19, 47.486, 62, 29.028],
+      "cues": [
+        [0, 0, "translate(0%,21%) rotate(0deg)", "linear", "inset(0% 0% 26% 0%)"],
+        [180, 0, "translate(0%,21%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 26% 0%)"],
+        [490, 1, "translate(0%,-0.7979999999999999%) rotate(0deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [635, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0%,17.64%) rotate(0deg)", "linear", "inset(0% 0% 26% 0%)"]
+      ]
+    },
+    {
+      "file": "03-left-serpent.png",
+      "role": "back",
+      "motion": "left-serpent",
+      "origin": [27, 65],
+      "bounds": [6.5, 17.17, 35, 51.66],
+      "cues": [
+        [0, 0, "translate(0%,8%) rotate(-78deg) scale(0.27)"],
+        [140, 0, "translate(0%,8%) rotate(-78deg) scale(0.27)", "cubic-bezier(.14,.76,.25,1)"],
+        [662, 1, "rotate(7deg)", "ease-out"],
+        [807, 1, "none"],
+        [1310, 1, "rotate(-4deg)"],
+        [1690, 1, "rotate(5deg)"],
+        [2170, 1, "rotate(-2deg)"],
+        [2485, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2875, 0, "translate(0%,10%) rotate(-62deg) scale(0.17)"]
+      ]
+    },
+    {
+      "file": "04-right-serpent.png",
+      "role": "back",
+      "motion": "right-serpent",
+      "origin": [73, 65],
+      "bounds": [58.5, 17.17, 35, 51.66],
+      "cues": [
+        [0, 0, "translate(0%,8%) rotate(78deg) scale(0.27)"],
+        [350, 0, "translate(0%,8%) rotate(78deg) scale(0.27)", "cubic-bezier(.14,.76,.25,1)"],
+        [872, 1, "rotate(-7deg)", "ease-out"],
+        [1017, 1, "none"],
+        [1310, 1, "rotate(4deg)"],
+        [1690, 1, "rotate(-5deg)"],
+        [2170, 1, "rotate(2deg)"],
+        [2555, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2945, 0, "translate(0%,10%) rotate(62deg) scale(0.17)"]
+      ]
+    },
+    {
+      "file": "05-coin.png",
+      "role": "front",
+      "motion": "coin",
+      "origin": [30, 62],
+      "bounds": [24.5, 56.29, 11, 11.419],
+      "cues": [
+        [0, 0, "translate(0%,-60%)"],
+        [573, 0, "translate(0%,-60%)"],
+        [728, 1, "translate(0%,-41%) rotate(210deg)", "ease-in"],
+        [951, 1, "translate(0%,2%) rotate(410deg)", "ease-out"],
+        [1125, 1, "translate(0%,-10%) rotate(540deg)", "ease-in"],
+        [1316, 1, "rotate(655deg)"],
+        [1476, 1, "translate(2%,-3%) rotate(715deg)"],
+        [1603, 0.91, "translate(5%,1%)"],
+        [1780, 0, "translate(9%,6%)"]
+      ]
+    },
+    {
+      "file": "06-emerald.png",
+      "role": "front",
+      "motion": "emerald",
+      "origin": [50, 61],
+      "bounds": [41, 50.505, 18, 20.989],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-32deg)"],
+        [814, 0, "scale(0.23) rotate(-32deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1124, 1, "scale(1.08) rotate(1.6deg)", "ease-out"],
+        [1269, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(20.8deg)"]
+      ]
+    },
+    {
+      "file": "07-poison-glint.png",
+      "role": "front",
+      "motion": "poison-glint",
+      "origin": [54, 56],
+      "bounds": [46.5, 47.86, 15, 16.28],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1168, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1311, 1, "scale(1.2)"],
+        [1480, 1, "none"],
+        [1738, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18, 67.748, 64, 19.505],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-8deg)"],
+        [612, 0, "scale(0.23) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [922, 1, "scale(1.08) rotate(0.4deg)", "ease-out"],
+        [1067, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(5.2deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.2],
+      "bounds": [34.5, 83.834, 31, 6.732],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg)"],
+        [835, 0, "translate(0%,-6%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1145, 1, "translate(0%,0.22799999999999998%) rotate(0deg)", "ease-out"],
+        [1290, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,-5.04%) rotate(0deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 42,
+    "height": 6.1,
+    "color": "#fff0ac",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.074,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.2,
+    "width": 18.7,
+    "height": 2.38,
+    "color": "#263523",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.72)"],
+    [414, 0, "scale(0.72)", "cubic-bezier(.14,.76,.25,1)"],
+    [826, 1, "scale(1.04)", "ease-out"],
+    [971, 1, "none"],
+    [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2880, 0, "scale(0.71)"]
+  ]
+}

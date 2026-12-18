@@ -1,0 +1,192 @@
+{
+  "id": "chaotic-neutral",
+  "title": "Chaotic Neutral — Wild Card",
+  "description": "The wheel spins. A heart and a spade trade places under a shower of ribbons, and the jester’s cap lands askew.",
+  "layers": [
+    {
+      "file": "01-harlequin.png",
+      "role": "back",
+      "motion": "harlequin",
+      "origin": [50, 42],
+      "bounds": [16.5, 8.233, 67, 67.533],
+      "cues": [
+        [0, 0, "scale(0.24) rotate(-397deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "rotate(24deg)"],
+        [943, 1, "rotate(-4deg)"],
+        [1112, 1, "none"],
+        [2083, 1, "rotate(21deg)"],
+        [2390, 1, "rotate(19deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2913, 0, "scale(0.22) rotate(328deg)"]
+      ]
+    },
+    {
+      "file": "02-streamers.png",
+      "role": "back",
+      "motion": "streamers",
+      "origin": [69, 42],
+      "bounds": [42.5, 14.484, 53, 55.032],
+      "cues": [
+        [0, 0, "translate(12%,21%) rotate(72deg) scale(0.4)"],
+        [451, 0, "translate(12%,21%) rotate(72deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [791, 1, "translate(0%,-1%) scale(1.08)", "ease-out"],
+        [936, 1, "none"],
+        [1431, 1, "translate(0%,-2.1%) rotate(6deg)", "ease-in-out"],
+        [1981, 1, "translate(0%,-0.35%)", "ease-out"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-6.6000000000000005%,21%) rotate(-72deg)"]
+      ]
+    },
+    {
+      "file": "03-heart.png",
+      "role": "back",
+      "motion": "heart",
+      "origin": [23, 39],
+      "bounds": [8.5, 19.407, 29, 39.186],
+      "angle": -19,
+      "cues": [
+        [0, 0, "scale(0.3)"],
+        [82, 0, "translate(27%,27%) scale(0.3) rotate(-57deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [375, 1, "translate(51%,4%) rotate(47deg)"],
+        [510, 1, "translate(54%,5%) rotate(37deg)"],
+        [700, 1, "translate(27%,-11%) rotate(-142deg)"],
+        [926, 1, "translate(-3%,0%) rotate(-373deg)"],
+        [1170, 1, "rotate(-360deg)"],
+        [2220, 1, "rotate(-365deg)"],
+        [2390, 1, "rotate(-360deg)"],
+        [2830, 0, "translate(-25%,26%) rotate(-483deg)"]
+      ]
+    },
+    {
+      "file": "04-spade.png",
+      "role": "back",
+      "motion": "spade",
+      "origin": [77, 39],
+      "bounds": [62.5, 19.488, 29, 39.025],
+      "angle": 19,
+      "cues": [
+        [0, 0, "scale(0.3)"],
+        [82, 0, "translate(-27%,27%) scale(0.3) rotate(57deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [375, 1, "translate(-51%,-4%) rotate(-47deg)"],
+        [510, 1, "translate(-54%,-5%) rotate(-37deg)"],
+        [700, 1, "translate(-27%,11%) rotate(142deg)"],
+        [926, 1, "translate(3%,0%) rotate(373deg)"],
+        [1170, 1, "rotate(360deg)"],
+        [2220, 1, "rotate(365deg)"],
+        [2390, 1, "rotate(360deg)"],
+        [2830, 0, "translate(25%,26%) rotate(483deg)"]
+      ]
+    },
+    {
+      "file": "05-smiling-moon.png",
+      "role": "front",
+      "motion": "smiling-moon",
+      "origin": [23, 58],
+      "bounds": [11.5, 45, 23, 26],
+      "angle": -12,
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-80deg)"],
+        [663, 0, "scale(0.23) rotate(-80deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [973, 1, "scale(1.08) rotate(4deg)", "ease-out"],
+        [1118, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(52deg)"]
+      ]
+    },
+    {
+      "file": "06-fools-cap.png",
+      "role": "front",
+      "motion": "fools-cap",
+      "origin": [70, 59],
+      "bounds": [54.5, 44.984, 31, 28.033],
+      "angle": 15,
+      "cues": [
+        [0, 0, "translate(13%,-57%) rotate(98deg)"],
+        [708, 0, "translate(13%,-57%) rotate(98deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1143, 1, "rotate(-17deg)", "ease-out"],
+        [1288, 1, "none"],
+        [1360, 1, "rotate(7deg)"],
+        [1577, 1, "none"],
+        [2410, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2800, 0, "translate(12%,-12%) rotate(115deg)"]
+      ]
+    },
+    {
+      "file": "07-lucky-star.png",
+      "role": "back",
+      "motion": "lucky-star",
+      "origin": [50, 17],
+      "bounds": [40.5, 7.971, 19, 18.058],
+      "cues": [
+        [0, 0, "rotate(-132deg) scale(0.42)"],
+        [365, 0, "rotate(-132deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [860, 1, "rotate(-4deg)", "ease-out"],
+        [1005, 1, "none"],
+        [1580, 1, "rotate(26deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(81.84deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "08-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [16.5, 69.125, 67, 16.75],
+      "cues": [
+        [0, 0, "translate(-31%,2%) rotate(-17deg)"],
+        [550, 0, "translate(-31%,2%) rotate(-17deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [860, 1, "translate(1.178%,-0.076%) rotate(1.105deg)", "ease-out"],
+        [1005, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-26.04%,1.68%) rotate(10.88deg)"]
+      ]
+    },
+    {
+      "file": "09-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 86.1],
+      "bounds": [33.5, 82.735, 33, 6.731],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(110deg)"],
+        [780, 0, "scale(0.23) rotate(110deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1090, 1, "scale(1.08) rotate(-5.5deg)", "ease-out"],
+        [1235, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-71.5deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 44,
+    "height": 6.1,
+    "color": "#ffe9ab",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.045,
+    "motionLayer": "08-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 86.1,
+    "width": 19,
+    "height": 2.38,
+    "color": "#562341",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "09-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.23) rotate(-19deg)"],
+    [588, 0, "scale(0.23) rotate(-19deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [898, 1, "scale(1.08) rotate(0.9500000000000001deg)", "ease-out"],
+    [1043, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "scale(0.35) rotate(12.35deg)"]
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "lightning",
+  "title": "Lightning — Thunderhead",
+  "description": "Two copper rods draw a fork of lightning from the clouds. A pulse jumps between them and strikes the plate below.",
+  "layers": [
+    {
+      "file": "01-storm.png",
+      "role": "back",
+      "motion": "storm",
+      "origin": [50, 42],
+      "bounds": [16, 7.907, 68, 68.186],
+      "cues": [
+        [0, 0, "rotate(-33deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [495, 1, "rotate(-4deg)", "ease-out"],
+        [640, 1, "none"],
+        [1580, 1, "rotate(7deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(20.46deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "02-west-rod.png",
+      "role": "back",
+      "motion": "west-rod",
+      "origin": [21, 47],
+      "bounds": [7.5, 21.239, 27, 51.522],
+      "cues": [
+        [0, 0, "translate(-9%,21%) rotate(-13deg)"],
+        [17, 0, "translate(-9%,21%) rotate(-13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [327, 1, "translate(0.34199999999999997%,-0.7979999999999999%) rotate(0.845deg)", "ease-out"],
+        [472, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-7.56%,17.64%) rotate(8.32deg)"]
+      ]
+    },
+    {
+      "file": "03-negative-fork.png",
+      "role": "back",
+      "motion": "negative-fork",
+      "origin": [34, 36],
+      "bounds": [12.5, 13.787, 43, 44.425],
+      "angle": -8,
+      "cues": [
+        [0, 0, "none"],
+        [368, 0, "none"],
+        [459, 1, "none"],
+        [833, 0.37, "none"],
+        [1215, 0.74, "none"],
+        [1822, 0.72, "none"],
+        [2276, 0.45, "none"],
+        [2620, 0, "translate(0%,-5%)"]
+      ]
+    },
+    {
+      "file": "04-left-sparks.png",
+      "role": "back",
+      "motion": "left-sparks",
+      "origin": [21, 26],
+      "bounds": [10.5, 12.602, 21, 14.797],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [459, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [602, 1, "scale(1.2)"],
+        [771, 1, "none"],
+        [1029, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "05-east-rod.png",
+      "role": "back",
+      "motion": "east-rod",
+      "origin": [79, 47],
+      "bounds": [65.5, 21.239, 27, 51.522],
+      "cues": [
+        [0, 0, "translate(9%,21%) rotate(13deg)"],
+        [123, 0, "translate(9%,21%) rotate(13deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [433, 1, "translate(-0.34199999999999997%,-0.7979999999999999%) rotate(-0.845deg)", "ease-out"],
+        [578, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(7.56%,17.64%) rotate(-8.32deg)"]
+      ]
+    },
+    {
+      "file": "06-positive-fork.png",
+      "role": "back",
+      "motion": "positive-fork",
+      "origin": [66, 36],
+      "bounds": [44.5, 13.901, 43, 44.198],
+      "angle": 8,
+      "cues": [
+        [0, 0, "none"],
+        [438, 0, "none"],
+        [535, 1, "none"],
+        [833, 0.37, "none"],
+        [1215, 0.74, "none"],
+        [1822, 0.72, "none"],
+        [2276, 0.45, "none"],
+        [2620, 0, "translate(0%,-5%)"]
+      ]
+    },
+    {
+      "file": "07-right-sparks.png",
+      "role": "back",
+      "motion": "right-sparks",
+      "origin": [79, 26],
+      "bounds": [68.5, 12.602, 21, 14.797],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [561, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [704, 1, "scale(1.2)"],
+        [873, 1, "none"],
+        [1131, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "08-discharge.png",
+      "role": "front",
+      "motion": "discharge",
+      "origin": [50, 63],
+      "bounds": [38.5, 51.59, 23, 22.819],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [504, 0, "translate(-28%,-37%)"],
+        [607, 1, "translate(-13%,-49%) scale(0.67)"],
+        [756, 1, "translate(28%,-37%) scale(0.87)"],
+        [870, 1, "translate(21%,-10%) scale(0.54)"],
+        [977, 1, "scale(1.27)"],
+        [1321, 0, "scale(0.64)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [20.5, 66.258, 59, 22.483],
+      "cues": [
+        [0, 0, "translate(14%,-16%) rotate(-4deg)"],
+        [641, 0, "translate(14%,-16%) rotate(-4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [951, 1, "translate(-0.532%,0.608%) rotate(0.26deg)", "ease-out"],
+        [1096, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(11.76%,-13.44%) rotate(2.56deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 88.9],
+      "bounds": [37.25, 83.458, 25.5, 10.884],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(17deg)"],
+        [835, 0, "scale(0.23) rotate(17deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1145, 1, "scale(1.08) rotate(-0.8500000000000001deg)", "ease-out"],
+        [1290, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-11.05deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 40,
+    "height": 6.45,
+    "color": "#f5ecff",
+    "font": "\"Arial Narrow\", \"Liberation Sans Narrow\", Impact, sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.097,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 88.9,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#30155b",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(9%,-9%) scale(0.7)"],
+    [405, 0, "translate(9%,-9%) scale(0.7)", "cubic-bezier(.14,.76,.25,1)"],
+    [625, 1, "translate(-1%,1%)", "ease-out"],
+    [770, 1, "none"],
+    [2420, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2810, 0, "translate(-9%,12%)"]
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "lawful-good",
+  "title": "Lawful Good — The Dawn Watch",
+  "description": "The city towers rise in step. A bell rings above the causeway and a star of dawn lights the gate.",
+  "layers": [
+    {
+      "file": "01-daybreak.png",
+      "role": "back",
+      "motion": "daybreak",
+      "origin": [50, 41],
+      "bounds": [16, 7, 68, 68],
+      "cues": [
+        [0, 0, "translate(0%,30%) rotate(0deg)"],
+        [12, 0, "translate(0%,30%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [322, 1, "translate(0%,-1.14%) rotate(0deg)", "ease-out"],
+        [467, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,25.2%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "02-sun-rays.png",
+      "role": "back",
+      "motion": "sun-rays",
+      "origin": [50, 40],
+      "bounds": [12.5, 2.008, 75, 75.984],
+      "cues": [
+        [0, 0, "rotate(-60deg) scale(0.42)"],
+        [169, 0, "rotate(-60deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [664, 1, "rotate(-4deg)", "ease-out"],
+        [809, 1, "none"],
+        [1580, 1, "rotate(10deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(37.2deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "03-left-tower.png",
+      "role": "back",
+      "motion": "left-tower",
+      "origin": [22, 42],
+      "bounds": [6.5, 16.666, 31, 50.668],
+      "cues": [
+        [0, 0, "translate(0%,44%) rotate(0deg)", "linear", "inset(0% 0% 32% 0%)"],
+        [191, 0, "translate(0%,44%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 32% 0%)"],
+        [501, 1, "translate(0%,-1.672%) rotate(0deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [646, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0%,36.96%) rotate(0deg)", "linear", "inset(0% 0% 32% 0%)"]
+      ]
+    },
+    {
+      "file": "04-right-tower.png",
+      "role": "back",
+      "motion": "right-tower",
+      "origin": [78, 42],
+      "bounds": [62.5, 16.451, 31, 51.097],
+      "cues": [
+        [0, 0, "translate(0%,44%) rotate(0deg)", "linear", "inset(0% 0% 32% 0%)"],
+        [191, 0, "translate(0%,44%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)", "inset(0% 0% 32% 0%)"],
+        [501, 1, "translate(0%,-1.672%) rotate(0deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [646, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0%,36.96%) rotate(0deg)", "linear", "inset(0% 0% 32% 0%)"]
+      ]
+    },
+    {
+      "file": "05-causeway.png",
+      "role": "back",
+      "motion": "causeway",
+      "origin": [50, 64],
+      "bounds": [12, 43.23, 76, 41.539],
+      "cues": [
+        [0, 0, "none", "linear", "inset(0% 50% 0% 50%)"],
+        [362, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(0% 50% 0% 50%)"],
+        [828, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [973, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2570, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2960, 0, "none", "linear", "inset(0% 50% 0% 50%)"]
+      ]
+    },
+    {
+      "file": "06-watch-bell.png",
+      "role": "back",
+      "motion": "watch-bell",
+      "origin": [50, 7],
+      "bounds": [41, 6.149, 18, 19.702],
+      "cues": [
+        [0, 0, "translate(0%,-21%)"],
+        [310, 0, "translate(0%,-17%)", "cubic-bezier(.14,.76,.25,1)"],
+        [597, 1, "rotate(-19deg)", "ease-in-out"],
+        [818, 1, "rotate(18deg)", "ease-in-out"],
+        [1110, 1, "rotate(-13deg)", "ease-in-out"],
+        [1360, 1, "rotate(9deg)", "ease-in-out"],
+        [1760, 1, "rotate(-4deg)"],
+        [2120, 1, "none"],
+        [2460, 1, "none"],
+        [2800, 0, "translate(0%,-24%)"]
+      ]
+    },
+    {
+      "file": "07-first-chime.png",
+      "role": "back",
+      "motion": "first-chime",
+      "origin": [50, 18],
+      "bounds": [39, 6.857, 22, 22.286],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [614, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [757, 1, "scale(1.2)"],
+        [926, 1, "none"],
+        [1184, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "08-heraldic-star.png",
+      "role": "front",
+      "motion": "heraldic-star",
+      "origin": [50, 65],
+      "bounds": [43, 57.909, 14, 14.182],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(98deg)"],
+        [923, 0, "scale(0.23) rotate(98deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1233, 1, "scale(1.08) rotate(-4.9deg)", "ease-out"],
+        [1378, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-63.7deg)"]
+      ]
+    },
+    {
+      "file": "09-nameplate.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [17.5, 67.912, 65, 19.175],
+      "cues": [
+        [0, 0, "translate(0%,14%) rotate(0deg)"],
+        [596, 0, "translate(0%,14%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [906, 1, "translate(0%,-0.532%) rotate(0deg)", "ease-out"],
+        [1051, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,11.76%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "10-turn-tab.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.3],
+      "bounds": [36, 82.216, 28, 10.169],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(22deg)"],
+        [801, 0, "scale(0.23) rotate(22deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1111, 1, "scale(1.08) rotate(-1.1deg)", "ease-out"],
+        [1256, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-14.3deg)"]
+      ]
+    }
+  ],
+  "portrait": [24, 18, 52, 56],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 44,
+    "height": 6.1,
+    "color": "#fff6da",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.061,
+    "motionLayer": "09-nameplate.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.3,
+    "width": 16.6,
+    "height": 2.38,
+    "color": "#173761",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "10-turn-tab.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,11%)"],
+    [453, 0, "translate(0%,11%)", "cubic-bezier(.14,.76,.25,1)"],
+    [881, 1, "translate(0%,-0.4%)", "ease-out"],
+    [1026, 1, "none"],
+    [2480, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2870, 0, "translate(0%,11%)"]
+  ]
+}
