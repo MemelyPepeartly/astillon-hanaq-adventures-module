@@ -15,3 +15,7 @@ Owners and GMs can choose a guild insignia for a combatant. An illustrated ename
 Open the actor editor on owner and GM clients. Compare all badge previews, then save a badge and observe a combat turn on both clients. Check inheritance, explicit overrides, long names, existing portraits, interruptions, reduced motion and switching back to a previously saved style.
 
 **NOT RUN — no real Foundry instance.**
+
+## Delivery
+
+Published in [0.14.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.0). Reload connected clients after updating. No reimport is needed. See [publication and live acceptance](tasks.md).
