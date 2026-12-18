@@ -59,18 +59,18 @@
         [
           0,
           0,
-          "rotate(55deg) translateX(14%) scaleY(.69)"
+          "rotate(55deg) translateX(14%) scale(.69)"
         ],
         [
           50,
           0,
-          "rotate(55deg) translateX(14%) scaleY(.69)",
+          "rotate(55deg) translateX(14%) scale(.69)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           565,
           1,
-          "rotate(-7deg) scaleY(1.035)",
+          "rotate(-7deg) scale(1.035)",
           "cubic-bezier(.12,.85,.29,1)"
         ],
         [
@@ -92,7 +92,7 @@
         [
           3090,
           0,
-          "rotate(60deg) translateX(12%) scaleY(.75)"
+          "rotate(60deg) translateX(12%) scale(.75)"
         ]
       ]
     },
@@ -108,18 +108,18 @@
         [
           0,
           0,
-          "translate(38%,7%) rotate(20deg) scaleX(.3)"
+          "translate(38%,7%) rotate(20deg) scale(.3)"
         ],
         [
           105,
           0,
-          "translate(38%,7%) rotate(20deg) scaleX(.3)",
+          "translate(38%,7%) rotate(20deg) scale(.3)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           480,
           1,
-          "translate(-1.1%,-1%) rotate(-4deg) scaleX(1.04)",
+          "translate(-1.1%,-1%) rotate(-4deg) scale(1.04)",
           "cubic-bezier(.12,.85,.29,1)"
         ],
         [
@@ -141,7 +141,7 @@
         [
           3040,
           0,
-          "translate(40%,6%) rotate(28deg) scaleX(.47)"
+          "translate(40%,6%) rotate(28deg) scale(.47)"
         ]
       ]
     },
@@ -306,12 +306,12 @@
         [
           0,
           0,
-          "translate(-40%,7%) rotate(-8deg) skewX(-12deg)"
+          "translate(-40%,7%) rotate(-8deg)"
         ],
         [
           490,
           0,
-          "translate(-40%,7%) rotate(-8deg) skewX(-12deg)",
+          "translate(-40%,7%) rotate(-8deg)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
@@ -355,18 +355,18 @@
         [
           0,
           0,
-          "translateY(-5%) rotate(-16deg) scaleX(.58)"
+          "translateY(-5%) rotate(-16deg) scale(.58)"
         ],
         [
           710,
           0,
-          "translateY(-5%) rotate(-16deg) scaleX(.58)",
+          "translateY(-5%) rotate(-16deg) scale(.58)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           910,
           1,
-          "rotate(2.6deg) scaleX(1.07)",
+          "rotate(2.6deg) scale(1.07)",
           "cubic-bezier(.12,.85,.29,1)"
         ],
         [
@@ -388,7 +388,7 @@
         [
           2650,
           0,
-          "translateY(10%) rotate(15deg) scaleX(.57)"
+          "translateY(10%) rotate(15deg) scale(.57)"
         ]
       ]
     }

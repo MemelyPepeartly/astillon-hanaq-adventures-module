@@ -15,36 +15,44 @@
         [
           0,
           0,
-          "translateY(6%) skewY(-7deg) scaleX(.025)"
+          "translateY(6%)",
+          "linear",
+          "inset(0% 0% 0% 51%)"
         ],
         [
           5,
           0,
-          "translateY(6%) skewY(-7deg) scaleX(.025)",
-          "cubic-bezier(.16,.72,.19,1)"
+          "translateY(6%)",
+          "cubic-bezier(.16,.72,.19,1)",
+          "inset(0% 0% 0% 51%)"
         ],
         [
           320,
           1,
-          "scaleX(1.024) skewY(.55deg)",
-          "ease-out"
+          "scale(1.024)",
+          "ease-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           535,
           1,
           "none",
-          "ease-in-out"
+          "ease-in-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           2700,
           1,
           "none",
-          "ease-in"
+          "ease-in",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           3090,
           0,
-          "translateY(7%) skewY(-7deg) scaleX(.025)"
+          "translateY(7%)",
+          "linear",
+          "inset(0% 0% 0% 51%)"
         ]
       ]
     },
@@ -60,36 +68,44 @@
         [
           0,
           0,
-          "translateY(6%) skewY(7deg) scaleX(.025)"
+          "translateY(6%)",
+          "linear",
+          "inset(0% 49% 0% 0%)"
         ],
         [
           95,
           0,
-          "translateY(6%) skewY(7deg) scaleX(.025)",
-          "cubic-bezier(.16,.72,.19,1)"
+          "translateY(6%)",
+          "cubic-bezier(.16,.72,.19,1)",
+          "inset(0% 49% 0% 0%)"
         ],
         [
           410,
           1,
-          "scaleX(1.03) skewY(-.45deg)",
-          "ease-out"
+          "scale(1.03)",
+          "ease-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           630,
           1,
           "none",
-          "ease-in-out"
+          "ease-in-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           2640,
           1,
           "none",
-          "ease-in"
+          "ease-in",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           3010,
           0,
-          "translateY(7%) skewY(7deg) scaleX(.025)"
+          "translateY(7%)",
+          "linear",
+          "inset(0% 49% 0% 0%)"
         ]
       ]
     },
@@ -353,18 +369,18 @@
         [
           0,
           0,
-          "translateY(-6%) scaleY(.35)"
+          "translateY(-6%) scale(.35)"
         ],
         [
           660,
           0,
-          "translateY(-6%) scaleY(.35)",
+          "translateY(-6%) scale(.35)",
           "cubic-bezier(.16,.72,.19,1)"
         ],
         [
           864,
           1,
-          "translateY(.35%) scaleY(1.08)",
+          "translateY(.35%) scale(1.08)",
           "ease-out"
         ],
         [

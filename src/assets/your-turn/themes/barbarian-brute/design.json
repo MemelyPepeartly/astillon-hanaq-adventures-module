@@ -302,36 +302,44 @@
         [
           0,
           0,
-          "translate(-6%,6%) scale(.48,.12)"
+          "translate(-6%,6%)",
+          "linear",
+          "inset(0% 84% 0% 0%)"
         ],
         [
           605,
           0,
-          "translate(-6%,6%) scale(.48,.12)",
-          "cubic-bezier(.16,.72,.19,1)"
+          "translate(-6%,6%)",
+          "cubic-bezier(.16,.72,.19,1)",
+          "inset(0% 84% 0% 0%)"
         ],
         [
           726,
           1,
-          "translate(.4%,-.5%) scale(1.04,1.08)",
-          "ease-out"
+          "translate(.4%,-.5%) scale(1.06)",
+          "ease-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           917,
           1,
           "none",
-          "ease-in-out"
+          "ease-in-out",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           2450,
           1,
           "none",
-          "ease-in"
+          "ease-in",
+          "inset(0% 0% 0% 0%)"
         ],
         [
           2700,
           0,
-          "translate(8%,-10%) scale(.72,1.15)"
+          "translate(8%,-10%)",
+          "linear",
+          "inset(0% 84% 0% 0%)"
         ]
       ]
     },
@@ -392,18 +400,18 @@
         [
           0,
           0,
-          "translateY(-8%) scaleY(.32)"
+          "translateY(-8%) scale(.32)"
         ],
         [
           684,
           0,
-          "translateY(-8%) scaleY(.32)",
+          "translateY(-8%) scale(.32)",
           "cubic-bezier(.16,.72,.19,1)"
         ],
         [
           870,
           1,
-          "translateY(.5%) scaleY(1.08)",
+          "translateY(.5%) scale(1.08)",
           "ease-out"
         ],
         [

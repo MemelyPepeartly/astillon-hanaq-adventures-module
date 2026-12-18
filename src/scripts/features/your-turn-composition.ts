@@ -1,10 +1,10 @@
-type Cue = [ms: number, opacity: number, transform: string, easing?: string];
+type Cue = [ms: number, opacity: number, transform: string, easing?: string, clipPath?: string];
 
 type DesignLayer = {
   file: string;
   role: "back" | "front";
   motion: string;
-  /** Trimmed sprites use stage percentages. Original padded illustrations fill the stage. */
+  /** Fit trimmed sprites proportionally inside stage percentages. Padded layers fill the stage. */
   bounds?: [left: number, top: number, width: number, height: number];
   angle?: number;
   origin?: [number, number] | string;
@@ -76,8 +76,10 @@ function legacyCues([delay, start, overshoot, exit]: Choreography): Cue[] {
 }
 
 function cueFrames(cues: Cue[], duration: number): Keyframe[] {
-  const frames = cues.map(([ms, opacity, transform, easing]) => ({
+  // Directional reveals uncover a full-size layer without scaling a single axis.
+  const frames = cues.map(([ms, opacity, transform, easing, clipPath]) => ({
     offset: ms / duration, opacity, transform: transform || "none", easing: easing || "linear",
+    ...(clipPath ? { clipPath } : {}),
   }));
   // Without an explicit end, Web Animations interpolates back to the still pose.
   const last = frames[frames.length - 1];
@@ -160,7 +162,7 @@ export function composeTurnStage(
         const [left, top, width, height] = layer.bounds;
         Object.assign(image.style, {
           position: "absolute", left: `${left}%`, top: `${top}%`,
-          width: `${width}%`, height: `${height}%`,
+          width: `${width}%`, height: `${height}%`, objectFit: "contain",
           transform: `rotate(${layer.angle ?? 0}deg)`,
         });
       }

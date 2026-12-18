@@ -43,9 +43,15 @@ The [catalog](../../src/assets/your-turn/themes/index.json) lists the new choice
 | Witch — Patron’s Thread | A spindle twirls and pulls a scarlet thread around thornwood. Feather charms settle with a single swing of a bell. |
 | Wizard — Master of the Written Word | Volumes stack around a celestial globe. A quill sweeps across the page, trailing a line of gold. |
 
+## 0.12.1 correction to FR-022
+
+Keep the native proportions of each class layer while stationary and in motion. Fit trimmed PNGs inside their bounds, position each plate and its text together and preserve the five original padded layouts. Use uniform scaling, rotation and translation. A directional reveal may animate an inset clip on the existing layer. Wizard’s tomes overlap at their original proportions and the quill tracks the gold flourish below the sample portrait’s face.
+
+The change affects the 29 class manifests and shared composition code. It introduces no new image work, timers, settings or actor updates. Existing cancellation, reduced motion, saved selection and fallback rules apply.
+
 ## Real Foundry acceptance
 
-Compare the first five in combat and a held preview. Check the other class entrances, long names, placement, reduced motion and interruptions. Reopen an old actor and verify two viewers still see the original preference.
+Compare the first five in combat and a held preview. Check the other class entrances, long names, placement, reduced motion and interruptions. Inspect Wizard’s books and quill, Ranger’s map and moving labels for distortion. Reopen an old actor and verify two viewers still see the original preference.
 
 **NOT RUN — no real Foundry instance.** The separately rendered art previews show the compositions with the sample portrait.
 

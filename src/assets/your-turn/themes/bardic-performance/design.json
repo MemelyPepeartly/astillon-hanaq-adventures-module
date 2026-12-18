@@ -59,28 +59,28 @@
         [
           0,
           0,
-          "translate(27%,0) scaleX(1.32)"
+          "translate(30%,0%)"
         ],
         [
           50,
           0,
-          "translate(27%,0) scaleX(1.32)"
+          "translate(30%,0%)"
         ],
         [
           165,
           1,
-          "translate(25%,0) scaleX(1.35)"
+          "translate(28%,0%)"
         ],
         [
           245,
           1,
-          "translate(25%,0) scaleX(1.35)",
+          "translate(28%,0%)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           775,
           1,
-          "translate(-1.7%,0) skewX(-2deg)"
+          "translate(-1.7%,0)"
         ],
         [
           1060,
@@ -101,12 +101,12 @@
         [
           2875,
           1,
-          "translate(23%,0) scaleX(1.3)"
+          "translate(28%,0%)"
         ],
         [
           3090,
           0,
-          "translate(27%,-8%) scaleX(1.28)"
+          "translate(30%,-8%)"
         ]
       ]
     },
@@ -122,28 +122,28 @@
         [
           0,
           0,
-          "translate(-27%,0) scaleX(1.3)"
+          "translate(-30%,0%)"
         ],
         [
           45,
           0,
-          "translate(-27%,0) scaleX(1.3)"
+          "translate(-30%,0%)"
         ],
         [
           160,
           1,
-          "translate(-25%,0) scaleX(1.35)"
+          "translate(-28%,0%)"
         ],
         [
           270,
           1,
-          "translate(-25%,0) scaleX(1.35)",
+          "translate(-28%,0%)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           800,
           1,
-          "translate(1.5%,0) skewX(2deg)"
+          "translate(1.5%,0)"
         ],
         [
           1090,
@@ -164,12 +164,12 @@
         [
           2890,
           1,
-          "translate(-23%,0) scaleX(1.3)"
+          "translate(-28%,0%)"
         ],
         [
           3095,
           0,
-          "translate(-27%,-8%) scaleX(1.3)"
+          "translate(-30%,-8%)"
         ]
       ]
     },
@@ -185,12 +185,12 @@
         [
           0,
           0,
-          "translateY(-19%) scaleX(.82)"
+          "translateY(-19%) scale(.82)"
         ],
         [
           45,
           0,
-          "translateY(-19%) scaleX(.82)",
+          "translateY(-19%) scale(.82)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
@@ -381,18 +381,18 @@
         [
           0,
           0,
-          "scaleY(.1) translateY(-3%)"
+          "scale(.1) translateY(-3%)"
         ],
         [
           700,
           0,
-          "scaleY(.1) translateY(-3%)",
+          "scale(.1) translateY(-3%)",
           "cubic-bezier(.16,.82,.26,1)"
         ],
         [
           885,
           1,
-          "scaleY(1.16)",
+          "scale(1.16)",
           "cubic-bezier(.12,.85,.29,1)"
         ],
         [
@@ -414,7 +414,7 @@
         [
           2620,
           0,
-          "scaleY(.12) translateY(-3%)"
+          "scale(.12) translateY(-3%)"
         ]
       ]
     }
