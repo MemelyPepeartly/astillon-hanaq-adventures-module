@@ -1,0 +1,184 @@
+{
+  "id": "bannermanes-crimin-isle",
+  "title": "Crimin Isle",
+  "description": "Iron and Salt",
+  "layers": [
+    {
+      "file": "crimin-isle-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [16.551, 7, 70.898, 72],
+      "cues": [
+        [0, 0, "translate(-7%,-12.42%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,-12.42%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "lightning.png",
+      "role": "back",
+      "motion": "storm",
+      "origin": [26, 25],
+      "bounds": [8.294, 6.5, 35.411, 37],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [379, 0, "scale(0.2) rotate(4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [504, 1, "scale(1.2)"],
+        [664, 0.95, "none"],
+        [1079, 0.3, "scale(0.87)"],
+        [1379, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "crimin-isle-helm.png",
+      "role": "front",
+      "motion": "helm",
+      "origin": [80, 37],
+      "bounds": [66.896, 18.5, 26.208, 37],
+      "angle": 6,
+      "cues": [
+        [0, 0, "translate(0%,-38%) rotate(-18deg) scale(0.84)"],
+        [400, 0, "translate(0%,-38%) rotate(-18deg) scale(0.84)", "ease-in"],
+        [690, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [818, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [960, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(18deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "crimin-isle-cuffs.png",
+      "role": "front",
+      "motion": "cuffs",
+      "origin": [71, 50],
+      "bounds": [65, 48.804, 32, 22.392],
+      "cues": [
+        [0, 0, "translate(0%,-20%) rotate(27deg)"],
+        [790, 0, "translate(0%,-20%) rotate(27deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1085, 1, "rotate(-10.26deg)", "ease-out"],
+        [1230, 1, "none"],
+        [1445, 1, "rotate(3.51deg)", "ease-in-out"],
+        [1775, 1, "rotate(-2.43deg)", "ease-in-out"],
+        [2240, 1, "rotate(1.215deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-20%) rotate(27deg)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "back",
+      "motion": "surf",
+      "origin": [24, 64],
+      "bounds": [6.5, 48.738, 35, 30.523],
+      "cues": [
+        [0, 0, "translate(-27%,3%) rotate(-8deg) scale(0.72)"],
+        [740, 0, "translate(-27%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1260, 1, "none"],
+        [1730, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2180, 0, "translate(27%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "crimin-isle-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [19, 51],
+      "bounds": [0.5, 32.639, 37, 36.722],
+      "cues": [
+        [0, 0, "translate(31%,-42%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(31%,-9%) rotate(0deg) scale(1.424)", "ease-out"],
+        [310, 1, "translate(31%,-12%) rotate(0deg) scale(1.554)"],
+        [448, 1, "translate(31%,-10%) rotate(0deg) scale(1.514)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(-9deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [27, 54],
+      "bounds": [23.232, 50, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-iron.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.671, 63, 19.657],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 36,
+    "height": 6.2,
+    "color": "#fff6e2",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-iron.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#291821",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,-11%) rotate(0deg)"],
+    [479, 0, "translate(0%,-11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [789, 1, "translate(0%,0.418%) rotate(0deg)", "ease-out"],
+    [934, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,-9.24%) rotate(0deg)"]
+  ]
+}

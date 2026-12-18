@@ -1,0 +1,164 @@
+{
+  "id": "bannermanes-house-clef",
+  "title": "House 2 · Clef",
+  "description": "A Winged Refrain",
+  "layers": [
+    {
+      "file": "house-clef-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.351, 9, 67.299, 68],
+      "cues": [
+        [0, 0, "translate(7%,10.26%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,10.26%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "music.png",
+      "role": "back",
+      "motion": "melody",
+      "origin": [28, 38],
+      "bounds": [8.504, 12.5, 38.992, 51],
+      "cues": [
+        [0, 0, "translate(-15%,18%) rotate(-24deg) scale(0.6)"],
+        [353, 0, "translate(-15%,18%) rotate(-24deg) scale(0.6)", "ease-out"],
+        [933, 1, "none"],
+        [2280, 1, "translate(6.3%,-7.56%) rotate(9.6deg) scale(1)"],
+        [2720, 0, "translate(15%,-18%) rotate(24deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "house-clef-note.png",
+      "role": "front",
+      "motion": "note",
+      "origin": [20, 53],
+      "bounds": [6.402, 38, 27.195, 30],
+      "cues": [
+        [0, 0, "translate(12%,20%) rotate(43deg) scale(0.42)"],
+        [666, 0, "translate(12%,20%) rotate(43deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [1110, 1, "translate(-2%,-5%) rotate(-14deg) scale(1)"],
+        [1380, 1, "none"],
+        [1650, 1, "translate(4%,-8%) rotate(10deg) scale(1)"],
+        [1960, 1, "none"],
+        [2260, 1, "translate(4%,-3%) rotate(-8deg) scale(1)"],
+        [2775, 0, "translate(25%,-35%) rotate(41deg) scale(0.73)"]
+      ]
+    },
+    {
+      "file": "blossoms.png",
+      "role": "back",
+      "motion": "petals",
+      "origin": [76, 26],
+      "bounds": [61.057, 10, 29.887, 32],
+      "cues": [
+        [0, 0, "translate(-24%,3%) rotate(-8deg) scale(0.72)"],
+        [941, 0, "translate(-24%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1461, 1, "none"],
+        [1931, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2381, 0, "translate(24%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "house-clef-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [79, 51],
+      "bounds": [61.846, 31.5, 34.307, 39],
+      "cues": [
+        [0, 0, "translate(20%,-25%) rotate(201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(-29%,-10%) rotate(-6deg) scale(1.586)"],
+        [461, 1, "translate(-29%,-10%) rotate(0deg) scale(1.436)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1165, 1, "scale(1.12)"],
+        [1380, 1, "none"],
+        [1690, 1, "scale(1.09)"],
+        [1920, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(84deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [90, 53],
+      "bounds": [86.232, 49, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-violet.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.288, 63, 20.424],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 35,
+    "height": 6.2,
+    "color": "#fff4f9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-violet.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#2d1645",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "bannermanes-why",
+  "title": "Why",
+  "description": "A Sudden Answer",
+  "layers": [
+    {
+      "file": "why-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [18.256, 9, 67.487, 68],
+      "cues": [
+        [0, 0, "none", "linear", "inset(80% 0% 0% 0%)"],
+        [247, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(80% 0% 0% 0%)"],
+        [783, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [928, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2900, 0, "none", "linear", "inset(80% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "grimoire.png",
+      "role": "front",
+      "motion": "book",
+      "origin": [78, 58],
+      "bounds": [60, 42.206, 36, 31.588],
+      "cues": [
+        [0, 0, "translate(10%,13%) rotate(14deg)"],
+        [487, 0, "translate(10%,13%) rotate(14deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [797, 1, "translate(-0.38%,-0.494%) rotate(-0.91deg)", "ease-out"],
+        [942, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(8.4%,10.92%) rotate(-8.96deg)"]
+      ]
+    },
+    {
+      "file": "lightning.png",
+      "role": "front",
+      "motion": "flash",
+      "origin": [77, 34],
+      "bounds": [51.638, 7.5, 50.724, 53],
+      "angle": -15,
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [657, 0, "scale(0.2) rotate(20deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [782, 1, "scale(1.2)"],
+        [942, 0.95, "none"],
+        [1357, 0.3, "scale(0.87)"],
+        [1657, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "why-bolt.png",
+      "role": "front",
+      "motion": "bolt",
+      "origin": [78, 33],
+      "bounds": [68.388, 14.5, 19.225, 37],
+      "cues": [
+        [0, 0, "translate(2%,-6%)", "linear", "inset(0% 0% 96% 0%)"],
+        [949, 0, "translate(2%,-6%)", "linear", "inset(0% 0% 96% 0%)"],
+        [1048, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1124, 0.2, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1173, 1, "scale(1.12)", "linear", "inset(0% 0% 0% 0%)"],
+        [1310, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2400, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2630, 0, "translate(0%,-9%)", "linear", "inset(0% 0% 96% 0%)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "insight",
+      "origin": [78, 41],
+      "bounds": [65.827, 24, 24.346, 34],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1170, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1354, 1, "none"],
+        [1590, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2090, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "why-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 52],
+      "bounds": [2.14, 34, 35.721, 36],
+      "cues": [
+        [0, 0, "translate(30%,1%) rotate(-38deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-11%) rotate(2deg) scale(1.676)", "ease-out"],
+        [445, 1, "translate(30%,-11%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(38deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [20, 50],
+      "bounds": [16.232, 46, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1210, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1353, 1, "scale(1.2)"],
+        [1522, 1, "none"],
+        [1780, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-violet.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.288, 63, 20.424],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 35,
+    "height": 6.2,
+    "color": "#fff4f9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-violet.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#2d1645",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

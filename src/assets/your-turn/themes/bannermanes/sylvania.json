@@ -1,0 +1,176 @@
+{
+  "id": "bannermanes-sylvania",
+  "title": "Sylvania",
+  "description": "Blade of the Grove",
+  "layers": [
+    {
+      "file": "sylvania-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [17.847, 8.5, 68.307, 69],
+      "cues": [
+        [0, 0, "translate(-7%,-12.96%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,-12.96%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "breeze.png",
+      "role": "back",
+      "motion": "grove",
+      "origin": [76, 40],
+      "bounds": [54.251, 18, 43.497, 44],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-32deg) scale(0.48)"],
+        [240, 0, "translate(0%,0%) rotate(-32deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [730, 1, "none"],
+        [2470, 1, "rotate(32deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(64deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "longsword.png",
+      "role": "front",
+      "motion": "sword",
+      "origin": [78, 40],
+      "bounds": [64.13, 12, 27.741, 56],
+      "cues": [
+        [0, 0, "translate(0%,-42%) rotate(-17deg) scale(0.84)"],
+        [489, 0, "translate(0%,-42%) rotate(-17deg) scale(0.84)", "ease-in"],
+        [779, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [907, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [1049, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(17deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "leaves.png",
+      "role": "front",
+      "motion": "bud",
+      "origin": [78, 56],
+      "bounds": [59, 46.525, 38, 18.951],
+      "cues": [
+        [0, 0, "translate(-5%,20%) rotate(-29deg) scale(0.6)"],
+        [809, 0, "translate(-5%,20%) rotate(-29deg) scale(0.6)", "ease-out"],
+        [1389, 1, "none"],
+        [2280, 1, "translate(2.1%,-8.4%) rotate(11.6deg) scale(1)"],
+        [2720, 0, "translate(5%,-20%) rotate(29deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "lily.png",
+      "role": "front",
+      "motion": "flower",
+      "origin": [80, 61],
+      "bounds": [69, 50.144, 22, 21.713],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-91deg)"],
+        [1184, 0, "scale(0.23) rotate(-91deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1494, 1, "scale(1.08) rotate(4.55deg)", "ease-out"],
+        [1639, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(59.15deg)"]
+      ]
+    },
+    {
+      "file": "sylvania-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 50],
+      "bounds": [6.373, 31.5, 27.254, 37],
+      "cues": [
+        [0, 0, "translate(30%,-33%) rotate(-11deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-9%) rotate(2deg) scale(1.634)", "ease-out"],
+        [445, 1, "translate(30%,-9%) rotate(0deg) scale(1.514)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(11deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 36],
+      "bounds": [24.232, 32, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1210, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1353, 1, "scale(1.2)"],
+        [1522, 1, "none"],
+        [1780, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

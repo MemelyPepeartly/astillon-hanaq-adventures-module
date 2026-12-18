@@ -1,0 +1,185 @@
+{
+  "id": "bannermanes-stratham",
+  "title": "Stratham",
+  "description": "In the Balance",
+  "layers": [
+    {
+      "file": "stratham-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.177, 9, 67.646, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "stratham-balance.png",
+      "role": "front",
+      "motion": "balance",
+      "origin": [23, 28],
+      "bounds": [2.5, 19.825, 41, 10.35],
+      "cues": [
+        [0, 0, "rotate(-30deg)", "linear"],
+        [317, 0, "rotate(-30deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [898, 1, "rotate(25deg)", "ease-in-out"],
+        [1380, 1, "rotate(-16deg)", "ease-in-out"],
+        [1680, 1, "rotate(8deg)", "linear"],
+        [2010, 1, "rotate(0deg)", "linear"],
+        [2470, 1, "rotate(0deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "rotate(30deg)", "linear"]
+      ]
+    },
+    {
+      "file": "pan.png",
+      "role": "front",
+      "motion": "scale",
+      "origin": [36, 41],
+      "bounds": [26.693, 29, 18.614, 24],
+      "cues": [
+        [0, 0, "translate(-1.742%,-6.5%)", "linear"],
+        [317, 0, "translate(-1.742%,-6.5%)", "cubic-bezier(.14,.76,.25,1)"],
+        [898, 1, "translate(-1.218%,5.494%)", "ease-in-out"],
+        [1380, 1, "translate(-0.504%,-3.583%)", "ease-in-out"],
+        [1680, 1, "translate(-0.127%,1.809%)", "linear"],
+        [2010, 1, "translate(0%,0%)", "linear"],
+        [2470, 1, "translate(0%,0%)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(-1.742%,6.5%)", "linear"]
+      ]
+    },
+    {
+      "file": "pan.png",
+      "role": "front",
+      "motion": "scale",
+      "origin": [10, 41],
+      "bounds": [0.693, 29, 18.614, 24],
+      "cues": [
+        [0, 0, "translate(1.742%,6.5%)", "linear"],
+        [317, 0, "translate(1.742%,6.5%)", "cubic-bezier(.14,.76,.25,1)"],
+        [898, 1, "translate(1.218%,-5.494%)", "ease-in-out"],
+        [1380, 1, "translate(0.504%,3.583%)", "ease-in-out"],
+        [1680, 1, "translate(0.127%,-1.809%)", "linear"],
+        [2010, 1, "translate(0%,0%)", "linear"],
+        [2470, 1, "translate(0%,0%)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(1.742%,-6.5%)", "linear"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "dust",
+      "origin": [24, 52],
+      "bounds": [14.691, 39, 18.617, 26],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1810, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1994, 1, "none"],
+        [2230, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2730, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "stratham-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 53],
+      "bounds": [61.5, 34.653, 37, 36.693],
+      "cues": [
+        [0, 0, "translate(-30%,-44%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(-30%,-11%) rotate(0deg) scale(1.424)", "ease-out"],
+        [310, 1, "translate(-30%,-14%) rotate(0deg) scale(1.554)"],
+        [448, 1, "translate(-30%,-12%) rotate(0deg) scale(1.514)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1150, 1, "rotate(-10deg)"],
+        [1430, 1, "rotate(5deg)"],
+        [1650, 1, "rotate(-2deg)"],
+        [1900, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(14deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 46],
+      "bounds": [68.232, 42, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-sea.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.583, 63, 19.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#f6fdff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "plate-sea.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#19304d",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

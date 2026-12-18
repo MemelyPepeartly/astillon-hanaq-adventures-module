@@ -1,0 +1,179 @@
+{
+  "id": "bannermanes-windertrot",
+  "title": "Windertrot",
+  "description": "Fire in the Pass",
+  "layers": [
+    {
+      "file": "windertrot-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 42],
+      "bounds": [18, 8.271, 68, 67.457],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "snowdrift.png",
+      "role": "back",
+      "motion": "snow",
+      "origin": [26, 26],
+      "bounds": [3.5, 10.363, 45, 31.275],
+      "cues": [
+        [0, 0, "translate(-36%,3%) rotate(-8deg) scale(0.72)"],
+        [334, 0, "translate(-36%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [854, 1, "none"],
+        [1324, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [1774, 0, "translate(36%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "flame.png",
+      "role": "back",
+      "motion": "fire",
+      "origin": [77, 46],
+      "bounds": [63.933, 21.5, 26.133, 49],
+      "cues": [
+        [0, 0, "scale(0.16)"],
+        [958, 0, "scale(0.16)", "cubic-bezier(.14,.76,.25,1)"],
+        [1248, 1, "scale(1.17)", "ease-out"],
+        [1393, 1, "none"],
+        [1730, 1, "translate(1%,-2%) rotate(6deg) scale(1.1)"],
+        [2340, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2730, 0, "scale(0.22)"]
+      ]
+    },
+    {
+      "file": "windertrot-axe.png",
+      "role": "front",
+      "motion": "axe",
+      "origin": [75, 62],
+      "bounds": [59.629, 18, 34.742, 48],
+      "angle": 15,
+      "cues": [
+        [0, 0, "translate(0%,-7%) rotate(-95deg) scale(0.61)"],
+        [469, 0, "translate(0%,-7%) rotate(-95deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)"],
+        [745, 1, "rotate(-95deg)", "ease-in"],
+        [964, 1, "rotate(7deg)", "ease-out"],
+        [1084, 1, "rotate(-9deg)"],
+        [1179, 1, "none"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,-9%) rotate(-95deg) scale(0.5)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "embers",
+      "origin": [78, 43],
+      "bounds": [62.605, 21.5, 30.79, 43],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1101, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1285, 1, "none"],
+        [1521, 0.84, "translate(-3.15%,-7.2%) rotate(4deg) scale(1.08)"],
+        [2021, 0, "translate(-7%,-18%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "windertrot-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 51],
+      "bounds": [4.486, 31.5, 31.027, 39],
+      "cues": [
+        [0, 0, "translate(-19%,-25%) rotate(-201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(30%,-10%) rotate(6deg) scale(1.586)"],
+        [461, 1, "translate(30%,-10%) rotate(0deg) scale(1.436)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(29deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 47],
+      "bounds": [24.232, 43, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1370, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1513, 1, "scale(1.2)"],
+        [1682, 1, "none"],
+        [1940, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.5],
+      "bounds": [35.5, 83.03, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.09,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

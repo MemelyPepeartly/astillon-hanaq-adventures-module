@@ -1,0 +1,184 @@
+{
+  "id": "bannermanes-mimelm-psychic",
+  "title": "Mimelm Psychic Division",
+  "description": "A Thought in Orbit",
+  "layers": [
+    {
+      "file": "mimelm-psychic-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.178, 9, 67.643, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "aerilon-orrery.png",
+      "role": "back",
+      "motion": "orbit",
+      "origin": [49, 41],
+      "bounds": [12, 4.751, 74, 72.497],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-48deg) scale(0.48)"],
+        [242, 0, "translate(0%,0%) rotate(-48deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [732, 1, "none"],
+        [2470, 1, "rotate(48deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(96deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "orb.png",
+      "role": "back",
+      "motion": "thought",
+      "origin": [23, 46],
+      "bounds": [3.5, 27.133, 39, 37.735],
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [370, 0, "scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [610, 1, "scale(1.13)", "ease-out"],
+        [755, 1, "none"],
+        [1200, 1, "scale(1.1)", "ease-in-out"],
+        [1390, 1, "none", "ease-in-out"],
+        [1825, 1, "scale(1.1)", "ease-in-out"],
+        [2015, 1, "none", "ease-in-out"],
+        [2600, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2990, 0, "scale(0.45)"]
+      ]
+    },
+    {
+      "file": "mimelm-psychic-focus.png",
+      "role": "front",
+      "motion": "focus",
+      "origin": [22, 45],
+      "bounds": [8.947, 29.5, 26.105, 31],
+      "cues": [
+        [0, 0, "translate(-17%,19%) rotate(-87deg) scale(0.32)"],
+        [417, 0, "translate(-17%,19%) rotate(-87deg) scale(0.32)", "cubic-bezier(.14,.76,.25,1)"],
+        [865, 1, "none"],
+        [1190, 1, "translate(-1%,-5%) rotate(12deg) scale(1.12)"],
+        [1550, 1, "none"],
+        [1825, 1, "translate(1%,-4%) rotate(-11deg) scale(1.08)"],
+        [2240, 1, "none"],
+        [2670, 0, "translate(25%,-25%) rotate(125deg) scale(0.13)"]
+      ]
+    },
+    {
+      "file": "lightning.png",
+      "role": "back",
+      "motion": "surge",
+      "origin": [71, 23],
+      "bounds": [55.209, 6.5, 31.583, 33],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [924, 0, "scale(0.2) rotate(8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1049, 1, "scale(1.2)"],
+        [1209, 0.95, "none"],
+        [1624, 0.3, "scale(0.87)"],
+        [1924, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "mimelm-psychic-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 54],
+      "bounds": [62.5, 40.247, 35, 27.507],
+      "cues": [
+        [0, 0, "translate(19%,-28%) rotate(201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(-30%,-13%) rotate(-6deg) scale(1.75)"],
+        [461, 1, "translate(-30%,-13%) rotate(0deg) scale(1.6)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-101deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 44],
+      "bounds": [68.232, 40, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1665, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1808, 1, "scale(1.2)"],
+        [1977, 1, "none"],
+        [2235, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-violet.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.288, 63, 20.424],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 35,
+    "height": 6.2,
+    "color": "#fff4f9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.09,
+    "motionLayer": "plate-violet.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#2d1645",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "scale(0.56)"],
+    [500, 0, "scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+    [810, 1, "scale(1.04)", "ease-out"],
+    [955, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "scale(0.6)"]
+  ]
+}

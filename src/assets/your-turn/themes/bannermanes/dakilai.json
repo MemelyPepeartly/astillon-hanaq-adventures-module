@@ -1,0 +1,183 @@
+{
+  "id": "bannermanes-dakilai",
+  "title": "Dakilai",
+  "description": "A Lucky Throw",
+  "layers": [
+    {
+      "file": "dakilai-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 44],
+      "bounds": [13.561, 9, 68.877, 70],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "streamer.png",
+      "role": "back",
+      "motion": "silk",
+      "origin": [28, 28],
+      "bounds": [4, 16.064, 48, 23.872],
+      "cues": [
+        [0, 0, "translate(-36%,-6%) rotate(-20deg)"],
+        [343, 0, "translate(-36%,-6%) rotate(-20deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [653, 1, "translate(1.368%,0.228%) rotate(1.3deg)", "ease-out"],
+        [798, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-30.24%,-5.04%) rotate(12.8deg)"]
+      ]
+    },
+    {
+      "file": "dakilai-onyx.png",
+      "role": "front",
+      "motion": "onyx",
+      "origin": [19, 39],
+      "bounds": [7.124, 26, 23.752, 26],
+      "angle": -15,
+      "cues": [
+        [0, 0, "translate(-30%,-17%) rotate(-195deg) scale(0.4)"],
+        [603, 0, "translate(-30%,-17%) rotate(-195deg) scale(0.4)"],
+        [888, 1, "translate(-13%,4%) rotate(-70deg) scale(1.02)", "ease-out"],
+        [1045, 1, "translate(-6%,-6%) rotate(-37deg) scale(1)"],
+        [1215, 1, "translate(-2%,1%) rotate(-12deg) scale(1)"],
+        [1356, 1, "none"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2800, 0, "translate(22%,15%) rotate(108deg) scale(0.65)"]
+      ]
+    },
+    {
+      "file": "dakilai-ivory.png",
+      "role": "front",
+      "motion": "ivory",
+      "origin": [25, 58],
+      "bounds": [13.067, 45, 23.865, 26],
+      "angle": 14,
+      "cues": [
+        [0, 0, "translate(30%,-17%) rotate(195deg) scale(0.4)"],
+        [846, 0, "translate(30%,-17%) rotate(195deg) scale(0.4)"],
+        [1131, 1, "translate(13%,4%) rotate(70deg) scale(1.02)", "ease-out"],
+        [1288, 1, "translate(6%,-6%) rotate(37deg) scale(1)"],
+        [1458, 1, "translate(2%,1%) rotate(12deg) scale(1)"],
+        [1599, 1, "none"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2800, 0, "translate(-22%,15%) rotate(-108deg) scale(0.65)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "jackpot",
+      "origin": [25, 40],
+      "bounds": [11.753, 21.5, 26.494, 37],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1370, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1554, 1, "none"],
+        [1790, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2290, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "dakilai-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 52],
+      "bounds": [62, 39.226, 36, 25.548],
+      "angle": 10,
+      "cues": [
+        [0, 0, "translate(19%,-26%) rotate(201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(-30%,-11%) rotate(-6deg) scale(1.706)"],
+        [461, 1, "translate(-30%,-11%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-169deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [87, 46],
+      "bounds": [83.232, 42, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(16%,0%) rotate(-6deg)"],
+        [530, 0, "translate(16%,0%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [840, 1, "translate(-0.608%,0%) rotate(0.39deg)", "ease-out"],
+        [985, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(13.44%,0%) rotate(3.84deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.53, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

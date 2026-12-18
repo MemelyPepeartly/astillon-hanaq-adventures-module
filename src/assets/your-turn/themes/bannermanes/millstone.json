@@ -1,0 +1,183 @@
+{
+  "id": "bannermanes-millstone",
+  "title": "Millstone",
+  "description": "The Turning Mill",
+  "layers": [
+    {
+      "file": "millstone-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [18, 9.172, 68, 67.656],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "gear.png",
+      "role": "back",
+      "motion": "wheel",
+      "origin": [78, 46],
+      "bounds": [58, 26.105, 40, 39.79],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-117deg) scale(0.48)"],
+        [305, 0, "translate(0%,0%) rotate(-117deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [795, 1, "none"],
+        [2470, 1, "rotate(117deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(234deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "wheat.png",
+      "role": "front",
+      "motion": "wheat",
+      "origin": [65, 71],
+      "bounds": [56.121, 26, 39.759, 46],
+      "angle": -13,
+      "cues": [
+        [0, 0, "translate(0%,15%) rotate(28deg)"],
+        [645, 0, "translate(0%,15%) rotate(28deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [940, 1, "rotate(-10.64deg)", "ease-out"],
+        [1085, 1, "none"],
+        [1300, 1, "rotate(3.64deg)", "ease-in-out"],
+        [1630, 1, "rotate(-2.52deg)", "ease-in-out"],
+        [2095, 1, "rotate(1.26deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,15%) rotate(28deg)"]
+      ]
+    },
+    {
+      "file": "wheat.png",
+      "role": "front",
+      "motion": "harvest",
+      "origin": [73, 68],
+      "bounds": [66.01, 35.5, 31.98, 37],
+      "angle": 15,
+      "cues": [
+        [0, 0, "translate(0%,12%) rotate(-34deg)"],
+        [785, 0, "translate(0%,12%) rotate(-34deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1080, 1, "rotate(12.92deg)", "ease-out"],
+        [1225, 1, "none"],
+        [1440, 1, "rotate(-4.42deg)", "ease-in-out"],
+        [1770, 1, "rotate(3.06deg)", "ease-in-out"],
+        [2235, 1, "rotate(-1.53deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,12%) rotate(-34deg)"]
+      ]
+    },
+    {
+      "file": "leaves.png",
+      "role": "back",
+      "motion": "chaff",
+      "origin": [20, 25],
+      "bounds": [2, 16.023, 36, 17.953],
+      "cues": [
+        [0, 0, "translate(-20%,3%) rotate(-8deg) scale(0.72)"],
+        [835, 0, "translate(-20%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1355, 1, "none"],
+        [1825, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2275, 0, "translate(20%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "millstone-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 50],
+      "bounds": [8.829, 30.5, 22.343, 39],
+      "cues": [
+        [0, 0, "translate(30%,3%) rotate(-20deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-9%) rotate(2deg) scale(1.556)", "ease-out"],
+        [445, 1, "translate(30%,-9%) rotate(0deg) scale(1.436)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(20deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 40],
+      "bounds": [24.232, 36, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

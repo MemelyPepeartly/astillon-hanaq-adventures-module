@@ -1,0 +1,180 @@
+{
+  "id": "bannermanes-pendal",
+  "title": "Pendal",
+  "description": "A Mask at Dusk",
+  "layers": [
+    {
+      "file": "pendal-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [19.03, 9, 65.939, 68],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "left-curtain.png",
+      "role": "back",
+      "motion": "west-drape",
+      "origin": [49, 12],
+      "bounds": [9.299, 8, 45.401, 46],
+      "cues": [
+        [0, 0, "translate(18%,0%) rotate(4deg)"],
+        [296, 0, "translate(18%,0%) rotate(4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [606, 1, "translate(-0.684%,0%) rotate(-0.26deg)", "ease-out"],
+        [751, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(15.12%,0%) rotate(-2.56deg)"]
+      ]
+    },
+    {
+      "file": "right-curtain.png",
+      "role": "back",
+      "motion": "east-drape",
+      "origin": [51, 12],
+      "bounds": [45.24, 8, 45.52, 46],
+      "cues": [
+        [0, 0, "translate(-18%,0%) rotate(-4deg)"],
+        [296, 0, "translate(-18%,0%) rotate(-4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [606, 1, "translate(0.684%,0%) rotate(0.26deg)", "ease-out"],
+        [751, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-15.12%,0%) rotate(2.56deg)"]
+      ]
+    },
+    {
+      "file": "pendal-drop.png",
+      "role": "front",
+      "motion": "drop",
+      "origin": [80, 28],
+      "bounds": [74.066, 28, 11.867, 40],
+      "cues": [
+        [0, 0, "translate(0%,-19%) rotate(42deg)"],
+        [573, 0, "translate(0%,-19%) rotate(42deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [868, 1, "rotate(-15.96deg)", "ease-out"],
+        [1013, 1, "none"],
+        [1228, 1, "rotate(5.46deg)", "ease-in-out"],
+        [1558, 1, "rotate(-3.78deg)", "ease-in-out"],
+        [2023, 1, "rotate(1.89deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-19%) rotate(42deg)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "dust",
+      "origin": [78, 48],
+      "bounds": [64.753, 29.5, 26.494, 37],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1372, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1556, 1, "none"],
+        [1792, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2292, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "pendal-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [21, 51],
+      "bounds": [2, 33.675, 38, 34.65],
+      "angle": -7,
+      "cues": [
+        [0, 0, "translate(29%,2%) rotate(-33deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(29%,-10%) rotate(2deg) scale(1.594)", "ease-out"],
+        [445, 1, "translate(29%,-10%) rotate(0deg) scale(1.474)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(33deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [29, 46],
+      "bounds": [25.232, 42, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-violet.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.288, 63, 20.424],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 35,
+    "height": 6.2,
+    "color": "#fff4f9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-violet.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#2d1645",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,6%) rotate(-6deg)"],
+    [472, 0, "translate(6%,6%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [782, 1, "translate(-0.228%,-0.228%) rotate(0.39deg)", "ease-out"],
+    [927, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(5.04%,5.04%) rotate(3.84deg)"]
+  ]
+}

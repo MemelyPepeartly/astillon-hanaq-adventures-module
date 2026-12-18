@@ -1,0 +1,165 @@
+{
+  "id": "bannermanes-holbeck",
+  "title": "Holbeck",
+  "description": "The Last Brushstroke",
+  "layers": [
+    {
+      "file": "holbeck-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 42],
+      "bounds": [14, 8, 68, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "sword.png",
+      "role": "back",
+      "motion": "blade",
+      "origin": [27, 41],
+      "bounds": [3.02, 16.5, 47.96, 49],
+      "angle": -25,
+      "cues": [
+        [0, 0, "translate(-32%,29%) rotate(-20deg)"],
+        [306, 0, "translate(-32%,29%) rotate(-20deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [616, 1, "translate(1.216%,-1.102%) rotate(1.3deg)", "ease-out"],
+        [761, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-26.88%,24.36%) rotate(12.8deg)"]
+      ]
+    },
+    {
+      "file": "streamer.png",
+      "role": "front",
+      "motion": "color",
+      "origin": [24, 53],
+      "bounds": [2.5, 42.307, 43, 21.385],
+      "angle": -6,
+      "cues": [
+        [0, 0, "none", "linear", "inset(0% 100% 0% 0%)"],
+        [807, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(0% 100% 0% 0%)"],
+        [1258, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1403, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2840, 0, "none", "linear", "inset(0% 100% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "holbeck-brush.png",
+      "role": "front",
+      "motion": "brush",
+      "origin": [22, 37],
+      "bounds": [6.811, 19.5, 30.377, 35],
+      "cues": [
+        [0, 0, "translate(8%,-36%) rotate(23deg) scale(0.6)"],
+        [400, 0, "translate(8%,-36%) rotate(23deg) scale(0.6)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-4%,6%) rotate(-34deg) scale(1)"],
+        [1250, 1, "translate(27%,0%) rotate(11deg) scale(1)"],
+        [1650, 1, "none"],
+        [2440, 1, "none"],
+        [2850, 0, "translate(-18%,18%) rotate(54deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "holbeck-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 51],
+      "bounds": [62, 33.493, 36, 35.015],
+      "cues": [
+        [0, 0, "translate(-30%,2%) rotate(27deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(-30%,-10%) rotate(-2deg) scale(1.676)", "ease-out"],
+        [445, 1, "translate(-30%,-10%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-27deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 47],
+      "bounds": [68.232, 43, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(18%,0%) rotate(0deg)"],
+        [550, 0, "translate(18%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [860, 1, "translate(-0.684%,0%) rotate(0deg)", "ease-out"],
+        [1005, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(15.12%,0%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.53, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

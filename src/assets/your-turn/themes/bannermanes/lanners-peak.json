@@ -1,0 +1,186 @@
+{
+  "id": "bannermanes-lanners-peak",
+  "title": "Lanner’s Peak",
+  "description": "The Serpent Rises",
+  "layers": [
+    {
+      "file": "lanners-peak-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [13.55, 8, 68.901, 70],
+      "cues": [
+        [0, 0, "translate(7%,14.04%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,14.04%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-left-wing.png",
+      "role": "back",
+      "motion": "left-wing",
+      "origin": [46, 48],
+      "bounds": [6.136, 7.5, 41.728, 43],
+      "cues": [
+        [0, 0, "rotate(-36deg)"],
+        [294, 0, "rotate(-36deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [606, 1, "rotate(12.24deg)", "ease-out"],
+        [751, 1, "none"],
+        [1004, 1, "rotate(-5.4deg)", "ease-in-out"],
+        [1304, 1, "rotate(3.06deg)"],
+        [1664, 1, "rotate(-0.9deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(36deg)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-right-wing.png",
+      "role": "back",
+      "motion": "right-wing",
+      "origin": [54, 48],
+      "bounds": [51.962, 7.5, 42.075, 43],
+      "cues": [
+        [0, 0, "rotate(36deg)"],
+        [294, 0, "rotate(36deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [606, 1, "rotate(-12.24deg)", "ease-out"],
+        [751, 1, "none"],
+        [1004, 1, "rotate(5.4deg)", "ease-in-out"],
+        [1304, 1, "rotate(-3.06deg)"],
+        [1664, 1, "rotate(0.9deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(-36deg)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-serpent.png",
+      "role": "front",
+      "motion": "serpent",
+      "origin": [17, 68],
+      "bounds": [10.508, 23, 20.984, 48],
+      "cues": [
+        [0, 0, "translate(0%,13%) rotate(14deg)", "linear", "inset(71% 0% 0% 0%)"],
+        [470, 0, "translate(0%,13%) rotate(14deg)", "cubic-bezier(.14,.76,.25,1)", "inset(71% 0% 0% 0%)"],
+        [765, 1, "rotate(-5.32deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [910, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1125, 1, "rotate(1.82deg)", "ease-in-out", "inset(0% 0% 0% 0%)"],
+        [1455, 1, "rotate(-1.26deg)", "ease-in-out", "inset(0% 0% 0% 0%)"],
+        [1920, 1, "rotate(0.63deg)", "ease-in-out", "inset(0% 0% 0% 0%)"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2920, 0, "translate(0%,13%) rotate(14deg)", "linear", "inset(71% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "cloud.png",
+      "role": "back",
+      "motion": "mist",
+      "origin": [21, 62],
+      "bounds": [5, 50.522, 32, 22.957],
+      "cues": [
+        [0, 0, "translate(12%,-1%) rotate(0deg) scale(0.6)"],
+        [685, 0, "translate(12%,-1%) rotate(0deg) scale(0.6)", "ease-out"],
+        [1265, 1, "none"],
+        [2280, 1, "translate(-5.04%,0.42%) rotate(0deg) scale(1)"],
+        [2720, 0, "translate(-12%,1%) rotate(0deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 48],
+      "bounds": [64.21, 27, 31.581, 42],
+      "cues": [
+        [0, 0, "translate(-83%,16%) rotate(-34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(-37%,-8%) rotate(-5deg) scale(1.333)"],
+        [447, 1, "translate(-30%,-9%) rotate(0deg) scale(1.293)", "ease-in-out"],
+        [625, 1, "translate(-16.8%,-12%) rotate(8deg) scale(1.25)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-8deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 33],
+      "bounds": [68.232, 29, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1570, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1713, 1, "scale(1.2)"],
+        [1882, 1, "none"],
+        [2140, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-teal.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 65.301, 63, 24.398],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 79.3,
+    "width": 32,
+    "height": 6.2,
+    "color": "#e3ffff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-teal.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#0d3948",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

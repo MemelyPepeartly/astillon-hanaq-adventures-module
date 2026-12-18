@@ -1,0 +1,184 @@
+{
+  "id": "bannermanes-bellmare",
+  "title": "Bellmare",
+  "description": "The Island Bell",
+  "layers": [
+    {
+      "file": "bellmare-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.434, 9, 67.133, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "bellmare-beacon.png",
+      "role": "back",
+      "motion": "beacon",
+      "origin": [29, 39],
+      "bounds": [12.683, 11, 32.634, 56],
+      "cues": [
+        [0, 0, "none", "linear", "inset(70% 0% 0% 0%)"],
+        [260, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(70% 0% 0% 0%)"],
+        [680, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [825, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2890, 0, "none", "linear", "inset(70% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "bellmare-palm.png",
+      "role": "front",
+      "motion": "palm",
+      "origin": [30, 70],
+      "bounds": [3.174, 31.5, 35.652, 41],
+      "cues": [
+        [0, 0, "translate(0%,12%) rotate(27deg)"],
+        [459, 0, "translate(0%,12%) rotate(27deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [754, 1, "rotate(-10.26deg)", "ease-out"],
+        [899, 1, "none"],
+        [1114, 1, "rotate(3.51deg)", "ease-in-out"],
+        [1444, 1, "rotate(-2.43deg)", "ease-in-out"],
+        [1909, 1, "rotate(1.215deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,12%) rotate(27deg)"]
+      ]
+    },
+    {
+      "file": "bell.png",
+      "role": "back",
+      "motion": "chime",
+      "origin": [79, 15],
+      "bounds": [65.472, 13.5, 17.056, 21],
+      "cues": [
+        [0, 0, "rotate(45deg)"],
+        [688, 0, "rotate(45deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1000, 1, "rotate(-15.3deg)", "ease-out"],
+        [1145, 1, "none"],
+        [1398, 1, "rotate(6.75deg)", "ease-in-out"],
+        [1698, 1, "rotate(-3.825deg)"],
+        [2058, 1, "rotate(1.125deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(-45deg)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "front",
+      "motion": "shore",
+      "origin": [24, 65],
+      "bounds": [10, 52.791, 28, 24.419],
+      "cues": [
+        [0, 0, "translate(-23%,3%) rotate(-8deg) scale(0.72)"],
+        [930, 0, "translate(-23%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1450, 1, "none"],
+        [1920, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2370, 0, "translate(23%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "bellmare-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 54],
+      "bounds": [62.622, 36, 34.756, 36],
+      "angle": 3,
+      "cues": [
+        [0, 0, "translate(-83%,10%) rotate(-34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(-37%,-14%) rotate(-5deg) scale(1.556)"],
+        [447, 1, "translate(-30%,-15%) rotate(0deg) scale(1.516)", "ease-in-out"],
+        [625, 1, "translate(-16.8%,-18%) rotate(8deg) scale(1.25)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(26deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 44],
+      "bounds": [68.232, 40, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-sea.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.583, 63, 19.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#f6fdff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-sea.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#19304d",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-10%,0%) rotate(0deg)"],
+    [473, 0, "translate(-10%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [783, 1, "translate(0.38%,0%) rotate(0deg)", "ease-out"],
+    [928, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(-8.4%,0%) rotate(0deg)"]
+  ]
+}

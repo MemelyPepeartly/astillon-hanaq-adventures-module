@@ -1,0 +1,163 @@
+{
+  "id": "bannermanes-basin-sage",
+  "title": "Basin Sage",
+  "description": "The Three Windows",
+  "layers": [
+    {
+      "file": "basin-sage-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [19.931, 10.5, 64.138, 65],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "basin-sage-tower.png",
+      "role": "back",
+      "motion": "tower",
+      "origin": [76, 38],
+      "bounds": [55.231, 8, 41.538, 60],
+      "cues": [
+        [0, 0, "none", "linear", "inset(69% 0% 0% 0%)"],
+        [240, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(69% 0% 0% 0%)"],
+        [904, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1049, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2520, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2910, 0, "none", "linear", "inset(69% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "grimoire.png",
+      "role": "front",
+      "motion": "folio",
+      "origin": [79, 56],
+      "bounds": [61.5, 40.645, 35, 30.711],
+      "cues": [
+        [0, 0, "translate(0%,14%) rotate(9deg) scale(0.26)"],
+        [780, 0, "translate(0%,14%) rotate(9deg) scale(0.26)", "cubic-bezier(.14,.76,.25,1)"],
+        [1135, 1, "scale(1.1)", "ease-out"],
+        [1280, 1, "none"],
+        [1670, 1, "translate(0%,-3%)"],
+        [2440, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2830, 0, "translate(0%,-11%) rotate(16deg) scale(0.3)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "motes",
+      "origin": [76, 28],
+      "bounds": [64.901, 12.5, 22.198, 31],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [925, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1109, 1, "none"],
+        [1345, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [1845, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "basin-sage-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [19, 48],
+      "bounds": [4.431, 27.5, 29.137, 41],
+      "cues": [
+        [0, 0, "translate(31%,-39%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(31%,-6%) rotate(0deg) scale(1.276)", "ease-out"],
+        [310, 1, "translate(31%,-9%) rotate(0deg) scale(1.406)"],
+        [448, 1, "translate(31%,-7%) rotate(0deg) scale(1.366)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(8deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [27, 34],
+      "bounds": [23.232, 30, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-blue.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 78.5],
+      "bounds": [18.5, 67.793, 63, 21.414],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-aerilon-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 89.5],
+      "bounds": [35.5, 85.24, 29, 8.52],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 78.5,
+    "width": 40,
+    "height": 6.2,
+    "color": "#ffefb6",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-blue.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 89.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#362014",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-aerilon-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "bannermanes-weldstone",
+  "title": "Weldstone",
+  "description": "A Ruby Seam",
+  "layers": [
+    {
+      "file": "weldstone-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [18, 9, 68, 68],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "amethyst.png",
+      "role": "front",
+      "motion": "ore",
+      "origin": [78, 59],
+      "bounds": [62.139, 42, 31.721, 34],
+      "cues": [
+        [0, 0, "translate(13%,12%) rotate(0deg)"],
+        [432, 0, "translate(13%,12%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [742, 1, "translate(-0.494%,-0.456%) rotate(0deg)", "ease-out"],
+        [887, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(10.92%,10.08%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "weldstone-badge.png",
+      "role": "front",
+      "motion": "pick",
+      "origin": [69, 46],
+      "bounds": [60.586, 17.5, 32.828, 33],
+      "angle": 49,
+      "cues": [
+        [0, 0, "translate(0%,-7%) rotate(-78deg) scale(0.61)"],
+        [500, 0, "translate(0%,-7%) rotate(-78deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)"],
+        [776, 1, "rotate(-78deg)", "ease-in"],
+        [995, 1, "rotate(7deg)", "ease-out"],
+        [1115, 1, "rotate(-9deg)"],
+        [1210, 1, "none"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,-9%) rotate(-78deg) scale(0.5)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "sparks",
+      "origin": [75, 44],
+      "bounds": [61.395, 25, 27.21, 38],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [997, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1181, 1, "none"],
+        [1417, 0.84, "translate(2.7%,-6.8%) rotate(4deg) scale(1.08)"],
+        [1917, 0, "translate(6%,-17%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "weldstone-ruby.png",
+      "role": "front",
+      "motion": "ruby",
+      "origin": [83, 48],
+      "bounds": [75.312, 39, 15.376, 18],
+      "cues": [
+        [0, 0, "translate(-11%,14%) rotate(55deg) scale(0.42)"],
+        [1010, 0, "translate(-11%,14%) rotate(55deg) scale(0.42)", "ease-out"],
+        [1395, 1, "translate(-5.61%,-6%) rotate(29.7deg) scale(1.025)", "ease-in-out"],
+        [1716, 1, "none", "ease-in-out"],
+        [2045, 1, "translate(2%,3%) rotate(-15.4deg) scale(1)"],
+        [2315, 1, "none"],
+        [2440, 1, "none", "ease-in"],
+        [2890, 0, "translate(9.9%,14%) rotate(-55deg) scale(0.46)"]
+      ]
+    },
+    {
+      "file": "weldstone-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 50],
+      "bounds": [1.099, 31, 37.802, 38],
+      "angle": -9,
+      "cues": [
+        [0, 0, "translate(30%,-41%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(30%,-8%) rotate(0deg) scale(1.384)", "ease-out"],
+        [310, 1, "translate(30%,-11%) rotate(0deg) scale(1.514)"],
+        [448, 1, "translate(30%,-9%) rotate(0deg) scale(1.474)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(66deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [17, 40],
+      "bounds": [13.232, 36, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1105, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1248, 1, "scale(1.2)"],
+        [1417, 1, "none"],
+        [1675, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-iron.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.671, 63, 19.657],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 36,
+    "height": 6.2,
+    "color": "#fff6e2",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-iron.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#291821",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

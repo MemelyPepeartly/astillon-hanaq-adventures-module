@@ -1,0 +1,187 @@
+{
+  "id": "bannermanes-brashville",
+  "title": "Brashville",
+  "description": "The First Strike",
+  "layers": [
+    {
+      "file": "brashville-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.706, 9, 66.587, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "flame.png",
+      "role": "back",
+      "motion": "forge",
+      "origin": [20, 43],
+      "bounds": [5.867, 16.5, 28.267, 53],
+      "cues": [
+        [0, 0, "scale(0.25)"],
+        [370, 0, "scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [610, 1, "scale(1.13)", "ease-out"],
+        [755, 1, "none"],
+        [1200, 1, "scale(1.1)", "ease-in-out"],
+        [1390, 1, "none", "ease-in-out"],
+        [1825, 1, "scale(1.1)", "ease-in-out"],
+        [2015, 1, "none", "ease-in-out"],
+        [2600, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2990, 0, "scale(0.45)"]
+      ]
+    },
+    {
+      "file": "brashville-spike.png",
+      "role": "front",
+      "motion": "spike",
+      "origin": [26, 57],
+      "bounds": [10.696, 40, 30.609, 34],
+      "angle": 35,
+      "cues": [
+        [0, 0, "translate(-12%,-18%) rotate(25deg) scale(0.5)"],
+        [432, 0, "translate(-12%,-18%) rotate(25deg) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [772, 1, "translate(0%,-4%)"],
+        [1095, 1, "translate(0%,-4%)"],
+        [1135, 1, "none"],
+        [2460, 1, "none"],
+        [2880, 0, "translate(0%,14%)"]
+      ]
+    },
+    {
+      "file": "brashville-hammer.png",
+      "role": "front",
+      "motion": "hammer",
+      "origin": [7, 46],
+      "bounds": [4.584, 16, 28.832, 32],
+      "angle": 29,
+      "cues": [
+        [0, 0, "translate(0%,-7%) rotate(-64deg) scale(0.61)"],
+        [616, 0, "translate(0%,-7%) rotate(-64deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)"],
+        [892, 1, "rotate(-64deg)", "ease-in"],
+        [1111, 1, "rotate(7deg)", "ease-out"],
+        [1231, 1, "rotate(-9deg)"],
+        [1326, 1, "none"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2870, 0, "translate(0%,-9%) rotate(-64deg) scale(0.5)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "impact",
+      "origin": [27, 36],
+      "bounds": [11.963, 15, 30.074, 42],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1102, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1286, 1, "none"],
+        [1522, 0.84, "translate(1.35%,-4.8%) rotate(4deg) scale(1.08)"],
+        [2022, 0, "translate(3%,-12%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "brashville-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 51],
+      "bounds": [63, 34, 34, 34],
+      "cues": [
+        [0, 0, "translate(-30%,-42%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(-30%,-9%) rotate(0deg) scale(1.557)", "ease-out"],
+        [310, 1, "translate(-30%,-12%) rotate(0deg) scale(1.687)"],
+        [448, 1, "translate(-30%,-10%) rotate(0deg) scale(1.647)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1075, 1, "none"],
+        [1120, 1, "translate(-1%,1%) rotate(3deg) scale(1.08)"],
+        [1230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-80deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 41],
+      "bounds": [68.232, 37, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1125, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1268, 1, "scale(1.2)"],
+        [1437, 1, "none"],
+        [1695, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-bronze.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.083, 63, 20.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff7cc",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-bronze.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#46250f",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(2%,23%) rotate(0deg)"],
+    [480, 0, "translate(2%,23%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.076%,-0.874%) rotate(0deg)", "ease-out"],
+    [935, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(1.68%,19.32%) rotate(0deg)"]
+  ]
+}

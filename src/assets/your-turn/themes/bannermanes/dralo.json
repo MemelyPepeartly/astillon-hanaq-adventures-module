@@ -1,0 +1,178 @@
+{
+  "id": "bannermanes-dralo",
+  "title": "Dralo",
+  "description": "The Witching Hour",
+  "layers": [
+    {
+      "file": "dralo-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.801, 9, 66.398, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "candles.png",
+      "role": "front",
+      "motion": "candles",
+      "origin": [20, 50],
+      "bounds": [4.38, 30.5, 31.239, 39],
+      "cues": [
+        [0, 0, "none", "linear", "inset(72% 0% 0% 0%)"],
+        [365, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(72% 0% 0% 0%)"],
+        [897, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1042, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2470, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2860, 0, "none", "linear", "inset(72% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "dralo-hat.png",
+      "role": "back",
+      "motion": "hat",
+      "origin": [78, 24],
+      "bounds": [62.5, 10.317, 31, 27.366],
+      "angle": 20,
+      "cues": [
+        [0, 0, "translate(0%,-28%) rotate(-24deg) scale(0.84)"],
+        [496, 0, "translate(0%,-28%) rotate(-24deg) scale(0.84)", "ease-in"],
+        [786, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [914, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [1056, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(24deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "aerilon-spell.png",
+      "role": "front",
+      "motion": "wisps",
+      "origin": [20, 29],
+      "bounds": [7.75, 13.5, 24.5, 31],
+      "cues": [
+        [0, 0, "translate(-3%,13%) rotate(26deg) scale(0.6)"],
+        [841, 0, "translate(-3%,13%) rotate(26deg) scale(0.6)", "ease-out"],
+        [1421, 1, "none"],
+        [2280, 1, "translate(1.26%,-5.46%) rotate(-10.4deg) scale(1)"],
+        [2720, 0, "translate(3%,-13%) rotate(-26deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "sparks",
+      "origin": [24, 36],
+      "bounds": [15.049, 23.5, 17.901, 25],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1505, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1689, 1, "none"],
+        [1925, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2425, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "dralo-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 55],
+      "bounds": [62, 38.229, 36, 33.541],
+      "angle": 6,
+      "cues": [
+        [0, 0, "translate(-30%,-2%) rotate(-62deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(-30%,-14%) rotate(-2deg) scale(1.676)", "ease-out"],
+        [445, 1, "translate(-30%,-14%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(62deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 45],
+      "bounds": [68.232, 41, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-violet.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.288, 63, 20.424],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 35,
+    "height": 6.2,
+    "color": "#fff4f9",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-violet.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#2d1645",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-7%,4%) rotate(-7deg)"],
+    [481, 0, "translate(-7%,4%) rotate(-7deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [791, 1, "translate(0.266%,-0.152%) rotate(0.455deg)", "ease-out"],
+    [936, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(-5.88%,3.36%) rotate(4.48deg)"]
+  ]
+}

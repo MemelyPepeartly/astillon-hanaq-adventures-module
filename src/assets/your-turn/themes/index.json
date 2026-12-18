@@ -328,5 +328,281 @@
     "title": "Chaotic Evil — The Maw",
     "manifest": "chaotic-evil/design.json",
     "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-aerilon",
+    "title": "Aerilon",
+    "manifest": "bannermanes/aerilon.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-bakersville",
+    "title": "Bakersville",
+    "manifest": "bannermanes/bakersville.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-barnsley",
+    "title": "Barnsley",
+    "manifest": "bannermanes/barnsley.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-basin-sage",
+    "title": "Basin Sage",
+    "manifest": "bannermanes/basin-sage.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-bellmare",
+    "title": "Bellmare",
+    "manifest": "bannermanes/bellmare.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-bleakburn",
+    "title": "Bleakburn",
+    "manifest": "bannermanes/bleakburn.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-brashville",
+    "title": "Brashville",
+    "manifest": "bannermanes/brashville.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-crimin-isle",
+    "title": "Crimin Isle",
+    "manifest": "bannermanes/crimin-isle.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-dakilai",
+    "title": "Dakilai",
+    "manifest": "bannermanes/dakilai.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-doubleshot",
+    "title": "Doubleshot",
+    "manifest": "bannermanes/doubleshot.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-dralo",
+    "title": "Dralo",
+    "manifest": "bannermanes/dralo.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-druidaem",
+    "title": "Druidaem",
+    "manifest": "bannermanes/druidaem.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-fort-advocacy",
+    "title": "Fort Advocacy",
+    "manifest": "bannermanes/fort-advocacy.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-goldenport",
+    "title": "Goldenport",
+    "manifest": "bannermanes/goldenport.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-holbeck",
+    "title": "Holbeck",
+    "manifest": "bannermanes/holbeck.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-house-raven",
+    "title": "House 1 · Raven",
+    "manifest": "bannermanes/house-raven.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-house-clef",
+    "title": "House 2 · Clef",
+    "manifest": "bannermanes/house-clef.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-house-ankh",
+    "title": "House 3 · Ankh",
+    "manifest": "bannermanes/house-ankh.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-house-dragonfly",
+    "title": "House 4 · Dragonfly",
+    "manifest": "bannermanes/house-dragonfly.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-kalidai",
+    "title": "Kalidai",
+    "manifest": "bannermanes/kalidai.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-lanners-peak",
+    "title": "Lanner’s Peak",
+    "manifest": "bannermanes/lanners-peak.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-lashtadan-isles",
+    "title": "Lashtadan Isles",
+    "manifest": "bannermanes/lashtadan-isles.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-leurbost",
+    "title": "Leurbost",
+    "manifest": "bannermanes/leurbost.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-millstone",
+    "title": "Millstone",
+    "manifest": "bannermanes/millstone.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-mimelm-cloud",
+    "title": "Mimelm Cloud Division",
+    "manifest": "bannermanes/mimelm-cloud.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-mimelm-druid",
+    "title": "Mimelm Druid Division",
+    "manifest": "bannermanes/mimelm-druid.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-mimelm-psychic",
+    "title": "Mimelm Psychic Division",
+    "manifest": "bannermanes/mimelm-psychic.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-mimelm-soldier",
+    "title": "Mimelm Soldier Division",
+    "manifest": "bannermanes/mimelm-soldier.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-north-plateau-seaport-homebrain",
+    "title": "North Plateau Seaport Homebrain",
+    "manifest": "bannermanes/north-plateau-seaport-homebrain.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-north-plateau-seaport-scholar",
+    "title": "North Plateau Seaport Scholar",
+    "manifest": "bannermanes/north-plateau-seaport-scholar.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-northern-penguin-monastery",
+    "title": "Northern Penguin Monastery",
+    "manifest": "bannermanes/northern-penguin-monastery.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-pendal",
+    "title": "Pendal",
+    "manifest": "bannermanes/pendal.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-scaletip",
+    "title": "Scaletip",
+    "manifest": "bannermanes/scaletip.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-snippstone",
+    "title": "Snippstone",
+    "manifest": "bannermanes/snippstone.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-southpaw",
+    "title": "Southpaw",
+    "manifest": "bannermanes/southpaw.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-stompi",
+    "title": "Stompi",
+    "manifest": "bannermanes/stompi.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-stratham",
+    "title": "Stratham",
+    "manifest": "bannermanes/stratham.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-sylvania",
+    "title": "Sylvania",
+    "manifest": "bannermanes/sylvania.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-trappersville",
+    "title": "Trappersville",
+    "manifest": "bannermanes/trappersville.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-wallowdale",
+    "title": "Wallowdale",
+    "manifest": "bannermanes/wallowdale.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-wati",
+    "title": "Wati",
+    "manifest": "bannermanes/wati.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-weldstone",
+    "title": "Weldstone",
+    "manifest": "bannermanes/weldstone.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-whitewater",
+    "title": "Whitewater",
+    "manifest": "bannermanes/whitewater.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-why",
+    "title": "Why",
+    "manifest": "bannermanes/why.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-wimborne",
+    "title": "Wimborne",
+    "manifest": "bannermanes/wimborne.json",
+    "durationMs": 3100
+  },
+  {
+    "id": "bannermanes-windertrot",
+    "title": "Windertrot",
+    "manifest": "bannermanes/windertrot.json",
+    "durationMs": 3100
   }
 ]

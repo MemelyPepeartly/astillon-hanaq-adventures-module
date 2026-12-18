@@ -1,0 +1,163 @@
+{
+  "id": "bannermanes-lashtadan-isles",
+  "title": "Lashtadan Isles",
+  "description": "Hibiscus Tide",
+  "layers": [
+    {
+      "file": "lashtadan-isles-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [17.946, 8.5, 68.109, 69],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "back",
+      "motion": "wave",
+      "origin": [76, 46],
+      "bounds": [52, 25.07, 48, 41.86],
+      "cues": [
+        [0, 0, "translate(23%,26%) rotate(40deg)"],
+        [338, 0, "translate(23%,26%) rotate(40deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [648, 1, "translate(-0.874%,-0.988%) rotate(-2.6deg)", "ease-out"],
+        [793, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(19.32%,21.84%) rotate(-25.6deg)"]
+      ]
+    },
+    {
+      "file": "hibiscus.png",
+      "role": "front",
+      "motion": "flower",
+      "origin": [79, 56],
+      "bounds": [62.5, 39.639, 33, 32.723],
+      "cues": [
+        [0, 0, "translate(0%,7%) rotate(-112deg) scale(0.13)"],
+        [731, 0, "translate(0%,7%) rotate(-112deg) scale(0.13)", "cubic-bezier(.14,.76,.25,1)"],
+        [1188, 1, "translate(0%,-1%) rotate(8deg) scale(1.12)", "ease-out"],
+        [1333, 1, "none"],
+        [1782, 1, "rotate(-11deg)"],
+        [2450, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,12%) rotate(87deg) scale(0.2)"]
+      ]
+    },
+    {
+      "file": "blossoms.png",
+      "role": "front",
+      "motion": "blossoms",
+      "origin": [78, 33],
+      "bounds": [59.788, 13.5, 36.425, 39],
+      "cues": [
+        [0, 0, "translate(-16%,22%) rotate(-71deg) scale(0.6)"],
+        [825, 0, "translate(-16%,22%) rotate(-71deg) scale(0.6)", "ease-out"],
+        [1405, 1, "none"],
+        [2280, 1, "translate(6.72%,-9.24%) rotate(28.4deg) scale(1)"],
+        [2720, 0, "translate(16%,-22%) rotate(71deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "lashtadan-isles-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 51],
+      "bounds": [2.374, 32.5, 35.253, 37],
+      "cues": [
+        [0, 0, "translate(83%,13%) rotate(34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(37%,-11%) rotate(5deg) scale(1.514)"],
+        [447, 1, "translate(30%,-12%) rotate(0deg) scale(1.474)", "ease-in-out"],
+        [625, 1, "translate(16.8%,-15%) rotate(-8deg) scale(1.25)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(33deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [22, 52],
+      "bounds": [18.232, 48, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1665, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1808, 1, "scale(1.2)"],
+        [1977, 1, "none"],
+        [2235, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-teal.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 65.301, 63, 24.398],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 79.3,
+    "width": 32,
+    "height": 6.2,
+    "color": "#e3ffff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-teal.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#0d3948",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(9%,4%) rotate(-4deg)"],
+    [483, 0, "translate(9%,4%) rotate(-4deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [793, 1, "translate(-0.342%,-0.152%) rotate(0.26deg)", "ease-out"],
+    [938, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(7.56%,3.36%) rotate(2.56deg)"]
+  ]
+}

@@ -26,7 +26,8 @@ export function createThemeLoader(
     const entry = styles.get(id);
     if (!entry) throw new Error("Unknown Your Turn style");
     // All paths start at a catalog entry, never an actor-supplied path.
-    const folder = `themes/${entry.id}/`;
+    // Collections can share artwork beside their individual manifests.
+    const folder = `themes/${entry.manifest.slice(0, entry.manifest.lastIndexOf("/") + 1)}`;
     const request = new AbortController();
     const abort = () => request.abort();
     signal.throwIfAborted();

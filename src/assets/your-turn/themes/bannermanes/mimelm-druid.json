@@ -1,0 +1,179 @@
+{
+  "id": "bannermanes-mimelm-druid",
+  "title": "Mimelm Druid Division",
+  "description": "From Acorn to Oak",
+  "layers": [
+    {
+      "file": "mimelm-druid-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 44],
+      "bounds": [17.087, 9, 69.826, 70],
+      "cues": [
+        [0, 0, "none", "linear", "inset(87% 0% 0% 0%)"],
+        [350, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(87% 0% 0% 0%)"],
+        [1043, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1188, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2880, 0, "none", "linear", "inset(87% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "mimelm-druid-seed.png",
+      "role": "front",
+      "motion": "seed",
+      "origin": [78, 55],
+      "bounds": [60, 38.134, 36, 33.733],
+      "angle": -18,
+      "cues": [
+        [0, 0, "translate(0%,-49%) rotate(-68deg) scale(0.84)"],
+        [400, 0, "translate(0%,-49%) rotate(-68deg) scale(0.84)", "ease-in"],
+        [690, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [818, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [960, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(68deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "leaves.png",
+      "role": "front",
+      "motion": "growth",
+      "origin": [78, 34],
+      "bounds": [58, 24.026, 40, 19.948],
+      "angle": -32,
+      "cues": [
+        [0, 0, "translate(1%,17%) rotate(-40deg)", "linear", "inset(73% 0% 0% 0%)"],
+        [816, 0, "translate(1%,17%) rotate(-40deg)", "cubic-bezier(.14,.76,.25,1)", "inset(73% 0% 0% 0%)"],
+        [1126, 1, "translate(-0.038%,-0.646%) rotate(2.6deg)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1271, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2970, 0, "translate(0.84%,14.28%) rotate(25.6deg)", "linear", "inset(73% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "breeze.png",
+      "role": "back",
+      "motion": "wind",
+      "origin": [74, 38],
+      "bounds": [50.769, 14.5, 46.463, 47],
+      "cues": [
+        [0, 0, "translate(9%,9%) rotate(42deg) scale(0.6)"],
+        [944, 0, "translate(9%,9%) rotate(42deg) scale(0.6)", "ease-out"],
+        [1524, 1, "none"],
+        [2280, 1, "translate(-3.78%,-3.78%) rotate(-16.8deg) scale(1)"],
+        [2720, 0, "translate(-9%,-9%) rotate(-42deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "maple.png",
+      "role": "back",
+      "motion": "autumn",
+      "origin": [21, 22],
+      "bounds": [12.201, 12.5, 17.598, 19],
+      "angle": 12,
+      "cues": [
+        [0, 0, "translate(14%,-26%) rotate(-142deg) scale(0.6)"],
+        [665, 0, "translate(14%,-26%) rotate(-142deg) scale(0.6)", "ease-out"],
+        [1245, 1, "none"],
+        [2280, 1, "translate(-5.88%,10.92%) rotate(56.8deg) scale(1)"],
+        [2720, 0, "translate(-14%,26%) rotate(142deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "mimelm-druid-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 49],
+      "bounds": [5.939, 30, 28.122, 38],
+      "cues": [
+        [0, 0, "translate(30%,4%) rotate(-16deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-8%) rotate(2deg) scale(1.594)", "ease-out"],
+        [445, 1, "translate(30%,-8%) rotate(0deg) scale(1.474)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(16deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 39],
+      "bounds": [24.232, 35, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1530, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1673, 1, "scale(1.2)"],
+        [1842, 1, "none"],
+        [2100, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

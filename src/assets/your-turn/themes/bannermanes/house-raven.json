@@ -1,0 +1,166 @@
+{
+  "id": "bannermanes-house-raven",
+  "title": "House 1 · Raven",
+  "description": "Ink on the Wing",
+  "layers": [
+    {
+      "file": "house-raven-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [19.258, 10, 65.483, 66],
+      "cues": [
+        [0, 0, "translate(-7%,14.04%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,14.04%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "house-raven-ink.png",
+      "role": "front",
+      "motion": "ink",
+      "origin": [79, 58],
+      "bounds": [68.21, 44, 21.58, 28],
+      "cues": [
+        [0, 0, "translate(0%,-15%) rotate(-11deg) scale(0.84)"],
+        [411, 0, "translate(0%,-15%) rotate(-11deg) scale(0.84)", "ease-in"],
+        [701, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [829, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [971, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(11deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "plume.png",
+      "role": "back",
+      "motion": "nib",
+      "origin": [68, 48],
+      "bounds": [64.733, 15, 30.534, 34],
+      "cues": [
+        [0, 0, "translate(15%,-8%) rotate(22deg) scale(0.8)"],
+        [530, 0, "translate(15%,-8%) rotate(22deg) scale(0.8)", "cubic-bezier(.14,.76,.25,1)"],
+        [998, 1, "translate(4%,2%) rotate(-16deg) scale(1)"],
+        [1266, 1, "translate(3%,7%) rotate(-13deg) scale(1)"],
+        [1693, 1, "none"],
+        [2470, 1, "none"],
+        [2820, 0, "translate(18%,-17%) rotate(69deg) scale(1)"]
+      ]
+    },
+    {
+      "file": "feather.png",
+      "role": "front",
+      "motion": "flight",
+      "origin": [24, 21],
+      "bounds": [12.989, 9.5, 22.021, 23],
+      "cues": [
+        [0, 0, "translate(18%,-27%) rotate(101deg) scale(0.6)"],
+        [509, 0, "translate(18%,-27%) rotate(101deg) scale(0.6)", "ease-out"],
+        [1089, 1, "none"],
+        [2280, 1, "translate(-7.56%,11.34%) rotate(-40.4deg) scale(1)"],
+        [2720, 0, "translate(-18%,27%) rotate(-101deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "house-raven-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [23, 46],
+      "bounds": [3.5, 26.942, 39, 38.116],
+      "angle": -8,
+      "cues": [
+        [0, 0, "translate(80%,18%) rotate(34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(34%,-6%) rotate(5deg) scale(1.436)"],
+        [447, 1, "translate(27%,-7%) rotate(0deg) scale(1.396)", "ease-in-out"],
+        [625, 1, "translate(15.12%,-10%) rotate(-8deg) scale(1.25)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1175, 1, "translate(-2%,-5%) rotate(8deg) scale(1.02)"],
+        [1520, 1, "none"],
+        [2140, 1, "translate(1%,-1%) rotate(-3deg) scale(1)"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(28deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [31, 47],
+      "bounds": [27.232, 43, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1622, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1765, 1, "scale(1.2)"],
+        [1934, 1, "none"],
+        [2192, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-sea.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.583, 63, 19.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#f6fdff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-sea.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#19304d",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

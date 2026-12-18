@@ -1,0 +1,167 @@
+{
+  "id": "bannermanes-north-plateau-seaport-homebrain",
+  "title": "North Plateau Seaport Homebrain",
+  "description": "True Bearing",
+  "layers": [
+    {
+      "file": "north-plateau-seaport-homebrain-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [13.09, 8, 69.821, 70],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "north-plateau-seaport-homebrain-astrolabe.png",
+      "role": "back",
+      "motion": "astrolabe",
+      "origin": [28, 11],
+      "bounds": [9.56, 11.5, 36.879, 41],
+      "cues": [
+        [0, 0, "translate(0%,-21%) rotate(29deg)"],
+        [318, 0, "translate(0%,-21%) rotate(29deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [613, 1, "rotate(-11.02deg)", "ease-out"],
+        [758, 1, "none"],
+        [973, 1, "rotate(3.77deg)", "ease-in-out"],
+        [1303, 1, "rotate(-2.61deg)", "ease-in-out"],
+        [1768, 1, "rotate(1.305deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-21%) rotate(29deg)"]
+      ]
+    },
+    {
+      "file": "compass.png",
+      "role": "front",
+      "motion": "compass",
+      "origin": [21, 54],
+      "bounds": [5.682, 37, 30.635, 34],
+      "cues": [
+        [0, 0, "translate(3%,-19%) rotate(156deg) scale(0.4)"],
+        [411, 0, "translate(3%,-19%) rotate(156deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [882, 1, "rotate(-71deg)"],
+        [1174, 1, "rotate(14deg)"],
+        [1418, 1, "rotate(-20deg)"],
+        [1780, 1, "rotate(5deg)"],
+        [2040, 1, "none"],
+        [2500, 1, "none"],
+        [2840, 0, "translate(-16%,13%) rotate(-67deg) scale(0.47)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "back",
+      "motion": "tide",
+      "origin": [20, 65],
+      "bounds": [8.5, 54.971, 23, 20.058],
+      "cues": [
+        [0, 0, "translate(-20%,3%) rotate(-8deg) scale(0.72)"],
+        [942, 0, "translate(-20%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1462, 1, "none"],
+        [1932, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2382, 0, "translate(20%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "north-plateau-seaport-homebrain-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 50],
+      "bounds": [64.811, 30.5, 30.379, 39],
+      "cues": [
+        [0, 0, "translate(-30%,3%) rotate(31deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(-30%,-9%) rotate(-2deg) scale(1.556)", "ease-out"],
+        [445, 1, "translate(-30%,-9%) rotate(0deg) scale(1.436)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-31deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [86, 48],
+      "bounds": [82.232, 44, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-sea.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.583, 63, 19.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#f6fdff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-sea.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#19304d",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

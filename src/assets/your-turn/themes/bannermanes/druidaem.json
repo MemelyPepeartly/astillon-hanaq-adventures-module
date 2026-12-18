@@ -1,0 +1,178 @@
+{
+  "id": "bannermanes-druidaem",
+  "title": "Druidaem",
+  "description": "The Rain Bringer",
+  "layers": [
+    {
+      "file": "druidaem-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 44],
+      "bounds": [16.594, 8.5, 70.812, 71],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "druidaem-rain.png",
+      "role": "back",
+      "motion": "rain",
+      "origin": [74, 24],
+      "bounds": [53.5, 5.725, 41, 36.55],
+      "cues": [
+        [0, 0, "translate(7%,-3%) rotate(3deg) scale(0.6)"],
+        [312, 0, "translate(7%,-3%) rotate(3deg) scale(0.6)", "ease-out"],
+        [892, 1, "none"],
+        [2280, 1, "translate(-2.94%,1.26%) rotate(-1.2deg) scale(1)"],
+        [2720, 0, "translate(-7%,3%) rotate(-3deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "lightning.png",
+      "role": "back",
+      "motion": "bolt",
+      "origin": [74, 38],
+      "bounds": [57.73, 21, 32.54, 34],
+      "angle": -30,
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [681, 0, "scale(0.2) rotate(12deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [806, 1, "scale(1.2)"],
+        [966, 0.95, "none"],
+        [1381, 0.3, "scale(0.87)"],
+        [1681, 0.9, "scale(1.07)"],
+        [2430, 0.8, "none"],
+        [2670, 0, "scale(1.2)"]
+      ]
+    },
+    {
+      "file": "breeze.png",
+      "role": "front",
+      "motion": "squall",
+      "origin": [78, 54],
+      "bounds": [58.723, 34.5, 38.554, 39],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-63deg) scale(0.48)"],
+        [726, 0, "translate(0%,0%) rotate(-63deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [1216, 1, "none"],
+        [2470, 1, "rotate(63deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(126deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "leaves.png",
+      "role": "front",
+      "motion": "leaves",
+      "origin": [77, 58],
+      "bounds": [58, 48.525, 38, 18.951],
+      "cues": [
+        [0, 0, "translate(-37%,3%) rotate(-8deg) scale(0.72)"],
+        [1010, 0, "translate(-37%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1530, 1, "none"],
+        [2000, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2450, 0, "translate(37%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "druidaem-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 51],
+      "bounds": [3.225, 34, 33.55, 34],
+      "angle": -6,
+      "cues": [
+        [0, 0, "translate(-19%,-25%) rotate(-201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(30%,-10%) rotate(6deg) scale(1.797)"],
+        [461, 1, "translate(30%,-10%) rotate(0deg) scale(1.647)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(120deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 41],
+      "bounds": [24.232, 37, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1645, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1788, 1, "scale(1.2)"],
+        [1957, 1, "none"],
+        [2215, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

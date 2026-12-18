@@ -1,0 +1,193 @@
+{
+  "id": "bannermanes-doubleshot",
+  "title": "Doubleshot",
+  "description": "Two at High Noon",
+  "layers": [
+    {
+      "file": "doubleshot-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 42],
+      "bounds": [18.814, 8, 66.372, 68],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "doubleshot-west.png",
+      "role": "back",
+      "motion": "west",
+      "origin": [33, 41],
+      "bounds": [6.5, 15.168, 33, 29.665],
+      "cues": [
+        [0, 0, "translate(10%,23%) rotate(-71deg) scale(0.5)"],
+        [480, 0, "translate(10%,23%) rotate(-71deg) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [895, 1, "none"],
+        [965, 1, "translate(2%,1%) rotate(22deg) scale(1)"],
+        [1135, 1, "none"],
+        [2490, 1, "none"],
+        [2825, 0, "translate(12%,25%) rotate(-65deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "back",
+      "motion": "blast",
+      "origin": [13, 15],
+      "bounds": [4.765, 3.5, 16.469, 23],
+      "angle": -36,
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [890, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1074, 1, "none"],
+        [1310, 0.84, "translate(-2.25%,-3.6%) rotate(4deg) scale(1.08)"],
+        [1810, 0, "translate(-5%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "doubleshot-east.png",
+      "role": "back",
+      "motion": "east",
+      "origin": [69, 41],
+      "bounds": [62.5, 15.071, 33, 29.857],
+      "cues": [
+        [0, 0, "translate(-10%,23%) rotate(71deg) scale(0.5)"],
+        [696, 0, "translate(-10%,23%) rotate(71deg) scale(0.5)", "cubic-bezier(.14,.76,.25,1)"],
+        [1111, 1, "none"],
+        [1181, 1, "translate(-2%,1%) rotate(-22deg) scale(1)"],
+        [1351, 1, "none"],
+        [2490, 1, "none"],
+        [2825, 0, "translate(-12%,25%) rotate(65deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "back",
+      "motion": "blast",
+      "origin": [89, 15],
+      "bounds": [80.765, 3.5, 16.469, 23],
+      "angle": 36,
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1106, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1290, 1, "none"],
+        [1526, 0.84, "translate(2.25%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2026, 0, "translate(5%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "bakersville-smoke.png",
+      "role": "front",
+      "motion": "gunsmoke",
+      "origin": [82, 52],
+      "bounds": [71.19, 33, 21.619, 38],
+      "cues": [
+        [0, 0, "translate(-1%,17%) rotate(-35deg) scale(0.6)"],
+        [949, 0, "translate(-1%,17%) rotate(-35deg) scale(0.6)", "ease-out"],
+        [1529, 1, "none"],
+        [2280, 1, "translate(0.42%,-7.14%) rotate(14deg) scale(1)"],
+        [2720, 0, "translate(1%,-17%) rotate(35deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "doubleshot-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 53],
+      "bounds": [2.547, 35.5, 34.907, 35],
+      "cues": [
+        [0, 0, "translate(30%,0%) rotate(-52deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-12%) rotate(2deg) scale(1.72)", "ease-out"],
+        [445, 1, "translate(30%,-12%) rotate(0deg) scale(1.6)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(52deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 43],
+      "bounds": [24.232, 39, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1210, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1353, 1, "scale(1.2)"],
+        [1522, 1, "none"],
+        [1780, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-bronze.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.083, 63, 20.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff7cc",
+    "font": "Impact, Haettenschweiler, \"Arial Narrow\", sans-serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-bronze.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#46250f",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

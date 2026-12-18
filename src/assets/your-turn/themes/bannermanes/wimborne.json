@@ -1,0 +1,186 @@
+{
+  "id": "bannermanes-wimborne",
+  "title": "Wimborne",
+  "description": "Wind Over Water",
+  "layers": [
+    {
+      "file": "wimborne-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [16.175, 11, 63.649, 64],
+      "cues": [
+        [0, 0, "translate(7%,17.28%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,17.28%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-left-wing.png",
+      "role": "back",
+      "motion": "west",
+      "origin": [45, 49],
+      "bounds": [3.165, 9.5, 43.669, 45],
+      "cues": [
+        [0, 0, "translate(16%,18%) rotate(-79deg) scale(0.3)"],
+        [150, 0, "translate(16%,18%) rotate(-79deg) scale(0.3)", "cubic-bezier(.14,.76,.25,1)"],
+        [600, 1, "rotate(12deg)"],
+        [880, 1, "rotate(-15deg)"],
+        [1190, 1, "rotate(5deg)"],
+        [1540, 1, "rotate(-7deg)"],
+        [1910, 1, "none"],
+        [2480, 1, "none"],
+        [2940, 0, "translate(9%,18%) rotate(-57deg) scale(0.5)"]
+      ]
+    },
+    {
+      "file": "lanners-peak-right-wing.png",
+      "role": "back",
+      "motion": "east",
+      "origin": [55, 49],
+      "bounds": [52.984, 9.5, 44.032, 45],
+      "cues": [
+        [0, 0, "translate(-16%,18%) rotate(79deg) scale(0.3)"],
+        [150, 0, "translate(-16%,18%) rotate(79deg) scale(0.3)", "cubic-bezier(.14,.76,.25,1)"],
+        [600, 1, "rotate(-12deg)"],
+        [880, 1, "rotate(15deg)"],
+        [1190, 1, "rotate(-5deg)"],
+        [1540, 1, "rotate(7deg)"],
+        [1910, 1, "none"],
+        [2480, 1, "none"],
+        [2940, 0, "translate(-9%,18%) rotate(57deg) scale(0.5)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "front",
+      "motion": "crest",
+      "origin": [23, 55],
+      "bounds": [0.5, 35.378, 45, 39.244],
+      "cues": [
+        [0, 0, "translate(-22%,21%) rotate(-33deg)"],
+        [492, 0, "translate(-22%,21%) rotate(-33deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [802, 1, "translate(0.836%,-0.798%) rotate(2.145deg)", "ease-out"],
+        [947, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-18.48%,17.64%) rotate(21.12deg)"]
+      ]
+    },
+    {
+      "file": "orb.png",
+      "role": "front",
+      "motion": "pearl",
+      "origin": [24, 48],
+      "bounds": [15.5, 39.776, 17, 16.448],
+      "cues": [
+        [0, 0, "translate(-12%,16%) rotate(-29deg) scale(0.42)"],
+        [814, 0, "translate(-12%,16%) rotate(-29deg) scale(0.42)", "ease-out"],
+        [1199, 1, "translate(-6.12%,-6%) rotate(-15.66deg) scale(1.025)", "ease-in-out"],
+        [1520, 1, "none", "ease-in-out"],
+        [1849, 1, "translate(2%,3%) rotate(8.12deg) scale(1)"],
+        [2119, 1, "none"],
+        [2440, 1, "none", "ease-in"],
+        [2890, 0, "translate(10.8%,16%) rotate(29deg) scale(0.46)"]
+      ]
+    },
+    {
+      "file": "wimborne-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [79, 52],
+      "bounds": [60.242, 33, 37.517, 38],
+      "cues": [
+        [0, 0, "translate(-82%,12%) rotate(-34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(-36%,-12%) rotate(-5deg) scale(1.474)"],
+        [447, 1, "translate(-29%,-13%) rotate(0deg) scale(1.434)", "ease-in-out"],
+        [625, 1, "translate(-16.24%,-16%) rotate(8deg) scale(1.25)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(26deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [79, 50],
+      "bounds": [75.232, 46, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-teal.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 65.301, 63, 24.398],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 79.3,
+    "width": 32,
+    "height": 6.2,
+    "color": "#e3ffff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-teal.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#0d3948",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,23%) rotate(0deg)"],
+    [446, 0, "translate(0%,23%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [756, 1, "translate(0%,-0.874%) rotate(0deg)", "ease-out"],
+    [901, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,19.32%) rotate(0deg)"]
+  ]
+}

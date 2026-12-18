@@ -1,0 +1,164 @@
+{
+  "id": "bannermanes-leurbost",
+  "title": "Leurbost",
+  "description": "An Amber Trail",
+  "layers": [
+    {
+      "file": "leurbost-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.761, 9.5, 66.478, 67],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "leurbost-pendant.png",
+      "role": "front",
+      "motion": "pendant",
+      "origin": [20, 25],
+      "bounds": [5.722, 25, 28.555, 40],
+      "cues": [
+        [0, 0, "translate(0%,-22%) rotate(42deg)"],
+        [401, 0, "translate(0%,-22%) rotate(42deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [696, 1, "rotate(-15.96deg)", "ease-out"],
+        [841, 1, "none"],
+        [1056, 1, "rotate(5.46deg)", "ease-in-out"],
+        [1386, 1, "rotate(-3.78deg)", "ease-in-out"],
+        [1851, 1, "rotate(1.89deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,-22%) rotate(42deg)"]
+      ]
+    },
+    {
+      "file": "maple.png",
+      "role": "front",
+      "motion": "autumn",
+      "origin": [23, 23],
+      "bounds": [12.349, 11.5, 21.303, 23],
+      "cues": [
+        [0, 0, "translate(41%,-18%) rotate(105deg) scale(0.8)"],
+        [555, 0, "translate(41%,-18%) rotate(105deg) scale(0.8)"],
+        [1081, 1, "none"],
+        [1570, 1, "translate(9%,14%) rotate(83deg) scale(1)"],
+        [1990, 1, "translate(-8%,21%) rotate(152deg) scale(1)"],
+        [2640, 0, "translate(10%,45%) rotate(252deg) scale(0.8)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "amber",
+      "origin": [21, 50],
+      "bounds": [10.259, 35, 21.481, 30],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1420, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1604, 1, "none"],
+        [1840, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2340, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "leurbost-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 52],
+      "bounds": [65.792, 33.5, 28.416, 37],
+      "cues": [
+        [0, 0, "translate(-30%,1%) rotate(-22deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(-30%,-11%) rotate(-2deg) scale(1.634)", "ease-out"],
+        [445, 1, "translate(-30%,-11%) rotate(0deg) scale(1.514)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(22deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [80, 54],
+      "bounds": [76.232, 50, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.5],
+      "bounds": [35.5, 83.03, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.08,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

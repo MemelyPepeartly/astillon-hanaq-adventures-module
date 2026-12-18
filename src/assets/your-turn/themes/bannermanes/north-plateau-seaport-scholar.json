@@ -1,0 +1,181 @@
+{
+  "id": "bannermanes-north-plateau-seaport-scholar",
+  "title": "North Plateau Seaport Scholar",
+  "description": "The Floating Page",
+  "layers": [
+    {
+      "file": "north-plateau-seaport-scholar-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [19.209, 9.5, 65.582, 67],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "grimoire.png",
+      "role": "front",
+      "motion": "pages",
+      "origin": [77, 58],
+      "bounds": [57.5, 40.89, 39, 34.221],
+      "angle": 6,
+      "cues": [
+        [0, 0, "translate(17%,9%) rotate(11deg)"],
+        [470, 0, "translate(17%,9%) rotate(11deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [780, 1, "translate(-0.646%,-0.342%) rotate(-0.715deg)", "ease-out"],
+        [925, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(14.28%,7.56%) rotate(-7.04deg)"]
+      ]
+    },
+    {
+      "file": "north-plateau-seaport-scholar-mask.png",
+      "role": "front",
+      "motion": "mask",
+      "origin": [80, 32],
+      "bounds": [70.078, 19, 19.844, 26],
+      "cues": [
+        [0, 0, "translate(-4%,22%) rotate(-19deg) scale(0.13)"],
+        [776, 0, "translate(-4%,22%) rotate(-19deg) scale(0.13)", "cubic-bezier(.14,.76,.25,1)"],
+        [1187, 1, "translate(0%,-2%) rotate(6deg) scale(1.09)", "ease-out"],
+        [1332, 1, "none"],
+        [1750, 1, "translate(0%,-2%)"],
+        [2350, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2740, 0, "translate(-1%,24%) rotate(0deg) scale(0.13)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "illumination",
+      "origin": [78, 42],
+      "bounds": [64.753, 23.5, 26.494, 37],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [812, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [996, 1, "none"],
+        [1232, 0.84, "translate(0.9%,-6.4%) rotate(4deg) scale(1.08)"],
+        [1732, 0, "translate(2%,-16%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "north-plateau-seaport-scholar-courier.png",
+      "role": "back",
+      "motion": "courier",
+      "origin": [24, 25],
+      "bounds": [11.827, 12, 24.346, 26],
+      "cues": [
+        [0, 0, "translate(-24%,18%) rotate(-14deg) scale(0.42)"],
+        [544, 0, "translate(-24%,18%) rotate(-14deg) scale(0.42)", "ease-out"],
+        [929, 1, "translate(-12.24%,-6%) rotate(-7.56deg) scale(1.025)", "ease-in-out"],
+        [1250, 1, "none", "ease-in-out"],
+        [1579, 1, "translate(2%,3%) rotate(3.92deg) scale(1)"],
+        [1849, 1, "none"],
+        [2440, 1, "none", "ease-in"],
+        [2890, 0, "translate(21.6%,18%) rotate(14deg) scale(0.46)"]
+      ]
+    },
+    {
+      "file": "north-plateau-seaport-scholar-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [21, 53],
+      "bounds": [2, 34.643, 38, 36.714],
+      "cues": [
+        [0, 0, "translate(82%,11%) rotate(34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(36%,-13%) rotate(5deg) scale(1.474)"],
+        [447, 1, "translate(29%,-14%) rotate(0deg) scale(1.434)", "ease-in-out"],
+        [625, 1, "translate(16.24%,-17%) rotate(-8deg) scale(1.25)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(-17deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [29, 43],
+      "bounds": [25.232, 39, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-blue.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 78.5],
+      "bounds": [18.5, 67.793, 63, 21.414],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-aerilon-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 89.5],
+      "bounds": [35.5, 85.24, 29, 8.52],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 78.5,
+    "width": 40,
+    "height": 6.2,
+    "color": "#ffefb6",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-blue.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 89.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#362014",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-aerilon-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "bannermanes-scaletip",
+  "title": "Scaletip",
+  "description": "A Drop of Jade",
+  "layers": [
+    {
+      "file": "scaletip-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14, 9, 68, 68],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "scaletip-potion.png",
+      "role": "front",
+      "motion": "potion",
+      "origin": [28, 33],
+      "bounds": [10, 16.624, 36, 32.752],
+      "cues": [
+        [0, 0, "translate(-14%,12%) rotate(82deg) scale(0.32)"],
+        [421, 0, "translate(-14%,12%) rotate(82deg) scale(0.32)", "cubic-bezier(.14,.76,.25,1)"],
+        [858, 1, "rotate(18deg)"],
+        [1190, 1, "rotate(-47deg)"],
+        [1450, 1, "rotate(-42deg)"],
+        [1930, 1, "none"],
+        [2460, 1, "none"],
+        [2860, 0, "translate(-19%,15%) rotate(-31deg) scale(0.56)"]
+      ]
+    },
+    {
+      "file": "orb.png",
+      "role": "front",
+      "motion": "droplet",
+      "origin": [13, 50],
+      "bounds": [8.5, 45.646, 9, 8.708],
+      "cues": [
+        [0, 0, "translate(0%,-22%) rotate(0deg) scale(0.24)"],
+        [1040, 0, "translate(0%,-22%) rotate(0deg) scale(0.24)"],
+        [1200, 1, "translate(0%,-12%)", "ease-in"],
+        [1475, 1, "translate(0%,7%)"],
+        [1570, 0, "translate(0%,8%) rotate(0deg) scale(0.25)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "front",
+      "motion": "splash",
+      "origin": [20, 61],
+      "bounds": [3.5, 46.61, 33, 28.779],
+      "cues": [
+        [0, 0, "scale(0.13)"],
+        [1417, 0, "scale(0.13)", "cubic-bezier(.14,.76,.25,1)"],
+        [1645, 1, "scale(1.18)", "ease-out"],
+        [1790, 1, "none"],
+        [2362, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2752, 0, "scale(0.35)"]
+      ]
+    },
+    {
+      "file": "breeze.png",
+      "role": "back",
+      "motion": "breeze",
+      "origin": [77, 23],
+      "bounds": [60.194, 6, 33.611, 34],
+      "cues": [
+        [0, 0, "translate(15%,2%) rotate(-44deg) scale(0.6)"],
+        [658, 0, "translate(15%,2%) rotate(-44deg) scale(0.6)", "ease-out"],
+        [1238, 1, "none"],
+        [2280, 1, "translate(-6.3%,-0.84%) rotate(17.6deg) scale(1)"],
+        [2720, 0, "translate(-15%,-2%) rotate(44deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "scaletip-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [79, 50],
+      "bounds": [60.337, 30, 37.326, 40],
+      "cues": [
+        [0, 0, "translate(20%,-24%) rotate(201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(-29%,-9%) rotate(-6deg) scale(1.55)"],
+        [461, 1, "translate(-29%,-9%) rotate(0deg) scale(1.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-76deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [71, 40],
+      "bounds": [67.232, 36, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1320, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1463, 1, "scale(1.2)"],
+        [1632, 1, "none"],
+        [1890, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-11%,8%) rotate(-7deg)"],
+    [475, 0, "translate(-11%,8%) rotate(-7deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [785, 1, "translate(0.418%,-0.304%) rotate(0.455deg)", "ease-out"],
+    [930, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(-9.24%,6.72%) rotate(4.48deg)"]
+  ]
+}

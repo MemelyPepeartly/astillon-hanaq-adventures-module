@@ -1,0 +1,166 @@
+{
+  "id": "bannermanes-fort-advocacy",
+  "title": "Fort Advocacy",
+  "description": "Gallop on the Rails",
+  "layers": [
+    {
+      "file": "fort-advocacy-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [15.261, 10, 65.479, 66],
+      "cues": [
+        [0, 0, "translate(7%,3.24%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,3.24%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "fort-advocacy-rails.png",
+      "role": "back",
+      "motion": "rails",
+      "origin": [47, 54],
+      "bounds": [5, 31.335, 84, 45.33],
+      "angle": 7,
+      "cues": [
+        [0, 0, "rotate(46deg) scale(0.42)"],
+        [253, 0, "rotate(46deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [748, 1, "rotate(-4deg)", "ease-out"],
+        [893, 1, "none"],
+        [1580, 1, "rotate(-6deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(-28.52deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "fort-advocacy-charger.png",
+      "role": "front",
+      "motion": "charger",
+      "origin": [30, 61],
+      "bounds": [2.402, 25, 37.196, 38],
+      "cues": [
+        [0, 0, "translate(28%,3%) rotate(9deg) scale(0.34)"],
+        [390, 0, "translate(28%,3%) rotate(9deg) scale(0.34)", "cubic-bezier(.14,.76,.25,1)"],
+        [872, 1, "translate(4%,3%) rotate(-9deg) scale(0.97)"],
+        [1090, 1, "translate(0%,-4%) rotate(12deg) scale(1.07)"],
+        [1430, 1, "none"],
+        [1680, 1, "translate(-1%,-1%)"],
+        [2400, 1, "none"],
+        [2800, 0, "translate(-29%,-3%) rotate(-17deg) scale(0.75)"]
+      ]
+    },
+    {
+      "file": "cloud.png",
+      "role": "back",
+      "motion": "dust",
+      "origin": [22, 61],
+      "bounds": [7.5, 50.598, 29, 20.804],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1360, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1544, 1, "none"],
+        [1780, 0.84, "translate(-4.05%,-1.2%) rotate(4deg) scale(1.08)"],
+        [2280, 0, "translate(-9%,-3%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "fort-advocacy-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 53],
+      "bounds": [62.023, 34.5, 35.954, 37],
+      "cues": [
+        [0, 0, "translate(-83%,11%) rotate(-34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(-37%,-13%) rotate(-5deg) scale(1.514)"],
+        [447, 1, "translate(-30%,-14%) rotate(0deg) scale(1.474)", "ease-in-out"],
+        [625, 1, "translate(-16.8%,-17%) rotate(8deg) scale(1.25)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-58deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 43],
+      "bounds": [68.232, 39, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-sea.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.583, 63, 19.833],
+      "cues": [
+        [0, 0, "translate(-19%,0%) rotate(0deg)"],
+        [564, 0, "translate(-19%,0%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [874, 1, "translate(0.722%,0%) rotate(0deg)", "ease-out"],
+        [1019, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-15.96%,0%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#f6fdff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-sea.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#19304d",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-18%,3%) rotate(-5deg)"],
+    [442, 0, "translate(-18%,3%) rotate(-5deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [752, 1, "translate(0.684%,-0.114%) rotate(0.325deg)", "ease-out"],
+    [897, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(-15.12%,2.52%) rotate(3.2deg)"]
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "bannermanes-goldenport",
+  "title": "Goldenport",
+  "description": "All Aboard",
+  "layers": [
+    {
+      "file": "goldenport-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 41],
+      "bounds": [18.773, 7, 66.455, 68],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "goldenport-arch.png",
+      "role": "back",
+      "motion": "arch",
+      "origin": [53, 43],
+      "bounds": [17.272, 5, 71.457, 76],
+      "cues": [
+        [0, 0, "translate(0%,-32%) rotate(-4deg) scale(0.84)"],
+        [154, 0, "translate(0%,-32%) rotate(-4deg) scale(0.84)", "ease-in"],
+        [444, 1, "translate(0%,1%) rotate(1deg) scale(1.02)", "ease-out"],
+        [572, 1, "translate(0%,-3%) rotate(-3deg) scale(1)"],
+        [714, 1, "none"],
+        [2490, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2840, 0, "translate(0%,9%) rotate(4deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "gear.png",
+      "role": "front",
+      "motion": "drive",
+      "origin": [81, 52],
+      "bounds": [65.5, 36.581, 31, 30.837],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-139deg) scale(0.48)"],
+        [511, 0, "translate(0%,0%) rotate(-139deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [1001, 1, "none"],
+        [2470, 1, "rotate(139deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(278deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "goldenport-pinion.png",
+      "role": "front",
+      "motion": "pinion",
+      "origin": [73, 31],
+      "bounds": [62.5, 20.528, 21, 20.944],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(189deg) scale(0.48)"],
+        [679, 0, "translate(0%,0%) rotate(189deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [1169, 1, "none"],
+        [2470, 1, "rotate(-189deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(-378deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "cloud.png",
+      "role": "back",
+      "motion": "steam",
+      "origin": [23, 24],
+      "bounds": [5.5, 11.446, 35, 25.109],
+      "angle": 12,
+      "cues": [
+        [0, 0, "translate(16%,11%) rotate(17deg) scale(0.6)"],
+        [743, 0, "translate(16%,11%) rotate(17deg) scale(0.6)", "ease-out"],
+        [1323, 1, "none"],
+        [2280, 1, "translate(-6.72%,-4.62%) rotate(-6.8deg) scale(1)"],
+        [2720, 0, "translate(-16%,-11%) rotate(-17deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "goldenport-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [21, 50],
+      "bounds": [3, 32.094, 36, 35.811],
+      "cues": [
+        [0, 0, "translate(-20%,-24%) rotate(-201deg) scale(0.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [280, 1, "translate(29%,-9%) rotate(6deg) scale(1.706)"],
+        [461, 1, "translate(29%,-9%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1180, 1, "rotate(-7deg)"],
+        [1400, 1, "rotate(1deg)"],
+        [1490, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(-91deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [29, 40],
+      "bounds": [25.232, 36, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1500, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1643, 1, "scale(1.2)"],
+        [1812, 1, "none"],
+        [2070, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-bronze.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.083, 63, 20.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff7cc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.076,
+    "motionLayer": "plate-bronze.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#46250f",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

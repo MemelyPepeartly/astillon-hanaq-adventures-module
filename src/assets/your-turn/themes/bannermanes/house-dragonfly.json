@@ -1,0 +1,167 @@
+{
+  "id": "bannermanes-house-dragonfly",
+  "title": "House 4 · Dragonfly",
+  "description": "Across the Lilies",
+  "layers": [
+    {
+      "file": "house-dragonfly-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [15.018, 9.5, 65.964, 67],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "lily.png",
+      "role": "front",
+      "motion": "bloom",
+      "origin": [21, 58],
+      "bounds": [3.5, 40.728, 35, 34.543],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(104deg)"],
+        [488, 0, "scale(0.23) rotate(104deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [798, 1, "scale(1.08) rotate(-5.2deg)", "ease-out"],
+        [943, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(-67.6deg)"]
+      ]
+    },
+    {
+      "file": "house-dragonfly-dart.png",
+      "role": "front",
+      "motion": "dart",
+      "origin": [23, 32],
+      "bounds": [5, 16.885, 36, 30.229],
+      "cues": [
+        [0, 0, "translate(-21%,19%) rotate(20deg) scale(0.55)"],
+        [360, 0, "translate(-21%,19%) rotate(20deg) scale(0.55)", "ease-out"],
+        [746, 1, "translate(0%,-10%) rotate(8deg) scale(1)"],
+        [929, 1, "translate(0%,-9%) rotate(-2deg) scale(1)"],
+        [1220, 1, "translate(12%,-5%) rotate(32deg) scale(1)"],
+        [1585, 1, "none"],
+        [1780, 1, "translate(0%,5%)"],
+        [1950, 1, "none"],
+        [2300, 1, "translate(-1%,-2%)"],
+        [2620, 0, "translate(33%,-30%) rotate(58deg) scale(0.55)"]
+      ]
+    },
+    {
+      "file": "blossoms.png",
+      "role": "back",
+      "motion": "petals",
+      "origin": [69, 24],
+      "bounds": [54.524, 8.5, 28.953, 31],
+      "cues": [
+        [0, 0, "translate(-10%,-15%) rotate(-48deg) scale(0.6)"],
+        [460, 0, "translate(-10%,-15%) rotate(-48deg) scale(0.6)", "ease-out"],
+        [1040, 1, "none"],
+        [2280, 1, "translate(4.2%,6.3%) rotate(19.2deg) scale(1)"],
+        [2720, 0, "translate(10%,15%) rotate(48deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "house-dragonfly-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 52],
+      "bounds": [63.834, 32, 32.332, 40],
+      "angle": 5,
+      "cues": [
+        [0, 0, "translate(-83%,12%) rotate(-34deg) scale(0.6)", "ease-out"],
+        [262, 1, "translate(-37%,-12%) rotate(-5deg) scale(1.4)"],
+        [447, 1, "translate(-30%,-13%) rotate(0deg) scale(1.36)", "ease-in-out"],
+        [625, 1, "translate(-16.8%,-16%) rotate(8deg) scale(1.25)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(21deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 42],
+      "bounds": [68.232, 38, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1810, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1953, 1, "scale(1.2)"],
+        [2122, 1, "none"],
+        [2380, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,14%) rotate(0deg)"],
+    [425, 0, "translate(0%,14%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [735, 1, "translate(0%,-0.532%) rotate(0deg)", "ease-out"],
+    [880, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,11.76%) rotate(0deg)"]
+  ]
+}

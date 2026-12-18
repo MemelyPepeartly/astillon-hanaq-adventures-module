@@ -1,0 +1,177 @@
+{
+  "id": "bannermanes-wati",
+  "title": "Wati",
+  "description": "The Bone House",
+  "layers": [
+    {
+      "file": "wati-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [13.534, 8, 68.931, 70],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "back",
+      "motion": "light",
+      "origin": [23, 30],
+      "bounds": [13.691, 17, 18.617, 26],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [923, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1107, 1, "none"],
+        [1343, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [1843, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "wati-crossbones.png",
+      "role": "front",
+      "motion": "crossbones",
+      "origin": [24, 29],
+      "bounds": [7.5, 12.895, 33, 32.21],
+      "cues": [
+        [0, 0, "rotate(-127deg) scale(0.42)"],
+        [625, 0, "rotate(-127deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [1120, 1, "rotate(-4deg)", "ease-out"],
+        [1265, 1, "none"],
+        [1580, 1, "rotate(-8deg)", "ease-in-out"],
+        [2620, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3010, 0, "rotate(78.74deg) scale(0.38)"]
+      ]
+    },
+    {
+      "file": "wati-brazier.png",
+      "role": "front",
+      "motion": "brazier",
+      "origin": [21, 57],
+      "bounds": [8.471, 41, 25.057, 32],
+      "cues": [
+        [0, 0, "translate(-16%,12%) rotate(4deg)"],
+        [376, 0, "translate(-16%,12%) rotate(4deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [686, 1, "translate(0.608%,-0.456%) rotate(-0.26deg)", "ease-out"],
+        [831, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-13.44%,10.08%) rotate(-2.56deg)"]
+      ]
+    },
+    {
+      "file": "aerilon-spell.png",
+      "role": "front",
+      "motion": "wisp",
+      "origin": [22, 43],
+      "bounds": [11.331, 29.5, 21.339, 27],
+      "cues": [
+        [0, 0, "translate(-3%,12%) rotate(-25deg) scale(0.6)"],
+        [800, 0, "translate(-3%,12%) rotate(-25deg) scale(0.6)", "ease-out"],
+        [1380, 1, "none"],
+        [2280, 1, "translate(1.26%,-5.04%) rotate(10deg) scale(1)"],
+        [2720, 0, "translate(3%,-12%) rotate(25deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "wati-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 54],
+      "bounds": [63.054, 36.5, 33.892, 35],
+      "cues": [
+        [0, 0, "translate(-30%,-45%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(-30%,-12%) rotate(0deg) scale(1.51)", "ease-out"],
+        [310, 1, "translate(-30%,-15%) rotate(0deg) scale(1.64)"],
+        [448, 1, "translate(-30%,-13%) rotate(0deg) scale(1.6)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(43deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [87, 58],
+      "bounds": [83.232, 54, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-bronze.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 67.083, 63, 20.833],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-9.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.826, 29, 8.347],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff7cc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.09,
+    "motionLayer": "plate-bronze.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 14.8,
+    "height": 2.48,
+    "color": "#46250f",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-9.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

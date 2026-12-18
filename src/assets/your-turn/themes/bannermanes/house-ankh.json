@@ -1,0 +1,160 @@
+{
+  "id": "bannermanes-house-ankh",
+  "title": "House 3 · Ankh",
+  "description": "Light Through Ruby",
+  "layers": [
+    {
+      "file": "house-ankh-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 42],
+      "bounds": [17.091, 7, 69.817, 70],
+      "cues": [
+        [0, 0, "translate(-7%,-15.66%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,-15.66%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "aerilon-orrery.png",
+      "role": "back",
+      "motion": "sun",
+      "origin": [51, 42],
+      "bounds": [11.5, 3.302, 79, 77.396],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(28deg) scale(0.48)"],
+        [264, 0, "translate(0%,0%) rotate(28deg) scale(0.48)", "cubic-bezier(.14,.76,.25,1)"],
+        [754, 1, "none"],
+        [2470, 1, "rotate(-28deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2860, 0, "translate(0%,0%) rotate(-56deg) scale(0.52)"]
+      ]
+    },
+    {
+      "file": "ruby.png",
+      "role": "front",
+      "motion": "gem",
+      "origin": [80, 44],
+      "bounds": [68.878, 26, 22.244, 36],
+      "cues": [
+        [0, 0, "translate(0%,23%) rotate(0deg) scale(0.1)"],
+        [360, 0, "translate(0%,23%) rotate(0deg) scale(0.1)", "cubic-bezier(.14,.76,.25,1)"],
+        [885, 1, "none"],
+        [1550, 1, "translate(0%,-4%) rotate(0deg) scale(1.13)"],
+        [2360, 1, "none"],
+        [2710, 0, "translate(0%,-20%) rotate(0deg) scale(0.14)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "refraction",
+      "origin": [80, 39],
+      "bounds": [63.889, 16.5, 32.222, 45],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [1158, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1342, 1, "none"],
+        [1578, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [2078, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "house-ankh-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 48],
+      "bounds": [5.589, 27.5, 28.823, 41],
+      "cues": [
+        [0, 0, "translate(30%,-36%) rotate(-12deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-7%) rotate(2deg) scale(1.486)", "ease-out"],
+        [445, 1, "translate(30%,-7%) rotate(0deg) scale(1.366)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(12deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [20, 48],
+      "bounds": [16.232, 44, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1350, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1493, 1, "scale(1.2)"],
+        [1662, 1, "none"],
+        [1920, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.53, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.098,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

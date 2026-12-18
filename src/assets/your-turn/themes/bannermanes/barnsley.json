@@ -1,0 +1,165 @@
+{
+  "id": "bannermanes-barnsley",
+  "title": "Barnsley",
+  "description": "The Opal Hatchling",
+  "layers": [
+    {
+      "file": "barnsley-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 42],
+      "bounds": [14, 8, 68, 68],
+      "cues": [
+        [0, 0, "translate(7%,-6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,-6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "barnsley-opal.png",
+      "role": "front",
+      "motion": "opal",
+      "origin": [21, 51],
+      "bounds": [6.205, 36, 29.589, 30],
+      "cues": [
+        [0, 0, "scale(0.23) rotate(-16deg)"],
+        [400, 0, "scale(0.23) rotate(-16deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [710, 1, "scale(1.08) rotate(0.8deg)", "ease-out"],
+        [855, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "scale(0.35) rotate(10.4deg)"]
+      ]
+    },
+    {
+      "file": "breaker.png",
+      "role": "front",
+      "motion": "foam",
+      "origin": [19, 63],
+      "bounds": [3, 49.047, 32, 27.907],
+      "angle": -12,
+      "cues": [
+        [0, 0, "translate(-27%,8%) rotate(23deg)"],
+        [540, 0, "translate(-27%,8%) rotate(23deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [850, 1, "translate(1.026%,-0.304%) rotate(-1.495deg)", "ease-out"],
+        [995, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-22.68%,6.72%) rotate(-14.72deg)"]
+      ]
+    },
+    {
+      "file": "barnsley-hatchling.png",
+      "role": "front",
+      "motion": "hatchling",
+      "origin": [27, 26],
+      "bounds": [12.935, 10.5, 28.13, 31],
+      "cues": [
+        [0, 0, "translate(-11%,36%) rotate(-58deg) scale(0.42)"],
+        [775, 0, "translate(-11%,36%) rotate(-58deg) scale(0.42)", "ease-out"],
+        [1160, 1, "translate(-5.61%,-6%) rotate(-31.32deg) scale(1.025)", "ease-in-out"],
+        [1481, 1, "none", "ease-in-out"],
+        [1810, 1, "translate(2%,3%) rotate(16.24deg) scale(1)"],
+        [2080, 1, "none"],
+        [2440, 1, "none", "ease-in"],
+        [2890, 0, "translate(9.9%,36%) rotate(58deg) scale(0.46)"]
+      ]
+    },
+    {
+      "file": "barnsley-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 51],
+      "bounds": [62.919, 32.5, 34.161, 37],
+      "cues": [
+        [0, 0, "translate(-30%,-22%) rotate(19deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(-30%,-10%) rotate(-2deg) scale(1.634)", "ease-out"],
+        [445, 1, "translate(-30%,-10%) rotate(0deg) scale(1.514)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-19deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 41],
+      "bounds": [68.232, 37, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-teal.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 65.301, 63, 24.398],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 83.768, 29, 12.463],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 79.3,
+    "width": 32,
+    "height": 6.2,
+    "color": "#e3ffff",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-teal.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#0d3948",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(-6%,9%) rotate(-6deg)"],
+    [480, 0, "translate(-6%,9%) rotate(-6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(0.228%,-0.342%) rotate(0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(-5.04%,7.56%) rotate(3.84deg)"]
+  ]
+}

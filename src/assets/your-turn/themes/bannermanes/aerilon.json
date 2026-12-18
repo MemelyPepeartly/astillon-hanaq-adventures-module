@@ -1,0 +1,209 @@
+{
+  "id": "bannermanes-aerilon",
+  "title": "Aerilon",
+  "description": "Midnight Lessons",
+  "layers": [
+    {
+      "file": "aerilon-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [18, 9.173, 68, 67.654],
+      "cues": [
+        [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "aerilon-orrery.png",
+      "role": "back",
+      "motion": "orrery",
+      "origin": [51, 43],
+      "bounds": [10, 2.832, 82, 80.335],
+      "cues": [
+        [0, 0, "translate(0%,0%) rotate(-90deg) scale(0.3)", "cubic-bezier(.14,.76,.25,1)"],
+        [675, 1, "rotate(-19deg)"],
+        [2445, 1, "rotate(28deg)", "cubic-bezier(.55,.02,.84,.45)"],
+        [2950, 0, "translate(0%,0%) rotate(105deg) scale(0.63)"]
+      ]
+    },
+    {
+      "file": "aerilon-spire.png",
+      "role": "back",
+      "motion": "spire",
+      "origin": [24, 32],
+      "bounds": [10.569, 6, 26.863, 52],
+      "cues": [
+        [0, 0, "none", "linear", "inset(64% 0% 0% 0%)"],
+        [295, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(64% 0% 0% 0%)"],
+        [855, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1000, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2560, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2950, 0, "none", "linear", "inset(64% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "aerilon-wand.png",
+      "role": "back",
+      "motion": "wand",
+      "origin": [95, 48],
+      "bounds": [62.186, 15, 35.629, 36],
+      "cues": [
+        [0, 0, "rotate(43deg)"],
+        [620, 0, "rotate(43deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [932, 1, "rotate(-14.62deg)", "ease-out"],
+        [1077, 1, "none"],
+        [1330, 1, "rotate(6.45deg)", "ease-in-out"],
+        [1630, 1, "rotate(-3.655deg)"],
+        [1990, 1, "rotate(1.075deg)"],
+        [2550, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2940, 0, "rotate(-43deg)"]
+      ]
+    },
+    {
+      "file": "aerilon-spell.png",
+      "role": "front",
+      "motion": "spell",
+      "origin": [79, 39],
+      "bounds": [67.145, 24, 23.71, 30],
+      "cues": [
+        [0, 0, "scale(0.3)"],
+        [768, 0, "translate(2%,16%) rotate(17deg) scale(0.25)", "cubic-bezier(.14,.76,.25,1)"],
+        [1200, 1, "none"],
+        [1580, 0.85, "translate(-2%,-1%) rotate(-5deg) scale(1.12)"],
+        [1840, 1, "none"],
+        [2340, 0.97, "translate(-2%,-3%) rotate(-9deg) scale(0.92)"],
+        [2700, 0, "translate(-4%,-17%) rotate(-19deg) scale(0.4)"]
+      ]
+    },
+    {
+      "file": "aerilon-spellbook.png",
+      "role": "front",
+      "motion": "spellbook",
+      "origin": [80, 59],
+      "bounds": [62, 46.971, 36, 24.058],
+      "angle": 9,
+      "cues": [
+        [0, 0, "translate(14%,13%) rotate(16deg)"],
+        [495, 0, "translate(14%,13%) rotate(16deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [805, 1, "translate(-0.532%,-0.494%) rotate(-1.04deg)", "ease-out"],
+        [950, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(11.76%,10.92%) rotate(-10.24deg)"]
+      ]
+    },
+    {
+      "file": "aerilon-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 53],
+      "bounds": [2.972, 35, 34.057, 36],
+      "cues": [
+        [0, 0, "translate(30%,0%) rotate(-74deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-12%) rotate(2deg) scale(1.676)", "ease-out"],
+        [445, 1, "translate(30%,-12%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(74deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "cast",
+      "origin": [67, 20],
+      "bounds": [61.818, 14.5, 10.363, 11],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [818, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [961, 1, "scale(1.2)"],
+        [1130, 1, "none"],
+        [1388, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [31, 45],
+      "bounds": [27.232, 41, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-blue.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 78.5],
+      "bounds": [18.5, 67.793, 63, 21.414],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-aerilon-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 89.5],
+      "bounds": [35.5, 85.24, 29, 8.52],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 78.5,
+    "width": 40,
+    "height": 6.2,
+    "color": "#ffefb6",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-blue.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 89.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#362014",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-aerilon-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(6%,9%) rotate(6deg)"],
+    [480, 0, "translate(6%,9%) rotate(6deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [790, 1, "translate(-0.228%,-0.342%) rotate(-0.39deg)", "ease-out"],
+    [935, 1, "none"],
+    [2500, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2890, 0, "translate(5.04%,7.56%) rotate(-3.84deg)"]
+  ]
+}

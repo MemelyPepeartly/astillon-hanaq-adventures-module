@@ -1,0 +1,178 @@
+{
+  "id": "bannermanes-trappersville",
+  "title": "Trappersville",
+  "description": "The Arrow Pine",
+  "layers": [
+    {
+      "file": "trappersville-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [48, 43],
+      "bounds": [14.522, 9, 66.957, 68],
+      "cues": [
+        [0, 0, "translate(7%,17.82%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,17.82%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "fir.png",
+      "role": "back",
+      "motion": "firs",
+      "origin": [28, 44],
+      "bounds": [15.907, 20, 24.186, 48],
+      "cues": [
+        [0, 0, "translate(0%,25%) rotate(0deg)"],
+        [324, 0, "translate(0%,25%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [634, 1, "translate(0%,-0.95%) rotate(0deg)", "ease-out"],
+        [779, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(0%,21%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "fir.png",
+      "role": "back",
+      "motion": "pine",
+      "origin": [15, 50],
+      "bounds": [5.174, 30.5, 19.651, 39],
+      "cues": [
+        [0, 0, "none", "linear", "inset(77% 0% 0% 0%)"],
+        [429, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(77% 0% 0% 0%)"],
+        [755, 1, "none", "ease-out", "inset(0% 0% 0% 0%)"],
+        [900, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [2540, 1, "none", "cubic-bezier(.55,.02,.84,.45)", "inset(0% 0% 0% 0%)"],
+        [2930, 0, "none", "linear", "inset(77% 0% 0% 0%)"]
+      ]
+    },
+    {
+      "file": "trappersville-arrow.png",
+      "role": "front",
+      "motion": "arrow",
+      "origin": [22, 39],
+      "bounds": [14.029, 9.5, 15.942, 59],
+      "cues": [
+        [0, 0, "translate(0%,54%)"],
+        [780, 0, "translate(0%,54%)", "cubic-bezier(.14,.76,.25,1)"],
+        [1112, 1, "translate(0%,-4%)"],
+        [1184, 1, "translate(0%,2%)"],
+        [1320, 1, "none"],
+        [2450, 1, "none"],
+        [2720, 0, "translate(0%,-47%)"]
+      ]
+    },
+    {
+      "file": "snowdrift.png",
+      "role": "front",
+      "motion": "powder",
+      "origin": [23, 59],
+      "bounds": [2, 44.405, 42, 29.19],
+      "cues": [
+        [0, 0, "translate(-28%,3%) rotate(-8deg) scale(0.72)"],
+        [919, 0, "translate(-28%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
+        [1439, 1, "none"],
+        [1909, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
+        [2359, 0, "translate(28%,-6%) rotate(8deg) scale(0.91)"]
+      ]
+    },
+    {
+      "file": "trappersville-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [80, 50],
+      "bounds": [66.496, 30, 27.008, 40],
+      "cues": [
+        [0, 0, "translate(-30%,-41%) rotate(-8deg) scale(2.6)", "ease-in"],
+        [216, 1, "translate(-30%,-8%) rotate(0deg) scale(1.31)", "ease-out"],
+        [310, 1, "translate(-30%,-11%) rotate(0deg) scale(1.44)"],
+        [448, 1, "translate(-30%,-9%) rotate(0deg) scale(1.4)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(1%,1%) rotate(3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(-7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(8%,11%) rotate(-8deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [72, 36],
+      "bounds": [68.232, 32, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-green.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 66.061, 63, 22.879],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-plates-7.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 90],
+      "bounds": [35.5, 85.085, 29, 9.831],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [22, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 34,
+    "height": 6.2,
+    "color": "#fff4bc",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "normal",
+    "tracking": 0.038,
+    "motionLayer": "plate-green.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 90,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#433116",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-plates-7.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,19%) rotate(0deg)"],
+    [442, 0, "translate(0%,19%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [752, 1, "translate(0%,-0.722%) rotate(0deg)", "ease-out"],
+    [897, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,15.96%) rotate(0deg)"]
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "bannermanes-stompi",
+  "title": "Stompi",
+  "description": "Opening Night",
+  "layers": [
+    {
+      "file": "stompi-scene.png",
+      "role": "back",
+      "motion": "scene",
+      "origin": [52, 43],
+      "bounds": [17.688, 8.5, 68.624, 69],
+      "cues": [
+        [0, 0, "translate(-7%,12.42%) rotate(-10deg) scale(0.42)"],
+        [120, 0, "translate(-7%,12.42%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-5%,3%) rotate(6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "left-curtain.png",
+      "role": "back",
+      "motion": "curtain-left",
+      "origin": [31, 43],
+      "bounds": [2.378, 14, 57.245, 58],
+      "cues": [
+        [0, 0, "translate(20%,0%) rotate(-8deg)"],
+        [448, 0, "translate(20%,0%) rotate(-8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [758, 1, "translate(-0.76%,0%) rotate(0.52deg)", "ease-out"],
+        [903, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(16.8%,0%) rotate(5.12deg)"]
+      ]
+    },
+    {
+      "file": "right-curtain.png",
+      "role": "back",
+      "motion": "curtain-right",
+      "origin": [69, 43],
+      "bounds": [40.303, 14, 57.394, 58],
+      "cues": [
+        [0, 0, "translate(-20%,0%) rotate(8deg)"],
+        [448, 0, "translate(-20%,0%) rotate(8deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [758, 1, "translate(0.76%,0%) rotate(-0.52deg)", "ease-out"],
+        [903, 1, "none"],
+        [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2970, 0, "translate(-16.8%,0%) rotate(-5.12deg)"]
+      ]
+    },
+    {
+      "file": "stompi-flag.png",
+      "role": "front",
+      "motion": "flag",
+      "origin": [68, 49],
+      "bounds": [66, 21.38, 30, 27.24],
+      "cues": [
+        [0, 0, "translate(0%,12%) rotate(-24deg)"],
+        [638, 0, "translate(0%,12%) rotate(-24deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [933, 1, "rotate(9.12deg)", "ease-out"],
+        [1078, 1, "none"],
+        [1293, 1, "rotate(-3.12deg)", "ease-in-out"],
+        [1623, 1, "rotate(2.16deg)", "ease-in-out"],
+        [2088, 1, "rotate(-1.08deg)", "ease-in-out"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,12%) rotate(-24deg)"]
+      ]
+    },
+    {
+      "file": "music.png",
+      "role": "front",
+      "motion": "fanfare",
+      "origin": [77, 57],
+      "bounds": [64.003, 40, 25.994, 34],
+      "cues": [
+        [0, 0, "translate(-8%,12%) rotate(-14deg) scale(0.6)"],
+        [868, 0, "translate(-8%,12%) rotate(-14deg) scale(0.6)", "ease-out"],
+        [1448, 1, "none"],
+        [2280, 1, "translate(3.36%,-5.04%) rotate(5.6deg) scale(1)"],
+        [2720, 0, "translate(8%,-12%) rotate(14deg) scale(0.6)"]
+      ]
+    },
+    {
+      "file": "sparks.png",
+      "role": "front",
+      "motion": "footlights",
+      "origin": [27, 38],
+      "bounds": [16.617, 23.5, 20.765, 29],
+      "cues": [
+        [0, 0, "scale(0.2)"],
+        [874, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1058, 1, "none"],
+        [1294, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
+        [1794, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "stompi-badge.png",
+      "role": "front",
+      "motion": "badge",
+      "origin": [20, 52],
+      "bounds": [2.574, 34, 34.851, 36],
+      "cues": [
+        [0, 0, "translate(30%,12%) rotate(-28deg) scale(0.18)", "cubic-bezier(.14,.76,.25,1)"],
+        [285, 1, "translate(30%,-11%) rotate(2deg) scale(1.676)", "ease-out"],
+        [445, 1, "translate(30%,-11%) rotate(0deg) scale(1.556)", "cubic-bezier(.14,.76,.25,1)"],
+        [788, 1, "translate(-1%,1%) rotate(-3deg) scale(1.04)", "ease-out"],
+        [925, 1, "none"],
+        [1540, 1, "translate(0%,-1%)", "ease-in-out"],
+        [2230, 1, "none"],
+        [2510, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2760, 1, "translate(0%,-2%) rotate(7deg) scale(1.075)", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(-8%,11%) rotate(28deg) scale(0.16)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "polish",
+      "origin": [28, 42],
+      "bounds": [24.232, 38, 7.537, 8],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1050, 0, "scale(0.1) rotate(-69deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1193, 1, "scale(1.2)"],
+        [1362, 1, "none"],
+        [1620, 0, "rotate(45deg) scale(1.4)"]
+      ]
+    },
+    {
+      "file": "plate-wine.png",
+      "role": "front",
+      "motion": "nameplate",
+      "origin": [50, 77.5],
+      "bounds": [18.5, 70.147, 63, 14.705],
+      "cues": [
+        [0, 0, "translate(0%,11%) rotate(0deg)"],
+        [528, 0, "translate(0%,11%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [838, 1, "translate(0%,-0.418%) rotate(0deg)", "ease-out"],
+        [983, 1, "none"],
+        [2530, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2920, 0, "translate(0%,9.24%) rotate(0deg)"]
+      ]
+    },
+    {
+      "file": "tab-bakersville-8.png",
+      "role": "front",
+      "motion": "turn-tab",
+      "origin": [50, 87.5],
+      "bounds": [35.5, 83.03, 29, 8.94],
+      "cues": [
+        [0, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)"],
+        [670, 0, "translate(0%,-6%) rotate(0deg) scale(0.56)", "cubic-bezier(.14,.76,.25,1)"],
+        [915, 1, "translate(0%,0.65%) rotate(0deg) scale(1.05)", "ease-out"],
+        [1060, 1, "none"],
+        [2390, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [2780, 0, "translate(0%,-7%) rotate(0deg) scale(0.53)"]
+      ]
+    }
+  ],
+  "portrait": [26, 17, 52, 57],
+  "name": {
+    "x": 50,
+    "y": 77.5,
+    "width": 43,
+    "height": 6.2,
+    "color": "#fff0ce",
+    "font": "Baskerville, \"Palatino Linotype\", Georgia, serif",
+    "weight": 700,
+    "style": "italic",
+    "tracking": 0.038,
+    "motionLayer": "plate-wine.png"
+  },
+  "label": {
+    "x": 50,
+    "y": 87.5,
+    "width": 17.4,
+    "height": 2.48,
+    "color": "#441920",
+    "font": "Arial, sans-serif",
+    "weight": 800,
+    "tracking": 0.09,
+    "motionLayer": "tab-bakersville-8.png"
+  },
+  "portraitCues": [
+    [0, 0, "translate(0%,20%) rotate(0deg)"],
+    [515, 0, "translate(0%,20%) rotate(0deg)", "cubic-bezier(.14,.76,.25,1)"],
+    [825, 1, "translate(0%,-0.76%) rotate(0deg)", "ease-out"],
+    [970, 1, "none"],
+    [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+    [2970, 0, "translate(0%,16.8%) rotate(0deg)"]
+  ]
+}

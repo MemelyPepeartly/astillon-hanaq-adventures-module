@@ -1443,7 +1443,13 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     const selected = inherits && own == null ? "" : turnStyle(own);
     const option = (id: string, text: string) => `<option value="${escapeHtml(id)}"${selected === id ? " selected" : ""}>${text}</option>`;
     const styleName = (id: string) => label(`Styles.${id}`);
-    const options = [ELECTRIC_IMPACT, ...turnCatalog.map(entry => entry.id)].map(id => option(id, styleName(id)));
+    const options = [option(ELECTRIC_IMPACT, styleName(ELECTRIC_IMPACT))];
+    const badges: string[] = [];
+    for (const { id } of turnCatalog) {
+      const group = id.startsWith("bannermanes-") ? badges : options;
+      group.push(option(id, styleName(id)));
+    }
+    if (badges.length) options.push(`<optgroup label="${label("BannermanesBadges")}">${badges.join("")}</optgroup>`);
     if (inherits) options.unshift(option("", `${label("InheritStyle")} (${styleName(turnStyle(flagRaw(baseActor, STYLE_FLAG)))})`));
     // DialogV2 owns the surrounding form. Nested forms are discarded by HTML parsing.
     return `<div class="astillon-yt-editor">
