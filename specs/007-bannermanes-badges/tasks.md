@@ -11,6 +11,10 @@
 - [x] T006 Packaged 0.14.1 locally.
 - [x] T007 Published [0.14.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.1) at `c6ed017`. [Build](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50358844862) and [Build and Release](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50358844958) succeeded. Confirmed the release tag, public manifest version and uploaded ZIP.
 
+- [x] T008 (FR-024, DATA-007, PERF-007) Revised the six guild scenes in `themes/bannermanes` and refreshed both full preview reels. All insignias are unchanged.
+- [x] T009 Packaged 0.14.2 locally.
+- [ ] T010 Publish 0.14.2 and confirm the release assets.
+
 ## Live acceptance
 
 - [ ] A001 Observe the [real Foundry scenarios](spec.md#real-foundry-acceptance) on GM and player clients.

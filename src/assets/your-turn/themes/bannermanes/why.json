@@ -42,12 +42,12 @@
       "angle": -15,
       "cues": [
         [0, 0, "scale(0.1)"],
-        [657, 0, "scale(0.2) rotate(20deg)", "cubic-bezier(.14,.76,.25,1)"],
-        [782, 1, "scale(1.2)"],
-        [942, 0.95, "none"],
-        [1357, 0.3, "scale(0.87)"],
-        [1657, 0.9, "scale(1.07)"],
-        [2430, 0.8, "none"],
+        [1030, 0, "scale(0.2) rotate(20deg)", "cubic-bezier(.14,.76,.25,1)"],
+        [1200, 0.82, "none"],
+        [1270, 0.3, "scale(0.87)"],
+        [1320, 1, "scale(1.12)"],
+        [1657, 0.72, "none"],
+        [2430, 0.56, "none"],
         [2670, 0, "scale(1.2)"]
       ]
     },
@@ -55,15 +55,14 @@
       "file": "why-bolt.png",
       "role": "front",
       "motion": "bolt",
-      "origin": [78, 33],
-      "bounds": [68.388, 14.5, 19.225, 37],
+      "origin": [82, 15],
+      "bounds": [75.765, 3, 12.47, 24],
       "cues": [
         [0, 0, "translate(2%,-6%)", "linear", "inset(0% 0% 96% 0%)"],
-        [949, 0, "translate(2%,-6%)", "linear", "inset(0% 0% 96% 0%)"],
-        [1048, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
-        [1124, 0.2, "none", "linear", "inset(0% 0% 0% 0%)"],
-        [1173, 1, "scale(1.12)", "linear", "inset(0% 0% 0% 0%)"],
-        [1310, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1150, 0, "translate(2%,-6%)", "linear", "inset(0% 0% 96% 0%)"],
+        [1260, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
+        [1315, 1, "translate(-1%,6%) scale(1.16)", "ease-out", "inset(0% 0% 0% 0%)"],
+        [1510, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
         [2400, 1, "none", "linear", "inset(0% 0% 0% 0%)"],
         [2630, 0, "translate(0%,-9%)", "linear", "inset(0% 0% 96% 0%)"]
       ]
@@ -76,10 +75,69 @@
       "bounds": [65.827, 24, 24.346, 34],
       "cues": [
         [0, 0, "scale(0.2)"],
-        [1170, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
-        [1354, 1, "none"],
+        [1290, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
+        [1480, 1, "none"],
         [1590, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
         [2090, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+      ]
+    },
+    {
+      "file": "why-question.png",
+      "role": "front",
+      "motion": "question-left",
+      "origin": [68.5, 43],
+      "bounds": [62.935, 35, 11.13, 16],
+      "angle": -21,
+      "cues": [
+        [0, 0, "translate(9.5%,15%) rotate(27deg) scale(0.12)"],
+        [685, 0, "translate(9.5%,15%) rotate(27deg) scale(0.12)", "ease-out"],
+        [820, 1, "translate(4%,5%) rotate(12deg) scale(0.85)", "ease-out"],
+        [978, 1, "translate(0%,-1%) rotate(-5deg) scale(1.08)", "ease-in-out"],
+        [1160, 1, "none"],
+        [1315, 1, "none", "ease-out"],
+        [1430, 1, "translate(-1%,1%) rotate(-9deg) scale(1.08)", "ease-in-out"],
+        [1680, 1, "none", "ease-in-out"],
+        [2220, 1, "translate(0%,-1%)", "ease-in"],
+        [2490, 0, "translate(9.5%,15%) rotate(27deg) scale(0.12)"]
+      ]
+    },
+    {
+      "file": "why-question.png",
+      "role": "front",
+      "motion": "question-right",
+      "origin": [87.5, 43],
+      "bounds": [81.935, 35, 11.13, 16],
+      "angle": 21,
+      "cues": [
+        [0, 0, "translate(-9.5%,15%) rotate(-27deg) scale(0.12)"],
+        [775, 0, "translate(-9.5%,15%) rotate(-27deg) scale(0.12)", "ease-out"],
+        [910, 1, "translate(-4%,5%) rotate(-12deg) scale(0.85)", "ease-out"],
+        [1068, 1, "translate(0%,-1%) rotate(5deg) scale(1.08)", "ease-in-out"],
+        [1250, 1, "none"],
+        [1315, 1, "none", "ease-out"],
+        [1430, 1, "translate(1%,1%) rotate(9deg) scale(1.08)", "ease-in-out"],
+        [1680, 1, "none", "ease-in-out"],
+        [2270, 1, "translate(0%,-1%)", "ease-in"],
+        [2540, 0, "translate(-9.5%,15%) rotate(-27deg) scale(0.12)"]
+      ]
+    },
+    {
+      "file": "why-question.png",
+      "role": "front",
+      "motion": "question-center",
+      "origin": [78, 36],
+      "bounds": [71.043, 26, 13.914, 20],
+      "cues": [
+        [0, 0, "translate(0%,22%) rotate(-14deg) scale(0.12)"],
+        [865, 0, "translate(0%,22%) rotate(-14deg) scale(0.12)", "ease-out"],
+        [1020, 1, "translate(0%,8%) rotate(-4deg) scale(0.85)", "ease-out"],
+        [1180, 1, "translate(0%,-1%) rotate(3deg) scale(1.08)", "ease-in-out"],
+        [1270, 1, "none"],
+        [1315, 1, "translate(0%,3%) scale(0.85)", "ease-out"],
+        [1430, 1, "translate(0%,1%) scale(1.14)", "ease-in-out"],
+        [1680, 1, "none", "ease-in-out"],
+        [2320, 1, "translate(0%,-1%)", "ease-in"],
+        [2590, 0, "translate(0%,22%) rotate(-14deg) scale(0.12)"]
       ]
     },
     {

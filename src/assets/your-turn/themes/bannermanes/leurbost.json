@@ -8,7 +8,7 @@
       "role": "back",
       "motion": "scene",
       "origin": [48, 43],
-      "bounds": [14.761, 9.5, 66.478, 67],
+      "bounds": [14.5, 9.5, 67, 67],
       "cues": [
         [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
         [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
@@ -19,11 +19,42 @@
       ]
     },
     {
+      "file": "leurbost-sand.png",
+      "role": "back",
+      "motion": "dunes",
+      "origin": [53, 58],
+      "bounds": [17, 46, 72, 24],
+      "angle": -8,
+      "cues": [
+        [0, 0, "translate(14%,-4%) scale(0.55)"],
+        [520, 0, "translate(14%,-4%) scale(0.55)", "ease-out"],
+        [920, 0.86, "translate(4%,-1%) scale(0.9)"],
+        [1510, 0.72, "translate(-4%,2%) scale(1.05)", "ease-out"],
+        [2130, 0, "translate(-12%,4%) scale(1.1)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "back",
+      "motion": "watch-signal",
+      "origin": [27.4, 20.5],
+      "bounds": [21.748, 14.5, 11.304, 12],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [730, 0, "rotate(-45deg) scale(0.1)", "ease-out"],
+        [910, 1, "none", "ease-in-out"],
+        [1130, 0.4, "rotate(20deg) scale(0.58)"],
+        [1350, 1, "rotate(42deg) scale(1.35)", "ease-out"],
+        [1680, 0.75, "rotate(78deg) scale(0.71)"],
+        [2010, 0, "rotate(112deg) scale(0.16)"]
+      ]
+    },
+    {
       "file": "leurbost-pendant.png",
       "role": "front",
       "motion": "pendant",
-      "origin": [20, 25],
-      "bounds": [5.722, 25, 28.555, 40],
+      "origin": [18, 26],
+      "bounds": [3.722, 26, 28.555, 40],
       "cues": [
         [0, 0, "translate(0%,-22%) rotate(42deg)"],
         [401, 0, "translate(0%,-22%) rotate(42deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -37,18 +68,18 @@
       ]
     },
     {
-      "file": "maple.png",
+      "file": "leurbost-sand.png",
       "role": "front",
-      "motion": "autumn",
-      "origin": [23, 23],
-      "bounds": [12.349, 11.5, 21.303, 23],
+      "motion": "gust",
+      "origin": [34, 63],
+      "bounds": [2.5, 52.5, 63, 21],
+      "angle": 6,
       "cues": [
-        [0, 0, "translate(41%,-18%) rotate(105deg) scale(0.8)"],
-        [555, 0, "translate(41%,-18%) rotate(105deg) scale(0.8)"],
-        [1081, 1, "none"],
-        [1570, 1, "translate(9%,14%) rotate(83deg) scale(1)"],
-        [1990, 1, "translate(-8%,21%) rotate(152deg) scale(1)"],
-        [2640, 0, "translate(10%,45%) rotate(252deg) scale(0.8)"]
+        [0, 0, "translate(35%,-6%) scale(0.55)"],
+        [960, 0, "translate(35%,-6%) scale(0.55)", "ease-out"],
+        [1510, 0.98, "translate(8%,1%) scale(1.1)"],
+        [2070, 0.79, "none", "ease-in-out"],
+        [2590, 0, "translate(-8%,-3%) scale(0.8)"]
       ]
     },
     {

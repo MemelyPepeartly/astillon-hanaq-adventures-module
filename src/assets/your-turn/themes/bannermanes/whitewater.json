@@ -1,29 +1,14 @@
 {
   "id": "bannermanes-whitewater",
   "title": "Whitewater",
-  "description": "Through the Rapids",
+  "description": "The Wayfinder’s Bearing",
   "layers": [
-    {
-      "file": "whitewater-scene.png",
-      "role": "back",
-      "motion": "scene",
-      "origin": [48, 44],
-      "bounds": [14.838, 10.5, 66.323, 67],
-      "cues": [
-        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
-        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
-        [578, 1, "scale(1.03)", "ease-out"],
-        [723, 1, "none"],
-        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
-        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
-      ]
-    },
     {
       "file": "whitewater-horseshoe.png",
       "role": "back",
       "motion": "horseshoe",
       "origin": [50, 42],
-      "bounds": [13.5, 5.605, 73, 72.791],
+      "bounds": [10, 2.115, 80, 79.77],
       "angle": 180,
       "cues": [
         [0, 0, "rotate(-58deg) scale(0.42)"],
@@ -36,11 +21,59 @@
       ]
     },
     {
+      "file": "whitewater-scene.png",
+      "role": "back",
+      "motion": "harbor",
+      "origin": [50, 42],
+      "bounds": [16.5, 8.5, 67, 67],
+      "cues": [
+        [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
+        [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
+        [578, 1, "scale(1.03)", "ease-out"],
+        [723, 1, "none"],
+        [2680, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
+        [3070, 0, "translate(5%,3%) rotate(-6deg) scale(0.37)"]
+      ]
+    },
+    {
+      "file": "whitewater-bearing.png",
+      "role": "back",
+      "motion": "graduations",
+      "origin": [50, 42],
+      "bounds": [10, 0.333, 80, 41.667],
+      "cues": [
+        [0, 0, "rotate(40deg) scale(0.8)"],
+        [520, 0, "rotate(40deg) scale(0.8)", "ease-out"],
+        [890, 1, "rotate(-3deg) scale(1)", "ease-out"],
+        [1050, 1, "none"],
+        [2420, 1, "none", "ease-in"],
+        [2780, 0, "rotate(-34deg) scale(0.75)"]
+      ]
+    },
+    {
+      "file": "whitewater-sight.png",
+      "role": "back",
+      "motion": "take-bearing",
+      "origin": [50, 42],
+      "bounds": [43.333, 0, 13.334, 42.5],
+      "angle": -26,
+      "cues": [
+        [0, 0, "rotate(95deg)"],
+        [710, 0, "rotate(95deg)", "ease-out"],
+        [915, 1, "rotate(78deg)", "ease-in-out"],
+        [1620, 1, "rotate(-27deg)", "ease-in-out"],
+        [1930, 1, "rotate(3deg)", "ease-out"],
+        [2060, 1, "none"],
+        [2420, 1, "none", "ease-in"],
+        [2750, 0, "rotate(-44deg) scale(0.72)"]
+      ]
+    },
+    {
       "file": "whitewater-anchor.png",
       "role": "front",
       "motion": "anchor",
-      "origin": [24, 40],
-      "bounds": [7.893, 21, 32.213, 38],
+      "origin": [16, 36],
+      "bounds": [1.59, 19, 28.82, 34],
       "angle": -21,
       "cues": [
         [0, 0, "translate(0%,-44%) rotate(-40deg) scale(0.84)"],
@@ -56,8 +89,8 @@
       "file": "breaker.png",
       "role": "front",
       "motion": "wake",
-      "origin": [21, 55],
-      "bounds": [-0.5, 36.25, 43, 37.5],
+      "origin": [21, 60],
+      "bounds": [1, 43.43, 38, 33.14],
       "cues": [
         [0, 0, "translate(28%,19%) rotate(51deg) scale(0.61)"],
         [790, 0, "translate(28%,19%) rotate(51deg) scale(0.61)", "cubic-bezier(.14,.76,.25,1)"],
@@ -69,17 +102,17 @@
       ]
     },
     {
-      "file": "snowdrift.png",
+      "file": "whitewater-spray.png",
       "role": "front",
       "motion": "spray",
-      "origin": [21, 61],
-      "bounds": [3, 48.49, 36, 25.02],
+      "origin": [20, 59],
+      "bounds": [2, 41.41, 37, 21.18],
       "cues": [
-        [0, 0, "translate(-25%,3%) rotate(-8deg) scale(0.72)"],
-        [1120, 0, "translate(-25%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
-        [1640, 1, "none"],
-        [2110, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
-        [2560, 0, "translate(25%,-6%) rotate(8deg) scale(0.91)"]
+        [0, 0, "translate(3%,4%) rotate(-9deg) scale(0.25)"],
+        [915, 0, "translate(3%,4%) rotate(-9deg) scale(0.25)", "ease-out"],
+        [1210, 1, "translate(1%,-3%) rotate(4deg) scale(0.9)", "ease-out"],
+        [1480, 0.95, "translate(0%,-5%) rotate(9deg) scale(1.08)", "ease-in"],
+        [1920, 0, "translate(-4%,11%) rotate(5deg) scale(1.22)"]
       ]
     },
     {

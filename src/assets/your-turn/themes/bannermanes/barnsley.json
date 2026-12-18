@@ -19,6 +19,24 @@
       ]
     },
     {
+      "file": "barnsley-hatchling.png",
+      "role": "front",
+      "motion": "hatchling",
+      "origin": [24, 23],
+      "bounds": [10, 9, 28, 28],
+      "cues": [
+        [0, 0, "translate(-3%,21%) rotate(-40deg) scale(0.26)"],
+        [775, 0, "translate(-3%,21%) rotate(-40deg) scale(0.26)", "ease-in"],
+        [930, 1, "translate(-4%,15%) rotate(-38deg) scale(0.48)", "ease-out"],
+        [1210, 1, "translate(-5%,3%) rotate(-20deg) scale(0.92)", "ease-in-out"],
+        [1550, 1, "translate(-2%,-0.5%) rotate(-4deg) scale(1)"],
+        [1900, 1, "translate(0%,0%) rotate(4deg) scale(1)", "ease-in-out"],
+        [2270, 1, "translate(1.5%,-1.5%) rotate(-5deg) scale(1.02)"],
+        [2540, 1, "translate(3%,-3%) rotate(-2deg) scale(1)", "ease-in"],
+        [2930, 0, "translate(16%,-17%) rotate(12deg) scale(0.44)"]
+      ]
+    },
+    {
       "file": "barnsley-opal.png",
       "role": "front",
       "motion": "opal",
@@ -28,7 +46,10 @@
         [0, 0, "scale(0.23) rotate(-16deg)"],
         [400, 0, "scale(0.23) rotate(-16deg)", "cubic-bezier(.14,.76,.25,1)"],
         [710, 1, "scale(1.08) rotate(0.8deg)", "ease-out"],
-        [855, 1, "none"],
+        [805, 1, "rotate(-5deg)", "ease-in-out"],
+        [895, 1, "rotate(4deg)", "ease-in-out"],
+        [1035, 1, "translate(0%,2%) rotate(-2deg)", "ease-out"],
+        [1280, 1, "none"],
         [2580, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
         [2970, 0, "scale(0.35) rotate(10.4deg)"]
       ]
@@ -50,20 +71,16 @@
       ]
     },
     {
-      "file": "barnsley-hatchling.png",
+      "file": "enamel-glint.png",
       "role": "front",
-      "motion": "hatchling",
-      "origin": [27, 26],
-      "bounds": [12.935, 10.5, 28.13, 31],
+      "motion": "hatch",
+      "origin": [21, 37],
+      "bounds": [18, 34, 6, 6],
       "cues": [
-        [0, 0, "translate(-11%,36%) rotate(-58deg) scale(0.42)"],
-        [775, 0, "translate(-11%,36%) rotate(-58deg) scale(0.42)", "ease-out"],
-        [1160, 1, "translate(-5.61%,-6%) rotate(-31.32deg) scale(1.025)", "ease-in-out"],
-        [1481, 1, "none", "ease-in-out"],
-        [1810, 1, "translate(2%,3%) rotate(16.24deg) scale(1)"],
-        [2080, 1, "none"],
-        [2440, 1, "none", "ease-in"],
-        [2890, 0, "translate(9.9%,36%) rotate(58deg) scale(0.46)"]
+        [0, 0, "rotate(-46deg) scale(0.12)"],
+        [765, 0, "rotate(-46deg) scale(0.12)", "ease-out"],
+        [915, 1, "rotate(0deg) scale(2.4)", "ease-out"],
+        [1140, 0, "rotate(62deg) scale(0.55)"]
       ]
     },
     {

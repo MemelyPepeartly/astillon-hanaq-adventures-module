@@ -1,14 +1,14 @@
 {
   "id": "bannermanes-bellmare",
   "title": "Bellmare",
-  "description": "The Island Bell",
+  "description": "Blessing of the Oasis",
   "layers": [
     {
       "file": "bellmare-scene.png",
       "role": "back",
       "motion": "scene",
-      "origin": [48, 43],
-      "bounds": [14.434, 9, 67.133, 68],
+      "origin": [48, 41],
+      "bounds": [11, 4, 74, 74],
       "cues": [
         [0, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)"],
         [120, 0, "translate(7%,6.48%) rotate(10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
@@ -22,8 +22,8 @@
       "file": "bellmare-beacon.png",
       "role": "back",
       "motion": "beacon",
-      "origin": [29, 39],
-      "bounds": [12.683, 11, 32.634, 56],
+      "origin": [15, 43],
+      "bounds": [4.5, 18, 21, 36],
       "cues": [
         [0, 0, "none", "linear", "inset(70% 0% 0% 0%)"],
         [260, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(70% 0% 0% 0%)"],
@@ -37,8 +37,8 @@
       "file": "bellmare-palm.png",
       "role": "front",
       "motion": "palm",
-      "origin": [30, 70],
-      "bounds": [3.174, 31.5, 35.652, 41],
+      "origin": [23, 67],
+      "bounds": [1, 36, 30.44, 35],
       "cues": [
         [0, 0, "translate(0%,12%) rotate(27deg)"],
         [459, 0, "translate(0%,12%) rotate(27deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -55,8 +55,8 @@
       "file": "bell.png",
       "role": "back",
       "motion": "chime",
-      "origin": [79, 15],
-      "bounds": [65.472, 13.5, 17.056, 21],
+      "origin": [85, 14],
+      "bounds": [71.472, 12.5, 17.056, 21],
       "cues": [
         [0, 0, "rotate(45deg)"],
         [688, 0, "rotate(45deg)", "cubic-bezier(.14,.76,.25,1)"],
@@ -70,17 +70,49 @@
       ]
     },
     {
-      "file": "breaker.png",
+      "file": "bellmare-ripple.png",
       "role": "front",
-      "motion": "shore",
-      "origin": [24, 65],
-      "bounds": [10, 52.791, 28, 24.419],
+      "motion": "blessing",
+      "origin": [41, 60],
+      "bounds": [20, 53.855, 42, 12.29],
       "cues": [
-        [0, 0, "translate(-23%,3%) rotate(-8deg) scale(0.72)"],
-        [930, 0, "translate(-23%,3%) rotate(-8deg) scale(0.72)", "ease-out"],
-        [1450, 1, "none"],
-        [1920, 0.95, "translate(4%,-1%) rotate(6deg) scale(1.02)", "ease-in"],
-        [2370, 0, "translate(23%,-6%) rotate(8deg) scale(0.91)"]
+        [0, 0, "scale(0.08)"],
+        [1270, 0, "scale(0.08)", "ease-out"],
+        [1390, 1, "scale(0.56)", "ease-out"],
+        [1710, 0.98, "scale(1)", "ease-out"],
+        [2090, 0, "scale(1.32)"]
+      ]
+    },
+    {
+      "file": "bellmare-ripple.png",
+      "role": "front",
+      "motion": "echo",
+      "origin": [41, 60],
+      "bounds": [30, 56.781, 22, 6.438],
+      "cues": [
+        [0, 0, "scale(0.1)"],
+        [1590, 0, "scale(0.1)", "ease-out"],
+        [1850, 0.96, "scale(1.05)", "ease-out"],
+        [2110, 0.85, "scale(1.67)", "ease-in"],
+        [2440, 0, "scale(2.2)"]
+      ]
+    },
+    {
+      "file": "enamel-glint.png",
+      "role": "front",
+      "motion": "chime-light",
+      "origin": [41, 60],
+      "bounds": [37.23, 56, 7.54, 8],
+      "cues": [
+        [0, 0, "translate(33%,-28%) scale(0.1)"],
+        [930, 0, "translate(33%,-28%) scale(0.1)", "ease-out"],
+        [1020, 1, "translate(31%,-28%) scale(0.95)", "ease-in"],
+        [1160, 1, "translate(11%,-20%) scale(0.65)", "ease-in"],
+        [1290, 1, "translate(0%,0%) scale(0.9)", "ease-out"],
+        [1370, 1, "scale(1.8)", "ease-out"],
+        [1550, 0.9, "scale(0.68)", "ease-in-out"],
+        [1700, 1, "scale(1.14)", "ease-out"],
+        [2180, 0, "scale(0.05)"]
       ]
     },
     {

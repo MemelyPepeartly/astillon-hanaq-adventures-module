@@ -7,8 +7,8 @@
       "file": "basin-sage-scene.png",
       "role": "back",
       "motion": "scene",
-      "origin": [52, 43],
-      "bounds": [19.931, 10.5, 64.138, 65],
+      "origin": [49, 43],
+      "bounds": [16.5, 10.5, 65, 65],
       "cues": [
         [0, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)"],
         [120, 0, "translate(-7%,6.48%) rotate(-10deg) scale(0.42)", "cubic-bezier(.14,.76,.25,1)"],
@@ -19,11 +19,27 @@
       ]
     },
     {
+      "file": "basin-sage-signal.png",
+      "role": "back",
+      "motion": "beacon",
+      "origin": [52, 18.8],
+      "bounds": [49.4, 9.7, 45.5, 18.2],
+      "cues": [
+        [0, 0, "rotate(-19deg) scale(0.22)"],
+        [697, 0, "rotate(-19deg) scale(0.22)", "ease-out"],
+        [850, 0.94, "rotate(-2deg) scale(0.88)"],
+        [1040, 1, "rotate(26deg) scale(0.94)"],
+        [1330, 0.88, "rotate(45deg) scale(1.02)"],
+        [1590, 1, "rotate(57deg) scale(1.11)", "ease-in-out"],
+        [1940, 0, "rotate(76deg) scale(1.13)"]
+      ]
+    },
+    {
       "file": "basin-sage-tower.png",
       "role": "back",
       "motion": "tower",
-      "origin": [76, 38],
-      "bounds": [55.231, 8, 41.538, 60],
+      "origin": [76, 41.5],
+      "bounds": [55.231, 11.5, 41.538, 60],
       "cues": [
         [0, 0, "none", "linear", "inset(69% 0% 0% 0%)"],
         [240, 0, "none", "cubic-bezier(.14,.76,.25,1)", "inset(69% 0% 0% 0%)"],
@@ -34,33 +50,64 @@
       ]
     },
     {
-      "file": "grimoire.png",
-      "role": "front",
-      "motion": "folio",
-      "origin": [79, 56],
-      "bounds": [61.5, 40.645, 35, 30.711],
+      "file": "basin-sage-window.png",
+      "role": "back",
+      "motion": "window-1",
+      "origin": [76, 30.5],
+      "bounds": [65, 19.5, 22, 22],
       "cues": [
-        [0, 0, "translate(0%,14%) rotate(9deg) scale(0.26)"],
-        [780, 0, "translate(0%,14%) rotate(9deg) scale(0.26)", "cubic-bezier(.14,.76,.25,1)"],
-        [1135, 1, "scale(1.1)", "ease-out"],
-        [1280, 1, "none"],
-        [1670, 1, "translate(0%,-3%)"],
-        [2440, 1, "none", "cubic-bezier(.55,.02,.84,.45)"],
-        [2830, 0, "translate(0%,-11%) rotate(16deg) scale(0.3)"]
+        [0, 0, "none"],
+        [965, 0, "none", "ease-out"],
+        [1115, 1, "none", "ease-in-out"],
+        [1405, 0.39, "none"],
+        [2190, 0.53, "none", "ease-in"],
+        [2440, 0, "none"]
+      ]
+    },
+    {
+      "file": "basin-sage-window.png",
+      "role": "back",
+      "motion": "window-2",
+      "origin": [76, 43],
+      "bounds": [65, 32, 22, 22],
+      "cues": [
+        [0, 0, "none"],
+        [1255, 0, "none", "ease-out"],
+        [1405, 1, "none", "ease-in-out"],
+        [1695, 0.39, "none"],
+        [2190, 0.53, "none", "ease-in"],
+        [2500, 0, "none"]
+      ]
+    },
+    {
+      "file": "basin-sage-window.png",
+      "role": "back",
+      "motion": "window-3",
+      "origin": [76, 56],
+      "bounds": [65, 45, 22, 22],
+      "cues": [
+        [0, 0, "none"],
+        [1515, 0, "none", "ease-out"],
+        [1665, 1, "none", "ease-in-out"],
+        [1955, 0.39, "none"],
+        [2190, 0.53, "none", "ease-in"],
+        [2560, 0, "none"]
       ]
     },
     {
       "file": "sparks.png",
-      "role": "front",
-      "motion": "motes",
-      "origin": [76, 28],
-      "bounds": [64.901, 12.5, 22.198, 31],
+      "role": "back",
+      "motion": "signal-fire",
+      "origin": [52, 19],
+      "bounds": [45.556, 5, 12.888, 18],
+      "angle": 22,
       "cues": [
-        [0, 0, "scale(0.2)"],
-        [925, 0, "scale(0.2)", "cubic-bezier(.14,.76,.25,1)"],
-        [1109, 1, "none"],
-        [1345, 0.84, "translate(0%,-3.6%) rotate(4deg) scale(1.08)"],
-        [1845, 0, "translate(0%,-9%) rotate(9deg) scale(1.18)"]
+        [0, 0, "scale(0.4)"],
+        [662, 0, "scale(0.4)", "ease-out"],
+        [886, 1, "none"],
+        [1270, 0.6, "translate(1%,-1%) scale(0.86)"],
+        [1590, 1, "translate(2%,-2%) scale(1.06)"],
+        [2090, 0, "translate(6%,-3%) scale(1.11)"]
       ]
     },
     {
