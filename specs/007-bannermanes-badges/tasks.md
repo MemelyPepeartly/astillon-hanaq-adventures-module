@@ -13,7 +13,7 @@
 
 - [x] T008 (FR-024, DATA-007, PERF-007) Revised the six guild scenes in `themes/bannermanes` and refreshed both full preview reels. All insignias are unchanged.
 - [x] T009 Packaged 0.14.2 locally.
-- [ ] T010 Publish 0.14.2 and confirm the release assets.
+- [x] T010 Published [0.14.2](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.2) at `5c93aee`. [Build](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50364059437) and [Build and Release](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50364059563) succeeded. Confirmed the release tag, public manifest version and uploaded ZIP.
 
 ## Live acceptance
 

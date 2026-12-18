@@ -37,4 +37,4 @@ Open the actor editor on owner and GM clients. Compare all badge previews, then 
 
 ## Delivery
 
-First published in [0.14.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.0) and revised in [0.14.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.1). Reload connected clients after updating. No reimport is needed. See [publication and live acceptance](tasks.md).
+First published in [0.14.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.0). [0.14.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.1) revised the insignias and [0.14.2](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.2) updated six scenes. Reload connected clients after updating. No reimport is needed. See [publication and live acceptance](tasks.md).
