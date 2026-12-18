@@ -51,4 +51,4 @@ Compare the first five in combat and a held preview. Check the other class entra
 
 ## Delivery
 
-Version 0.12.0. Reload clients after updating. No actor or compendium changes.
+Published in [0.12.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.12.0). See [delivery and acceptance](tasks.md). Reload clients after updating. No actor or compendium changes.
