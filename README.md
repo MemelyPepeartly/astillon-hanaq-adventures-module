@@ -170,15 +170,17 @@ The GM or a token owner can toggle it. The token flag is `flags.astillon-hanaq-a
 
 ## Your Turn
 
-Open **Your Turn** on an actor sheet and choose **Style**. **Preview** holds the assembled design while you adjust it. Switch styles during the preview to compare them without replaying the stinger. **Save** keeps the choice for future turns. On a token actor, choose **Use base actor’s style** to resume inheritance or select **Electric Impact** to override the base actor.
+Open **Your Turn → Browse styles** on an actor sheet. Search by name or choose **General**, **Classes**, **Elements**, **Alignments** or **Badges**. **All** searches across categories. Try “Swashbuckler” for Panache or “Clawstone” for Aerilon and its houses. Searching leaves your choice unchanged.
+
+Click an illustration to select it. With the keyboard, press Enter in search to focus the first match, use the arrow keys to browse and press Enter or Space to choose. **Preview** holds the assembled design while you compare choices without replaying the stinger. **Back to settings** returns to portrait and sound controls. **Save** keeps the choice. On a token actor, choose **Use base actor’s style** to resume inheritance or select **Electric Impact** to override the base actor.
 
 Your Turn offers **102 styles**. Actors keep their saved or inherited choice. **Electric Impact** remains the default and uses your custom color for its 2.6-second animation. The 101 illustrated styles keep their own colors and preserve your tint for later. Fortune’s Wheel and Front Page play for 2.67 seconds. All other illustrated styles play for 3.1 seconds. Reduced motion uses a 1.25-second fade for illustrated styles. The legacy Hold setting does not change those timelines.
 
-Under **Style → Bannermanes Badges**, pick one of [46 guild designs](specs/007-bannermanes-badges/spec.md). Each badge opens in close-up and settles beside the portrait. Bellmare sends golden ripples across the resort oasis. Why raises three question marks from a book before lightning strikes. Any actor can use any badge. Reload connected clients after updating to 0.14.2. No actor migration or compendium reimport is needed.
+Under **Browse styles → Badges**, pick one of [46 guild designs](specs/007-bannermanes-badges/spec.md). Each badge opens in close-up and settles beside the portrait. Bellmare sends golden ripples across the resort oasis behind the portrait. Why raises three question marks from a book before lightning strikes. Any actor can use any badge. Reload connected clients after updating to 0.15.0. No actor migration or compendium reimport is needed.
 
 The revised collection follows the original insignia drawings with 26 cast metal badges and 20 embroidered patches. **Aerilon** uses the Senior crest. Its four house variants place their symbols inside the central star. Saved house choices now display as **House Nevermore** (red), **House Semitone** (purple), **House Amenta** (blue) and **House Wildfire** (green).
 
-The [class collection](specs/005-class-introductions/spec.md) adds 24 choices in alphabetical order after **Panache**. For Barbarian, Bard and Swashbuckler, use **Barbarian / Brute**, **Bardic / Performance** and **Panache** respectively. Druid and Ranger keep their original styles. Any actor can use any style. Changing class never changes your selection.
+The [class collection](specs/005-class-introductions/spec.md) groups all 29 choices alphabetically. For Barbarian, Bard and Swashbuckler, use **Barbarian / Brute**, **Bardic / Performance** and **Panache (Swashbuckler)** respectively. Druid and Ranger keep their original styles. Any actor can use any style. Changing class never changes your selection.
 
 Version 0.13.0 adds two [illustrated collections](specs/006-elemental-alignments/spec.md) after Wizard. Choose **Air, Earth, Fire, Ice, Lightning, Metal, Water or Wood**, or pick any of the **nine classic alignments**. All choices are cosmetic. Actors and tokens already using Fire automatically get **Fire — Heart of the Caldera**. Holy, Unholy and Chaotic remain separate choices.
 

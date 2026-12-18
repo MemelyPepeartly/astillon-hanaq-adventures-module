@@ -9,6 +9,7 @@
 | [005 Class introductions](005-class-introductions/spec.md) | 24 additional Your Turn designs, bringing the collection to 29 classes and the selector to 40 styles. |
 | [006 Elements and alignments](006-elemental-alignments/spec.md) | Eight elements including a new composition for Fire, plus nine classic alignments. |
 | [007 Bannermanes Badges](007-bannermanes-badges/spec.md) | 46 illustrated guild badges, including four houses. The selector offers 102 styles. |
+| [008 Your Turn style browser](008-your-turn-browser/spec.md) | Editor-local search, categories and illustrated choices. |
 
 For the next substantial change, use the next unused numbered directory. Select it explicitly; do not infer it from directory order or current branch. Small repairs can update the relevant spec with a short delta.
 

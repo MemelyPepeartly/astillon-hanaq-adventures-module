@@ -1,5 +1,5 @@
 import type { ModuleFeature } from "./feature.js";
-import { turnCatalog } from "./your-turn-catalog.js";
+import { bindStyleBrowser } from "./your-turn-browser.js";
 import { composeTurnStage } from "./your-turn-composition.js";
 import { createThemeLoader, ELECTRIC_IMPACT, turnStyle, type PreparedTheme } from "./your-turn-themes.js";
 import { createOutlinePainter, drawOutlineExclusions, normalizeOutlineMask, type OutlineMask } from "./your-turn-outline.js";
@@ -1416,7 +1416,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
   }
 
   function editorDraft(element: HTMLElement, owner?: EditorSession): ArtDraft {
-    const style = element.querySelector<HTMLSelectElement>("[name=yourTurnStyle]");
+    const style = element.querySelector<HTMLInputElement>("[name=yourTurnStyle]");
     const art = element.querySelector<HTMLInputElement>("[name=yourTurnArt]");
     const color = element.querySelector<HTMLInputElement>("[name=yourTurnColor]");
     const sound = element.querySelector<HTMLInputElement>("[name=yourTurnSound]");
@@ -1441,22 +1441,31 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     const inherits = baseActor && baseActor !== actor;
     const own = flagRaw(inherits ? actor.token.delta ?? actor : actor, STYLE_FLAG);
     const selected = inherits && own == null ? "" : turnStyle(own);
-    const option = (id: string, text: string) => `<option value="${escapeHtml(id)}"${selected === id ? " selected" : ""}>${text}</option>`;
-    const styleName = (id: string) => label(`Styles.${id}`);
-    const options = [option(ELECTRIC_IMPACT, styleName(ELECTRIC_IMPACT))];
-    const badges: string[] = [];
-    for (const { id } of turnCatalog) {
-      const group = id.startsWith("bannermanes-") ? badges : options;
-      group.push(option(id, styleName(id)));
-    }
-    if (badges.length) options.push(`<optgroup label="${label("BannermanesBadges")}">${badges.join("")}</optgroup>`);
-    if (inherits) options.unshift(option("", `${label("InheritStyle")} (${styleName(turnStyle(flagRaw(baseActor, STYLE_FLAG)))})`));
+    const baseStyle = inherits ? turnStyle(flagRaw(baseActor, STYLE_FLAG)) : "";
     // DialogV2 owns the surrounding form. Nested forms are discarded by HTML parsing.
     return `<div class="astillon-yt-editor">
-      <label class="astillon-yt-editor-label">
-        <span>${label("Style")}</span>
-        <select name="yourTurnStyle">${options.join("")}</select>
-      </label>
+      <input type="hidden" name="yourTurnStyle" value="${escapeHtml(selected)}" data-base="${escapeHtml(baseStyle)}">
+      <div class="astillon-yt-picker" role="group" aria-label="${label("Style")}">
+        <div class="yt-current">
+          <img alt="" width="60" height="60">
+          <span aria-live="polite"><strong></strong><small></small></span>
+          <button type="button" class="yt-browse" aria-expanded="false">${label("BrowseStyles")}</button>
+        </div>
+        <div class="yt-library" hidden>
+          <div class="yt-find">
+            <input type="search" aria-label="${label("SearchStyles")}" placeholder="${label("SearchStyles")}" autocomplete="off">
+            <span role="status"></span>
+          </div>
+          <div class="yt-categories" role="group" aria-label="${label("Category")}"></div>
+          <div class="yt-results"></div>
+          <div class="yt-empty" hidden>
+            <p>${label("NoStyles")}</p>
+            <button type="button">${label("ClearFilters")}</button>
+          </div>
+          ${inherits ? `<button type="button" class="yt-inherit">${label("InheritStyle")} (${label(`Styles.${baseStyle}`)})</button>` : ""}
+        </div>
+      </div>
+      <div class="astillon-yt-settings">
       <p class="hint">${label("StyleHint")}</p>
       <label class="astillon-yt-editor-label">
         <span>${escapeHtml(game.i18n.localize("ASTILLON.YourTurn.Art"))}</span>
@@ -1509,9 +1518,12 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
         </span>
       </label>
       <p class="hint">${escapeHtml(game.i18n.localize("ASTILLON.YourTurn.SoundHint"))}</p>
+      </div>
       <p class="hint">${label("PreviewHint")}</p>
-      <button type="button" data-action="preview">${escapeHtml(game.i18n.localize("ASTILLON.YourTurn.Preview"))}</button>
-      <button type="button" data-action="stop-preview">${escapeHtml(game.i18n.localize("ASTILLON.YourTurn.StopPreview"))}</button>
+      <div class="astillon-yt-preview-actions">
+        <button type="button" data-action="preview">${label("Preview")}</button>
+        <button type="button" data-action="stop-preview">${label("StopPreview")}</button>
+      </div>
     </div>`;
   }
 
@@ -1590,9 +1602,8 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
     if (!form || boundEditors.has(form)) return;
     boundEditors.add(form);
     owner.initial ??= editorDraft(form, owner);
-    form.querySelector<HTMLSelectElement>("[name=yourTurnStyle]")?.addEventListener("change", () => {
-      refreshEditorArt(actor, form, owner, true);
-    });
+    bindStyleBrowser(form, sliceUrl, key => game.i18n.localize(`ASTILLON.YourTurn.${key}`),
+      () => refreshEditorArt(actor, form, owner, true));
     form.querySelector<HTMLButtonElement>("[data-action=browse]")?.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();
@@ -1693,7 +1704,7 @@ export function createYourTurnFeature(moduleId: string): ModuleFeature {
       await DialogV2.wait({
         classes: ["dialog", "astillon-your-turn-dialog"],
         window: { title: game.i18n.localize("ASTILLON.YourTurn.EditorTitle") },
-        position: { width: 480 },
+        position: { width: 560 },
         content: editorContent(actor),
         buttons: [
           {

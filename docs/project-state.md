@@ -5,9 +5,9 @@ Read this after [AGENTS.md](../AGENTS.md). Do not load the entire release histor
 ## Product and state
 
 - **Astillon Hanaq Adventures** (`astillon-hanaq-adventures-module`): PF2e campaign content plus six feature factories. See the [baseline contract](../specs/001-module-baseline/spec.md) and [ownership map](architecture.md).
-- **Published** · [0.14.2](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.2) (`5c93aee`) revises Barnsley, Basin Sage, Bellmare, Leurbost, Whitewater and Why in [Bannermanes Badges](../specs/007-bannermanes-badges/spec.md). The 46 insignias and saved style IDs are unchanged. All 102 choices are manual. Electric Impact remains the default.
-- **Delivery** · Both packaging workflows passed. The public manifest reports 0.14.2 and the ZIP is uploaded. Reload clients after updating. No actor migration or compendium changes.
-- **Live acceptance** · Badges, elements, alignments, class introductions, preview replacement, inheritance, cancellation and multiplayer remain unverified in real Foundry. The [scrolling fix](../specs/003-opaque-portrait-outline/spec.md) and outline persistence also await live confirmation. [Tasks and delivery](../specs/007-bannermanes-badges/tasks.md).
+- **Implemented** · 0.15.0 adds an [illustrated style browser](../specs/008-your-turn-browser/spec.md) for all 102 Your Turn choices and moves Bellmare’s blessing behind the portrait. Saved IDs, token inheritance and the Electric Impact default are unchanged.
+- **Delivery** · [0.14.2](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.2) remains the last confirmed publication. Reload clients after updating. No actor migration or compendium changes.
+- **Live acceptance** · The style browser, illustrated introductions, preview replacement, inheritance, cancellation and multiplayer remain unverified in real Foundry. The [scrolling fix](../specs/003-opaque-portrait-outline/spec.md) and outline persistence also await live confirmation. [Tasks and delivery](../specs/008-your-turn-browser/tasks.md).
 - Manifest advertises Foundry 13–14; newer Blaster/cutscene paths target **14.370 / PF2e 8.7.1** from recorded implementation evidence. The manifest's older PF2e verified value is not live V14 evidence. Do not expand compatibility without evidence.
 - Spec Kit **1.4.3**, Codex skills, PowerShell scripts. [Setup/update](../.specify/README.md). No automatic agent lifecycle hooks, Git extension, or test extension is enabled.
 

@@ -29,6 +29,8 @@ The [house descriptions](https://www.worldanvil.com/w/astillon-memely/a/clawston
 - FR-024. Barnsley hatches a sea turtle. Basin Sage lights the watch on a fortified wall. Bellmare's bell blesses a still desert spring surrounded by resort hotels and shaded terraces. Leurbost signals from a desert guard post. Whitewater takes a bearing over a trading harbor. Three question marks rise from Why's book before the bolt strikes.
 - DATA-007 and PERF-007. Leave all insignia files, badge choreography, other styles, actor settings and timing intact. Use the existing illustration layers and export both full reels in the same order, with Swift and without a portrait.
 
+The [0.15.0 adjustment](../008-your-turn-browser/spec.md) moves Bellmare's drop and both rings to the left edge of the pool, behind the portrait.
+
 ## Real Foundry acceptance
 
 Open the actor editor on owner and GM clients. Compare all badge previews, then save a badge and observe a combat turn on both clients. Check the six revised scenes with existing portraits, held preview and reduced motion. Check inheritance, explicit overrides, long names, interruptions and switching back to a previously saved style.

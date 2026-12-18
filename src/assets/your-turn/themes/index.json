@@ -1,606 +1,731 @@
 [
   {
     "id": "fortunes-wheel",
+    "category": "general",
     "title": "Fortune’s Wheel",
     "manifest": "fortunes-wheel/design.json",
     "durationMs": 2670
   },
   {
     "id": "front-page",
+    "category": "general",
     "title": "Front Page",
     "manifest": "front-page/design.json",
     "durationMs": 2670
   },
   {
     "id": "clockwork",
+    "category": "general",
     "title": "Clockwork",
     "manifest": "clockwork/design.json",
     "durationMs": 3100
   },
   {
     "id": "business-money",
+    "category": "general",
     "title": "Business / Money",
     "manifest": "business-money/design.json",
     "durationMs": 3100
   },
   {
     "id": "bardic-performance",
+    "category": "classes",
     "title": "Bardic / Performance",
     "manifest": "bardic-performance/design.json",
     "durationMs": 3100
   },
   {
     "id": "arcane-magic",
+    "category": "general",
     "title": "Arcane Magic",
     "manifest": "arcane-magic/design.json",
     "durationMs": 3100
   },
   {
     "id": "holy",
+    "category": "general",
     "title": "Holy",
     "manifest": "holy/design.json",
     "durationMs": 3100
   },
   {
     "id": "unholy",
+    "category": "general",
     "title": "Unholy",
     "manifest": "unholy/design.json",
     "durationMs": 3100
   },
   {
     "id": "chaotic",
+    "category": "general",
     "title": "Chaotic",
     "manifest": "chaotic/design.json",
     "durationMs": 3100
   },
   {
     "id": "mail-courier",
+    "category": "general",
     "title": "Mail-Courier",
     "manifest": "mail-courier/design.json",
     "durationMs": 3100
   },
   {
     "id": "barbarian-brute",
+    "category": "classes",
     "title": "Barbarian / Brute",
     "manifest": "barbarian-brute/design.json",
     "durationMs": 3100
   },
   {
     "id": "ranger",
+    "category": "classes",
     "title": "Ranger",
     "manifest": "ranger/design.json",
     "durationMs": 3100
   },
   {
     "id": "druid",
+    "category": "classes",
     "title": "Druid",
     "manifest": "druid/design.json",
     "durationMs": 3100
   },
   {
     "id": "panache",
+    "category": "classes",
+    "keywords": "Swashbuckler",
     "title": "Panache",
     "manifest": "panache/design.json",
     "durationMs": 3100
   },
   {
     "id": "alchemist",
+    "category": "classes",
     "title": "Alchemist — Volatile Reaction",
     "manifest": "alchemist/design.json",
     "durationMs": 3100
   },
   {
     "id": "animist",
+    "category": "classes",
     "title": "Animist — Borrowed Voices",
     "manifest": "animist/design.json",
     "durationMs": 3100
   },
   {
     "id": "champion",
+    "category": "classes",
     "title": "Champion — Oathbound",
     "manifest": "champion/design.json",
     "durationMs": 3100
   },
   {
     "id": "cleric",
+    "category": "classes",
     "title": "Cleric — The Reliquary",
     "manifest": "cleric/design.json",
     "durationMs": 3100
   },
   {
     "id": "commander",
+    "category": "classes",
     "title": "Commander — The War Table",
     "manifest": "commander/design.json",
     "durationMs": 3100
   },
   {
     "id": "exemplar",
+    "category": "classes",
     "title": "Exemplar — Stolen Spark",
     "manifest": "exemplar/design.json",
     "durationMs": 3100
   },
   {
     "id": "fighter",
+    "category": "classes",
     "title": "Fighter — Clash of Steel",
     "manifest": "fighter/design.json",
     "durationMs": 3100
   },
   {
     "id": "guardian",
+    "category": "classes",
     "title": "Guardian — Hold the Line",
     "manifest": "guardian/design.json",
     "durationMs": 3100
   },
   {
     "id": "gunslinger",
+    "category": "classes",
     "title": "Gunslinger — High Noon",
     "manifest": "gunslinger/design.json",
     "durationMs": 3100
   },
   {
     "id": "inventor",
+    "category": "classes",
     "title": "Inventor — Overdrive",
     "manifest": "inventor/design.json",
     "durationMs": 3100
   },
   {
     "id": "investigator",
+    "category": "classes",
     "title": "Investigator — The Missing Link",
     "manifest": "investigator/design.json",
     "durationMs": 3100
   },
   {
     "id": "kineticist",
+    "category": "classes",
     "title": "Kineticist — Elemental Gate",
     "manifest": "kineticist/design.json",
     "durationMs": 3100
   },
   {
     "id": "magus",
+    "category": "classes",
     "title": "Magus — Spellstrike",
     "manifest": "magus/design.json",
     "durationMs": 3100
   },
   {
     "id": "monk",
+    "category": "classes",
     "title": "Monk — Still Waters",
     "manifest": "monk/design.json",
     "durationMs": 3100
   },
   {
     "id": "necromancer",
+    "category": "classes",
     "title": "Necromancer — Grave Chorus",
     "manifest": "necromancer/design.json",
     "durationMs": 3100
   },
   {
     "id": "oracle",
+    "category": "classes",
     "title": "Oracle — The Price of Sight",
     "manifest": "oracle/design.json",
     "durationMs": 3100
   },
   {
     "id": "psychic",
+    "category": "classes",
     "title": "Psychic — Mindquake",
     "manifest": "psychic/design.json",
     "durationMs": 3100
   },
   {
     "id": "rogue",
+    "category": "classes",
     "title": "Rogue — Skeleton Key",
     "manifest": "rogue/design.json",
     "durationMs": 3100
   },
   {
     "id": "runesmith",
+    "category": "classes",
     "title": "Runesmith — Stroke of Power",
     "manifest": "runesmith/design.json",
     "durationMs": 3100
   },
   {
     "id": "sorcerer",
+    "category": "classes",
     "title": "Sorcerer — Bloodline",
     "manifest": "sorcerer/design.json",
     "durationMs": 3100
   },
   {
     "id": "summoner",
+    "category": "classes",
     "title": "Summoner — Twin Pulse",
     "manifest": "summoner/design.json",
     "durationMs": 3100
   },
   {
     "id": "thaumaturge",
+    "category": "classes",
     "title": "Thaumaturge — Just the Thing",
     "manifest": "thaumaturge/design.json",
     "durationMs": 3100
   },
   {
     "id": "witch",
+    "category": "classes",
     "title": "Witch — Patron’s Thread",
     "manifest": "witch/design.json",
     "durationMs": 3100
   },
   {
     "id": "wizard",
+    "category": "classes",
     "title": "Wizard — Master of the Written Word",
     "manifest": "wizard/design.json",
     "durationMs": 3100
   },
   {
     "id": "air",
+    "category": "elements",
     "title": "Air — Jetstream",
     "manifest": "air/design.json",
     "durationMs": 3100
   },
   {
     "id": "earth",
+    "category": "elements",
     "title": "Earth — Fault Line",
     "manifest": "earth/design.json",
     "durationMs": 3100
   },
   {
     "id": "fire",
+    "category": "elements",
     "title": "Fire — Heart of the Caldera",
     "manifest": "fire/design.json",
     "durationMs": 3100
   },
   {
     "id": "ice",
+    "category": "elements",
     "title": "Ice — Diamond Dust",
     "manifest": "ice/design.json",
     "durationMs": 3100
   },
   {
     "id": "lightning",
+    "category": "elements",
     "title": "Lightning — Thunderhead",
     "manifest": "lightning/design.json",
     "durationMs": 3100
   },
   {
     "id": "metal",
+    "category": "elements",
     "title": "Metal — Lodestone",
     "manifest": "metal/design.json",
     "durationMs": 3100
   },
   {
     "id": "water",
+    "category": "elements",
     "title": "Water — The Ninth Wave",
     "manifest": "water/design.json",
     "durationMs": 3100
   },
   {
     "id": "wood",
+    "category": "elements",
     "title": "Wood — Heartwood",
     "manifest": "wood/design.json",
     "durationMs": 3100
   },
   {
     "id": "lawful-good",
+    "category": "alignments",
     "title": "Lawful Good — The Dawn Watch",
     "manifest": "lawful-good/design.json",
     "durationMs": 3100
   },
   {
     "id": "neutral-good",
+    "category": "alignments",
     "title": "Neutral Good — A Light Left On",
     "manifest": "neutral-good/design.json",
     "durationMs": 3100
   },
   {
     "id": "chaotic-good",
+    "category": "alignments",
     "title": "Chaotic Good — Jailbreak",
     "manifest": "chaotic-good/design.json",
     "durationMs": 3100
   },
   {
     "id": "lawful-neutral",
+    "category": "alignments",
     "title": "Lawful Neutral — Exact Measure",
     "manifest": "lawful-neutral/design.json",
     "durationMs": 3100
   },
   {
     "id": "true-neutral",
+    "category": "alignments",
     "title": "True Neutral — Equinox",
     "manifest": "true-neutral/design.json",
     "durationMs": 3100
   },
   {
     "id": "chaotic-neutral",
+    "category": "alignments",
     "title": "Chaotic Neutral — Wild Card",
     "manifest": "chaotic-neutral/design.json",
     "durationMs": 3100
   },
   {
     "id": "lawful-evil",
+    "category": "alignments",
     "title": "Lawful Evil — The Fine Print",
     "manifest": "lawful-evil/design.json",
     "durationMs": 3100
   },
   {
     "id": "neutral-evil",
+    "category": "alignments",
     "title": "Neutral Evil — The Last Coin",
     "manifest": "neutral-evil/design.json",
     "durationMs": 3100
   },
   {
     "id": "chaotic-evil",
+    "category": "alignments",
     "title": "Chaotic Evil — The Maw",
     "manifest": "chaotic-evil/design.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-aerilon",
+    "category": "badges",
+    "keywords": "Clawstone Academy Senior",
     "title": "Aerilon",
     "manifest": "bannermanes/aerilon.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-bakersville",
+    "category": "badges",
+    "keywords": "investigators",
     "title": "Bakersville",
     "manifest": "bannermanes/bakersville.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-barnsley",
+    "category": "badges",
+    "keywords": "sea turtle hatchling",
     "title": "Barnsley",
     "manifest": "bannermanes/barnsley.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-basin-sage",
+    "category": "badges",
+    "keywords": "watchtower",
     "title": "Basin Sage",
     "manifest": "bannermanes/basin-sage.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-bellmare",
+    "category": "badges",
+    "keywords": "Fronds of the Oasis resort",
     "title": "Bellmare",
     "manifest": "bannermanes/bellmare.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-bleakburn",
+    "category": "badges",
+    "keywords": "Sacred Skeins goose",
     "title": "Bleakburn",
     "manifest": "bannermanes/bleakburn.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-brashville",
+    "category": "badges",
+    "keywords": "Brass Tacks",
     "title": "Brashville",
     "manifest": "bannermanes/brashville.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-crimin-isle",
+    "category": "badges",
     "title": "Crimin Isle",
     "manifest": "bannermanes/crimin-isle.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-dakilai",
+    "category": "badges",
+    "keywords": "High Rollers dice",
     "title": "Dakilai",
     "manifest": "bannermanes/dakilai.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-doubleshot",
+    "category": "badges",
     "title": "Doubleshot",
     "manifest": "bannermanes/doubleshot.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-dralo",
+    "category": "badges",
     "title": "Dralo",
     "manifest": "bannermanes/dralo.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-druidaem",
+    "category": "badges",
     "title": "Druidaem",
     "manifest": "bannermanes/druidaem.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-fort-advocacy",
+    "category": "badges",
     "title": "Fort Advocacy",
     "manifest": "bannermanes/fort-advocacy.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-goldenport",
+    "category": "badges",
+    "keywords": "train",
     "title": "Goldenport",
     "manifest": "bannermanes/goldenport.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-holbeck",
+    "category": "badges",
+    "keywords": "Curators",
     "title": "Holbeck",
     "manifest": "bannermanes/holbeck.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-raven",
+    "category": "badges",
+    "keywords": "Aerilon Clawstone Academy",
     "title": "House Nevermore",
     "manifest": "bannermanes/house-raven.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-clef",
+    "category": "badges",
+    "keywords": "Aerilon Clawstone Academy",
     "title": "House Semitone",
     "manifest": "bannermanes/house-clef.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-ankh",
+    "category": "badges",
+    "keywords": "Aerilon Clawstone Academy",
     "title": "House Amenta",
     "manifest": "bannermanes/house-ankh.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-house-dragonfly",
+    "category": "badges",
+    "keywords": "Aerilon Clawstone Academy",
     "title": "House Wildfire",
     "manifest": "bannermanes/house-dragonfly.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-kalidai",
+    "category": "badges",
+    "keywords": "Caligraphers Calligraphers",
     "title": "Kalidai",
     "manifest": "bannermanes/kalidai.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-lanners-peak",
+    "category": "badges",
     "title": "Lanner’s Peak",
     "manifest": "bannermanes/lanners-peak.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-lashtadan-isles",
+    "category": "badges",
     "title": "Lashtadan Isles",
     "manifest": "bannermanes/lashtadan-isles.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-leurbost",
+    "category": "badges",
+    "keywords": "Sentry",
     "title": "Leurbost",
     "manifest": "bannermanes/leurbost.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-millstone",
+    "category": "badges",
+    "keywords": "Nightshields",
     "title": "Millstone",
     "manifest": "bannermanes/millstone.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-mimelm-cloud",
+    "category": "badges",
     "title": "Mimelm Cloud Division",
     "manifest": "bannermanes/mimelm-cloud.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-mimelm-druid",
+    "category": "badges",
     "title": "Mimelm Druid Division",
     "manifest": "bannermanes/mimelm-druid.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-mimelm-psychic",
+    "category": "badges",
     "title": "Mimelm Psychic Division",
     "manifest": "bannermanes/mimelm-psychic.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-mimelm-soldier",
+    "category": "badges",
     "title": "Mimelm Soldier Division",
     "manifest": "bannermanes/mimelm-soldier.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-north-plateau-seaport-homebrain",
+    "category": "badges",
     "title": "North Plateau Seaport Homebrain",
     "manifest": "bannermanes/north-plateau-seaport-homebrain.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-north-plateau-seaport-scholar",
+    "category": "badges",
     "title": "North Plateau Seaport Scholar",
     "manifest": "bannermanes/north-plateau-seaport-scholar.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-northern-penguin-monastery",
+    "category": "badges",
     "title": "Northern Penguin Monastery",
     "manifest": "bannermanes/northern-penguin-monastery.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-pendal",
+    "category": "badges",
     "title": "Pendal",
     "manifest": "bannermanes/pendal.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-scaletip",
+    "category": "badges",
     "title": "Scaletip",
     "manifest": "bannermanes/scaletip.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-snippstone",
+    "category": "badges",
+    "keywords": "Postmanes",
     "title": "Snippstone",
     "manifest": "bannermanes/snippstone.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-southpaw",
+    "category": "badges",
     "title": "Southpaw",
     "manifest": "bannermanes/southpaw.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-stompi",
+    "category": "badges",
     "title": "Stompi",
     "manifest": "bannermanes/stompi.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-stratham",
+    "category": "badges",
     "title": "Stratham",
     "manifest": "bannermanes/stratham.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-sylvania",
+    "category": "badges",
     "title": "Sylvania",
     "manifest": "bannermanes/sylvania.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-trappersville",
+    "category": "badges",
+    "keywords": "Howlinggarde",
     "title": "Trappersville",
     "manifest": "bannermanes/trappersville.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-wallowdale",
+    "category": "badges",
     "title": "Wallowdale",
     "manifest": "bannermanes/wallowdale.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-wati",
+    "category": "badges",
+    "keywords": "Guardians of the Departed",
     "title": "Wati",
     "manifest": "bannermanes/wati.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-weldstone",
+    "category": "badges",
+    "keywords": "Foremanes",
     "title": "Weldstone",
     "manifest": "bannermanes/weldstone.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-whitewater",
+    "category": "badges",
+    "keywords": "Wayfinders harbor",
     "title": "Whitewater",
     "manifest": "bannermanes/whitewater.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-why",
+    "category": "badges",
+    "keywords": "question marks book",
     "title": "Why",
     "manifest": "bannermanes/why.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-wimborne",
+    "category": "badges",
     "title": "Wimborne",
     "manifest": "bannermanes/wimborne.json",
     "durationMs": 3100
   },
   {
     "id": "bannermanes-windertrot",
+    "category": "badges",
     "title": "Windertrot",
     "manifest": "bannermanes/windertrot.json",
     "durationMs": 3100
