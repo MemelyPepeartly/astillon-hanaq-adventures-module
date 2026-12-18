@@ -5,9 +5,9 @@ Read this after [AGENTS.md](../AGENTS.md). Do not load the entire release histor
 ## Product and state
 
 - **Astillon Hanaq Adventures** (`astillon-hanaq-adventures-module`): PF2e campaign content plus six feature factories. See the [baseline contract](../specs/001-module-baseline/spec.md) and [ownership map](architecture.md).
-- **Implemented and packaged** · 0.11.0 adds [15 illustrated Your Turn styles](../specs/004-your-turn-styles/spec.md). Electric Impact remains the default. Owners and GMs can preview a style, save an actor choice or clear a token override. Existing actors need no migration.
-- **Previously published** · [0.10.24](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.10.24). The user reported painting worked before the [scrolling fix](../specs/003-opaque-portrait-outline/spec.md). Live layout, persistence and multiplayer checks remain outstanding.
-- **Live acceptance** · New style playback, draft replacement, inheritance and cancellation remain unverified in real Foundry. [Tasks and delivery](../specs/004-your-turn-styles/tasks.md).
+- **Published** · [0.11.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.11.0) (`4ed53ec`) adds [15 illustrated Your Turn styles](../specs/004-your-turn-styles/spec.md). Electric Impact remains the default. Owners and GMs can preview a style, save an actor choice or clear a token override. Existing actors need no migration.
+- **Packaging** · Both GitHub workflows passed. The published manifest reports 0.11.0 and the ZIP is uploaded. Reload clients after updating. No compendium or campaign changes.
+- **Live acceptance** · New styles, preview replacement, inheritance, cancellation and multiplayer remain unverified in real Foundry. The previous [scrolling fix](../specs/003-opaque-portrait-outline/spec.md) and outline persistence also await live confirmation. [Tasks and delivery](../specs/004-your-turn-styles/tasks.md).
 - Manifest advertises Foundry 13–14; newer Blaster/cutscene paths target **14.370 / PF2e 8.7.1** from recorded implementation evidence. The manifest's older PF2e verified value is not live V14 evidence. Do not expand compatibility without evidence.
 - Spec Kit **1.4.3**, Codex skills, PowerShell scripts. [Setup/update](../.specify/README.md). No automatic agent lifecycle hooks, Git extension, or test extension is enabled.
 

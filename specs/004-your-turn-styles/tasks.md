@@ -13,7 +13,7 @@
 ## Delivery
 
 - [x] T006 (after T005) Version `package.json` and `package-lock.json` and package 0.11.0. Local release packaging succeeded.
-- [ ] T007 (after T006) Commit scoped files, push, merge to main and confirm publication, manifest and ZIP.
+- [x] T007 (after T006) Commit scoped files, push, merge to main and confirm publication, manifest and ZIP. [0.11.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.11.0) at `4ed53ec`. [Build](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50192713270) and [Build and Release](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50192713452) succeeded. Latest manifest and uploaded ZIP confirmed.
 
 ## Real-instance acceptance
 

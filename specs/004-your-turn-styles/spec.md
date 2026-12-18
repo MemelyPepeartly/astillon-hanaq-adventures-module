@@ -23,4 +23,4 @@ Actors can choose one of 16 introductions in the existing Your Turn editor. Reta
 
 ## Delivery
 
-Update the baseline, ownership, current context and usage guidance. Package and publish 0.11.0. Clients reload after updating. No reimport.
+Implemented, packaged and [published as 0.11.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.11.0) at `4ed53ec`. Reload clients after updating. No reimport. The supplied chooser source, motion helper, comparison sheet and reel provided the references. See [delivery and pending live acceptance](tasks.md).
