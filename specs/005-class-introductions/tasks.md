@@ -11,7 +11,7 @@
 ## 0.12.1 proportion repair
 
 - [x] T006 (FR-022) Recompose Wizard and adjust the remaining class designs using source proportions. Replace one-axis scaling and skew with proportional motion or clipped reveals. Refresh the separate previews and package 0.12.1.
-- [ ] T007 Publish 0.12.1 and confirm the manifest and ZIP.
+- [x] T007 Published [0.12.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.12.1) at `e81c7c0`. [Build](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50243679273) and [Build and Release](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50243679226) succeeded. Confirmed the latest manifest and uploaded ZIP.
 
 ## Real instance
 
