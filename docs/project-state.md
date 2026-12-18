@@ -4,11 +4,9 @@ Read this after [AGENTS.md](../AGENTS.md). Do not load the entire release histor
 
 ## Product and state
 
-- **Packaged locally** · 0.14.1 revises the 46 badge illustrations, including the Aerilon Senior crest, four named Clawstone houses and Bleakburn’s flying goose. Publication pending.
-
 - **Astillon Hanaq Adventures** (`astillon-hanaq-adventures-module`): PF2e campaign content plus six feature factories. See the [baseline contract](../specs/001-module-baseline/spec.md) and [ownership map](architecture.md).
-- **Published** · [0.14.0](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.0) (`b1b7ddc`) adds [46 Bannermanes Badges](../specs/007-bannermanes-badges/spec.md) to Your Turn alongside the [elements and alignments](../specs/006-elemental-alignments/spec.md) and [class designs](../specs/005-class-introductions/spec.md). All 102 choices are manual. Electric Impact remains the default.
-- **Packaging** · Both GitHub workflows passed. The public manifest reports 0.14.0 and the ZIP is uploaded. Reload clients after updating. No actor migration or compendium changes.
+- **Published** · [0.14.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.1) (`c6ed017`) revises all [46 Bannermanes Badges](../specs/007-bannermanes-badges/spec.md) in Your Turn with metal and embroidered designs, the Aerilon Senior crest and four Clawstone house colors. Saved style IDs are unchanged. All 102 choices are manual. Electric Impact remains the default.
+- **Packaging** · Both GitHub workflows passed. The public manifest reports 0.14.1 and the ZIP is uploaded. Reload clients after updating. No actor migration or compendium changes.
 - **Live acceptance** · Badges, elements, alignments, class introductions, preview replacement, inheritance, cancellation and multiplayer remain unverified in real Foundry. The [scrolling fix](../specs/003-opaque-portrait-outline/spec.md) and outline persistence also await live confirmation. [Tasks and delivery](../specs/007-bannermanes-badges/tasks.md).
 - Manifest advertises Foundry 13–14; newer Blaster/cutscene paths target **14.370 / PF2e 8.7.1** from recorded implementation evidence. The manifest's older PF2e verified value is not live V14 evidence. Do not expand compatibility without evidence.
 - Spec Kit **1.4.3**, Codex skills, PowerShell scripts. [Setup/update](../.specify/README.md). No automatic agent lifecycle hooks, Git extension, or test extension is enabled.

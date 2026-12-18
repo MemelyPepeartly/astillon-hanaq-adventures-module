@@ -9,7 +9,7 @@
 
 - [x] T005 (FR-024, DATA-007, PERF-007) Revised all 46 insignias and their framing in `themes/bannermanes`. Compared with the drawings and exported separate artwork reels with and without the sample portrait.
 - [x] T006 Packaged 0.14.1 locally.
-- [ ] T007 Publish the 0.14.1 revision and confirm delivery.
+- [x] T007 Published [0.14.1](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/releases/tag/0.14.1) at `c6ed017`. [Build](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50358844862) and [Build and Release](https://github.com/MemelyPepeartly/astillon-hanaq-adventures-module/actions/runs/50358844958) succeeded. Confirmed the release tag, public manifest version and uploaded ZIP.
 
 ## Live acceptance
 
